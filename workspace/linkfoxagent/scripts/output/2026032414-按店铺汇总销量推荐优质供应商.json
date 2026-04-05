@@ -1,0 +1,952 @@
+{
+  "tables": [
+    {
+      "data": [
+        {
+          "avg_quantity_begin": "1000.0",
+          "level_name": "五金、工具>手动工具>撬棍、起钉器",
+          "max_price": "9.0",
+          "min_price": "9.0"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "五金、工具>手动螺丝刀>手动螺丝批套装",
+          "max_price": "3.3",
+          "min_price": "3.3"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "办公、文化>乐器>乐器配件/零件",
+          "max_price": "72.5",
+          "min_price": "12.2"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "办公、文化>乐器>其他乐器",
+          "max_price": "9.0",
+          "min_price": "9.0"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "办公、文化>乐器>打击类乐器",
+          "max_price": "79.0",
+          "min_price": "1.45"
+        },
+        {
+          "avg_quantity_begin": "1.3333333333333333",
+          "level_name": "办公、文化>宗教用品>宗教法器、法物",
+          "max_price": "270.0",
+          "min_price": "0.5"
+        },
+        {
+          "avg_quantity_begin": "1.05",
+          "level_name": "办公、文化>宗教用品>钵/钵袋",
+          "max_price": "36.0",
+          "min_price": "1.5"
+        },
+        {
+          "avg_quantity_begin": "3.0",
+          "level_name": "办公、文化>宗教用品>香",
+          "max_price": "20.0",
+          "min_price": "6.0"
+        },
+        {
+          "avg_quantity_begin": "2.25",
+          "level_name": "办公、文化>工艺品>宝石工艺品",
+          "max_price": "10.0",
+          "min_price": "1.4"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "办公、文化>工艺品>木质工艺品",
+          "max_price": "1.4",
+          "min_price": "1.4"
+        },
+        {
+          "avg_quantity_begin": "12.0",
+          "level_name": "办公、文化>工艺品>树脂工艺品",
+          "max_price": "3.5",
+          "min_price": "3.3"
+        },
+        {
+          "avg_quantity_begin": "1.3620689655172414",
+          "level_name": "办公、文化>工艺品>水晶工艺品",
+          "max_price": "85.0",
+          "min_price": "0.3"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "办公、文化>工艺品>玉器工艺品",
+          "max_price": "8.0",
+          "min_price": "8.0"
+        },
+        {
+          "avg_quantity_begin": "1.5",
+          "level_name": "办公、文化>工艺品>金属工艺品",
+          "max_price": "19.8",
+          "min_price": "0.8"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "办公、文化>工艺摆件>其他装饰摆件",
+          "max_price": "26.0",
+          "min_price": "1.4"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "办公、文化>工艺摆件>风水球",
+          "max_price": "10.0",
+          "min_price": "10.0"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "办公、文化>手账>创意贴纸",
+          "max_price": "2.34",
+          "min_price": "2.34"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "办公、文化>气氛、布置用品>风铃",
+          "max_price": "5.2",
+          "min_price": "5.2"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "办公、文化>纸品本册>其他簿、本、册",
+          "max_price": "2.84",
+          "min_price": "0.97"
+        },
+        {
+          "avg_quantity_begin": "1.5",
+          "level_name": "办公、文化>纸品本册>活页本、活页替芯",
+          "max_price": "3.9",
+          "min_price": "1.23"
+        },
+        {
+          "avg_quantity_begin": "24.674418604651163",
+          "level_name": "办公、文化>纸品本册>笔记本、记事本",
+          "max_price": "6.8",
+          "min_price": "0.23"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "办公、文化>纸品本册>线圈本",
+          "max_price": "1.9",
+          "min_price": "1.34"
+        },
+        {
+          "avg_quantity_begin": "3.0",
+          "level_name": "办公、文化>纸品本册>软抄本",
+          "max_price": "0.29",
+          "min_price": "0.28"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "化工>实验室器皿>坩埚",
+          "max_price": "26.0",
+          "min_price": "26.0"
+        },
+        {
+          "avg_quantity_begin": "1.5",
+          "level_name": "化工>工业润滑油>导热油",
+          "max_price": "6.2",
+          "min_price": "5.0"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "家用电器>影音电器>麦克风/话筒",
+          "max_price": "8.9",
+          "min_price": "8.9"
+        },
+        {
+          "avg_quantity_begin": "2.0",
+          "level_name": "家纺家饰>创意摆件>摆件支架/底座",
+          "max_price": "3.1",
+          "min_price": "3.0"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "家纺家饰>地毯地垫>家用地毯",
+          "max_price": "8.9",
+          "min_price": "5.77"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "家纺家饰>居家布艺>家用防尘罩",
+          "max_price": "4.5",
+          "min_price": "4.5"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "家纺家饰>居家布艺>餐桌布艺/桌布/椅套",
+          "max_price": "7.2",
+          "min_price": "7.2"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "家装建材>商业、办公家具>电脑桌",
+          "max_price": "20.2",
+          "min_price": "20.2"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "家装建材>简易家具>多用折叠桌",
+          "max_price": "10.9",
+          "min_price": "10.9"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "家装建材>简易家具>折叠电脑桌",
+          "max_price": "37.9",
+          "min_price": "4.9"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "收纳清洁用具>整理用具>多层置物架",
+          "max_price": "7.6",
+          "min_price": "7.6"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "收纳清洁用具>整理用具>收纳整理架、置物架",
+          "max_price": "7.6",
+          "min_price": "6.5"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "数码、电脑>手机配件>手机充电器",
+          "max_price": "2.8",
+          "min_price": "2.8"
+        },
+        {
+          "avg_quantity_begin": "2.0",
+          "level_name": "数码、电脑>手机配件>手机支架",
+          "max_price": "7.8",
+          "min_price": "7.8"
+        },
+        {
+          "avg_quantity_begin": "5.0",
+          "level_name": "数码、电脑>手机配件>手机数据线",
+          "max_price": "1.2",
+          "min_price": "1.2"
+        },
+        {
+          "avg_quantity_begin": "2.0",
+          "level_name": "数码、电脑>数码配件>电源适配器",
+          "max_price": "28.0",
+          "min_price": "28.0"
+        },
+        {
+          "avg_quantity_begin": "1.5",
+          "level_name": "数码、电脑>数码配件>耳机",
+          "max_price": "6.56",
+          "min_price": "3.98"
+        },
+        {
+          "avg_quantity_begin": "2.3333333333333337",
+          "level_name": "数码、电脑>电脑外设产品>光电鼠标",
+          "max_price": "8.7",
+          "min_price": "4.9"
+        },
+        {
+          "avg_quantity_begin": "1000.0",
+          "level_name": "数码、电脑>电脑外设产品>其他电脑相关用品",
+          "max_price": "5.8",
+          "min_price": "5.8"
+        },
+        {
+          "avg_quantity_begin": "5.0",
+          "level_name": "数码、电脑>电脑外设产品>无线键鼠",
+          "max_price": "12.5",
+          "min_price": "12.5"
+        },
+        {
+          "avg_quantity_begin": "1.2",
+          "level_name": "数码、电脑>电脑外设产品>电脑支架",
+          "max_price": "26.0",
+          "min_price": "3.4"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "数码、电脑>电脑外设产品>电脑清洁用品",
+          "max_price": "2.74",
+          "min_price": "2.74"
+        },
+        {
+          "avg_quantity_begin": "3.5",
+          "level_name": "数码、电脑>电脑外设产品>键盘",
+          "max_price": "65.0",
+          "min_price": "15.0"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "数码、电脑>电脑外设产品>鼠标垫",
+          "max_price": "8.0",
+          "min_price": "2.1"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "数码、电脑>笔记本电脑配件>笔记本散热器",
+          "max_price": "28.0",
+          "min_price": "28.0"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "数码、电脑>苹果专用配件>Macbook保护套",
+          "max_price": "7.0",
+          "min_price": "7.0"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "日用餐厨饮具>茶具>茶具配件",
+          "max_price": "7.9",
+          "min_price": "7.9"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "日用餐厨饮具>餐具>餐垫、杯垫",
+          "max_price": "8.0",
+          "min_price": "8.0"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "日用餐厨饮具>饮水用具>玻璃杯",
+          "max_price": "11.0",
+          "min_price": "11.0"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "服饰配件、饰品>佛珠/念珠",
+          "max_price": "9.0",
+          "min_price": "1.08"
+        },
+        {
+          "avg_quantity_begin": "10.0",
+          "level_name": "服饰配件、饰品>半成品饰品配件>diy饰品",
+          "max_price": "0.29",
+          "min_price": "0.29"
+        },
+        {
+          "avg_quantity_begin": "1.0526315789473684",
+          "level_name": "服饰配件、饰品>半成品饰品配件>散珠/串珠",
+          "max_price": "24.8",
+          "min_price": "0.08"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "服饰配件、饰品>半成品饰品配件>链子/链条",
+          "max_price": "0.95",
+          "min_price": "0.95"
+        },
+        {
+          "avg_quantity_begin": "4.0",
+          "level_name": "服饰配件、饰品>天然半宝晶石饰品>天然水晶奇石",
+          "max_price": "8.5",
+          "min_price": "1.05"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "服饰配件、饰品>天然半宝晶石饰品>天然水晶手饰",
+          "max_price": "30.02",
+          "min_price": "4.5"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "服饰配件、饰品>手饰>戒指",
+          "max_price": "3.5",
+          "min_price": "3.5"
+        },
+        {
+          "avg_quantity_begin": "1.3333333333333333",
+          "level_name": "服饰配件、饰品>手饰>手串",
+          "max_price": "43.8",
+          "min_price": "0.5"
+        },
+        {
+          "avg_quantity_begin": "5.0",
+          "level_name": "服饰配件、饰品>手饰>手绳",
+          "max_price": "3.8",
+          "min_price": "3.8"
+        },
+        {
+          "avg_quantity_begin": "1.0740740740740742",
+          "level_name": "服饰配件、饰品>手饰>手链",
+          "max_price": "44.65",
+          "min_price": "0.45"
+        },
+        {
+          "avg_quantity_begin": "1.6666666666666668",
+          "level_name": "服饰配件、饰品>手饰>手镯",
+          "max_price": "3.8",
+          "min_price": "3.0"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "服饰配件、饰品>珠宝饰品>天然珍珠项饰",
+          "max_price": "58.0",
+          "min_price": "58.0"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "服饰配件、饰品>穿刺饰品>其他穿刺饰品",
+          "max_price": "7.98",
+          "min_price": "7.98"
+        },
+        {
+          "avg_quantity_begin": "2.0",
+          "level_name": "服饰配件、饰品>耳饰>耳扣",
+          "max_price": "6.05",
+          "min_price": "3.65"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "服饰配件、饰品>耳饰>耳环",
+          "max_price": "2.0",
+          "min_price": "2.0"
+        },
+        {
+          "avg_quantity_begin": "1.5833333333333333",
+          "level_name": "服饰配件、饰品>耳饰>耳钉",
+          "max_price": "5.55",
+          "min_price": "1.0"
+        },
+        {
+          "avg_quantity_begin": "1.25",
+          "level_name": "服饰配件、饰品>项饰>吊坠",
+          "max_price": "72.5",
+          "min_price": "0.3"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "服饰配件、饰品>项饰>项圈",
+          "max_price": "1.32",
+          "min_price": "1.32"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "服饰配件、饰品>项饰>项坠",
+          "max_price": "14.8",
+          "min_price": "14.8"
+        },
+        {
+          "avg_quantity_begin": "1.4428571428571429",
+          "level_name": "服饰配件、饰品>项饰>项链",
+          "max_price": "56.0",
+          "min_price": "0.38"
+        },
+        {
+          "avg_quantity_begin": "1.2",
+          "level_name": "服饰配件、饰品>饰品挂饰>挂饰挂件",
+          "max_price": "14.2",
+          "min_price": "0.06"
+        },
+        {
+          "avg_quantity_begin": "1.2352941176470589",
+          "level_name": "服饰配件、饰品>饰品配件",
+          "max_price": "23.75",
+          "min_price": "0.02"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "服饰配件、饰品>首饰套装",
+          "max_price": "2.6",
+          "min_price": "1.98"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "汽车用品>汽车内饰用品>其他汽车内饰用品",
+          "max_price": "11.0",
+          "min_price": "11.0"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "箱包皮具>双肩背包>商务背包",
+          "max_price": "29.0",
+          "min_price": "29.0"
+        },
+        {
+          "avg_quantity_begin": "3.0",
+          "level_name": "箱包皮具>双肩背包>通用双肩背包",
+          "max_price": "10.9",
+          "min_price": "9.5"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "箱包皮具>电脑包包>内胆包",
+          "max_price": "35.0",
+          "min_price": "16.8"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "箱包皮具>电脑包包>手提电脑包",
+          "max_price": "23.8",
+          "min_price": "23.8"
+        },
+        {
+          "avg_quantity_begin": "1.0",
+          "level_name": "运动户外>按摩保健>保健器具配件",
+          "max_price": "9.0",
+          "min_price": "8.3"
+        }
+      ],
+      "columns": [
+        {
+          "filterable": true,
+          "cellType": "number",
+          "field": "avg_quantity_begin",
+          "sortable": true,
+          "title": "平均起批量"
+        },
+        {
+          "filterable": true,
+          "cellType": "text",
+          "field": "level_name",
+          "sortable": true,
+          "title": "类目层级名称"
+        },
+        {
+          "filterable": true,
+          "cellType": "number",
+          "field": "max_price",
+          "sortable": true,
+          "title": "最高价格"
+        },
+        {
+          "filterable": true,
+          "cellType": "number",
+          "field": "min_price",
+          "sortable": true,
+          "title": "最低价格"
+        }
+      ],
+      "name": "类目层级价格与起批量统计",
+      "userExplanation": "子意图1：按类目层级名称统计价格的最大最小值和起批量的平均值"
+    },
+    {
+      "data": [
+        {
+          "total_sales_quantity": "532581",
+          "company": "海丰县城东望望珠宝首饰商行"
+        },
+        {
+          "total_sales_quantity": "417441",
+          "company": "义乌市火喔文具有限公司"
+        },
+        {
+          "total_sales_quantity": "293307",
+          "company": "湖北梦瑾纸业有限公司"
+        },
+        {
+          "total_sales_quantity": "225712",
+          "company": "深圳市可塘心心珠宝有限公司"
+        },
+        {
+          "total_sales_quantity": "177617",
+          "company": "东海县禧撰珠宝加工厂"
+        },
+        {
+          "total_sales_quantity": "116811",
+          "company": "义乌市寻意饰品商行"
+        },
+        {
+          "total_sales_quantity": "112836",
+          "company": "上海文莒文具有限公司"
+        },
+        {
+          "total_sales_quantity": "106311",
+          "company": "义乌市众帆饰品有限公司"
+        },
+        {
+          "total_sales_quantity": "105740",
+          "company": "海丰县可塘镇望艺珠宝行"
+        },
+        {
+          "total_sales_quantity": "102040",
+          "company": "义乌市童助生文化用品有限公司"
+        },
+        {
+          "total_sales_quantity": "91497",
+          "company": "义乌市星渊文化用品有限公司"
+        },
+        {
+          "total_sales_quantity": "86508",
+          "company": "苏州然昊文化用品有限公司"
+        },
+        {
+          "total_sales_quantity": "82932",
+          "company": "临沂盛鼎文化用品有限公司"
+        },
+        {
+          "total_sales_quantity": "74554",
+          "company": "东海县北斗星水晶制品有限公司"
+        },
+        {
+          "total_sales_quantity": "73152",
+          "company": "武汉思进文化用品有限公司"
+        },
+        {
+          "total_sales_quantity": "68476",
+          "company": "义乌市柠檬树电子商务有限公司"
+        },
+        {
+          "total_sales_quantity": "44041",
+          "company": "义乌市纯影饰品有限公司"
+        },
+        {
+          "total_sales_quantity": "42884",
+          "company": "义乌市晶典珠宝有限公司"
+        },
+        {
+          "total_sales_quantity": "42259",
+          "company": "湖北佰硕供应链科技有限公司"
+        },
+        {
+          "total_sales_quantity": "40084",
+          "company": "孝感佳博文具有限公司"
+        },
+        {
+          "total_sales_quantity": "38165",
+          "company": "义乌市晶德珠宝有限公司"
+        },
+        {
+          "total_sales_quantity": "27454",
+          "company": "湖北双佳纸品有限公司"
+        },
+        {
+          "total_sales_quantity": "27020",
+          "company": "义乌市毅帆文化用品有限公司"
+        },
+        {
+          "total_sales_quantity": "26960",
+          "company": "义乌琢仪饰品有限公司"
+        },
+        {
+          "total_sales_quantity": "24093",
+          "company": "温州季左文具用品有限公司"
+        },
+        {
+          "total_sales_quantity": "23894",
+          "company": "义乌市闽珀饰品有限公司"
+        },
+        {
+          "total_sales_quantity": "23572",
+          "company": "龙港市企佳包装厂"
+        },
+        {
+          "total_sales_quantity": "22592",
+          "company": "义乌市紫槐贸易有限公司"
+        },
+        {
+          "total_sales_quantity": "22361",
+          "company": "东海县铭泰珠宝有限公司"
+        },
+        {
+          "total_sales_quantity": "21763",
+          "company": "孝感云成文化用品有限公司"
+        },
+        {
+          "total_sales_quantity": "20686",
+          "company": "东海县润阳珠宝有限公司"
+        },
+        {
+          "total_sales_quantity": "20345",
+          "company": "义乌市君桉电子商务商行"
+        },
+        {
+          "total_sales_quantity": "20024",
+          "company": "温州笔墨方舟文化用品有限公司"
+        },
+        {
+          "total_sales_quantity": "19516",
+          "company": "东海县秀岸轩珠宝商行"
+        },
+        {
+          "total_sales_quantity": "18506",
+          "company": "深圳市新蝶彩科技有限公司"
+        },
+        {
+          "total_sales_quantity": "18233",
+          "company": "广东斗胜数码有限公司"
+        },
+        {
+          "total_sales_quantity": "18034",
+          "company": "武汉尚诚优品科技有限公司"
+        },
+        {
+          "total_sales_quantity": "17932",
+          "company": "广安助战橡胶制品有限公司"
+        },
+        {
+          "total_sales_quantity": "17841",
+          "company": "义乌市同贝饰品有限公司"
+        },
+        {
+          "total_sales_quantity": "17475",
+          "company": "东海县牛山久雅水晶制品厂"
+        },
+        {
+          "total_sales_quantity": "16736",
+          "company": "上海伴宁办公用品有限公司"
+        },
+        {
+          "total_sales_quantity": "16069",
+          "company": "成都初高大文化用品有限公司"
+        },
+        {
+          "total_sales_quantity": "15761",
+          "company": "义乌市阔乘电子商务有限公司"
+        },
+        {
+          "total_sales_quantity": "15719",
+          "company": "义乌市佑豪饰品有限公司"
+        },
+        {
+          "total_sales_quantity": "14549",
+          "company": "义乌市樊羽日用品有限公司"
+        },
+        {
+          "total_sales_quantity": "13411",
+          "company": "金华市文跃电子商务有限公司"
+        },
+        {
+          "total_sales_quantity": "12694",
+          "company": "义乌市星宙饰品厂"
+        },
+        {
+          "total_sales_quantity": "12680",
+          "company": "义乌市二角尖电子商务商行"
+        },
+        {
+          "total_sales_quantity": "12124",
+          "company": "湖北省思汇文化用品有限公司"
+        },
+        {
+          "total_sales_quantity": "11514",
+          "company": "义乌市联贸饰品厂"
+        },
+        {
+          "total_sales_quantity": "11373",
+          "company": "云和县盼胖玩具厂（个体工商户）"
+        },
+        {
+          "total_sales_quantity": "11237",
+          "company": "温州市光线文化用品有限公司"
+        },
+        {
+          "total_sales_quantity": "10928",
+          "company": "义乌艺昕日用品有限公司"
+        },
+        {
+          "total_sales_quantity": "10052",
+          "company": "郴州市磊洛工艺品有限公司"
+        },
+        {
+          "total_sales_quantity": "10040",
+          "company": "成都画弦科技有限公司"
+        },
+        {
+          "total_sales_quantity": "9491",
+          "company": "泓忆品牌旗舰店"
+        },
+        {
+          "total_sales_quantity": "9237",
+          "company": "深圳市福田区拓达伟业电子配件经营部"
+        },
+        {
+          "total_sales_quantity": "8978",
+          "company": "义乌市小渡商贸有限公司"
+        },
+        {
+          "total_sales_quantity": "8859",
+          "company": "义乌市恒光饰品厂"
+        },
+        {
+          "total_sales_quantity": "8576",
+          "company": "义乌市德佑饰品厂"
+        },
+        {
+          "total_sales_quantity": "8492",
+          "company": "义乌市晶东珠宝有限公司"
+        },
+        {
+          "total_sales_quantity": "8069",
+          "company": "武汉四方文化用品有限公司"
+        },
+        {
+          "total_sales_quantity": "8000",
+          "company": "龙港市旭势文具厂（个体工商户）"
+        },
+        {
+          "total_sales_quantity": "7939",
+          "company": "温州本物文化用品有限公司"
+        },
+        {
+          "total_sales_quantity": "7579",
+          "company": "风马宝传统药香厂"
+        },
+        {
+          "total_sales_quantity": "7544",
+          "company": "汕头市澄海区聚叁利贸易商行"
+        },
+        {
+          "total_sales_quantity": "7404",
+          "company": "深圳市新遥方科技有限公司"
+        },
+        {
+          "total_sales_quantity": "7185",
+          "company": "深圳深澜全致科技有限公司"
+        },
+        {
+          "total_sales_quantity": "7165",
+          "company": "武汉坤飞复珂电子商务有限公司"
+        },
+        {
+          "total_sales_quantity": "7126",
+          "company": "义乌市南离饰品有限公司"
+        },
+        {
+          "total_sales_quantity": "6856",
+          "company": "海丰县附城富晶麟珠宝行（个体工商户）"
+        },
+        {
+          "total_sales_quantity": "6544",
+          "company": "金牛区雕哥文化用品店"
+        },
+        {
+          "total_sales_quantity": "6341",
+          "company": "金华市振鑫文化用品有限公司"
+        },
+        {
+          "total_sales_quantity": "6049",
+          "company": "合肥庐阳区伟伟动漫工艺品商店"
+        },
+        {
+          "total_sales_quantity": "5824",
+          "company": "义乌市楠旌贸易商行"
+        },
+        {
+          "total_sales_quantity": "5759",
+          "company": "义乌市寓蜀坊工艺品厂"
+        },
+        {
+          "total_sales_quantity": "5619",
+          "company": "郴州晶欢喜工艺品有限公司"
+        },
+        {
+          "total_sales_quantity": "5592",
+          "company": "广州旋雕电子科技有限公司"
+        },
+        {
+          "total_sales_quantity": "5590",
+          "company": "保定瑞组箱包制造有限公司"
+        },
+        {
+          "total_sales_quantity": "5524",
+          "company": "义乌市株俱电子商务商行"
+        },
+        {
+          "total_sales_quantity": "5488",
+          "company": "义乌市盼赐电子商务商行"
+        },
+        {
+          "total_sales_quantity": "5478",
+          "company": "义乌市嗨牛电子商务商行"
+        },
+        {
+          "total_sales_quantity": "5221",
+          "company": "广州森前科技有限公司"
+        },
+        {
+          "total_sales_quantity": "4998",
+          "company": "深圳市鸿德威科技有限公司"
+        },
+        {
+          "total_sales_quantity": "4989",
+          "company": "义乌市雅彤电子商务商行"
+        },
+        {
+          "total_sales_quantity": "4957",
+          "company": "义乌市元夏饰品有限公司"
+        },
+        {
+          "total_sales_quantity": "4931",
+          "company": "成都中恒致远包装有限公司"
+        },
+        {
+          "total_sales_quantity": "4702",
+          "company": "深圳市欧凯胜科技有限公司"
+        },
+        {
+          "total_sales_quantity": "4549",
+          "company": "义乌市潮邦饰品有限公司"
+        },
+        {
+          "total_sales_quantity": "4439",
+          "company": "深圳市神芒果实业有限公司"
+        },
+        {
+          "total_sales_quantity": "4401",
+          "company": "汕头市澄海区乐峥米塑料制品厂(个体工商户)"
+        },
+        {
+          "total_sales_quantity": "4373",
+          "company": "东海县守得云开水晶工艺品有限公司"
+        },
+        {
+          "total_sales_quantity": "4329",
+          "company": "深圳长兴意电子科技有限公司"
+        },
+        {
+          "total_sales_quantity": "4299",
+          "company": "东莞市南城多财多亿供应链经营部(个体工商户)"
+        },
+        {
+          "total_sales_quantity": "4221",
+          "company": "义乌市青途电子商务有限公司"
+        },
+        {
+          "total_sales_quantity": "4141",
+          "company": "义乌市聪婉饰品有限公司"
+        },
+        {
+          "total_sales_quantity": "4093",
+          "company": "东海县聚合珠宝有限公司"
+        },
+        {
+          "total_sales_quantity": "3856",
+          "company": "湖北蓝图纸业有限公司"
+        },
+        {
+          "total_sales_quantity": "3819",
+          "company": "义乌市依好饰品有限公司"
+        },
+        {
+          "total_sales_quantity": "3758",
+          "company": "义乌市望璇电子商务商行"
+        }
+      ],
+      "columns": [
+        {
+          "filterable": true,
+          "cellType": "number",
+          "field": "total_sales_quantity",
+          "sortable": true,
+          "title": "总销售件数"
+        },
+        {
+          "filterable": true,
+          "cellType": "text",
+          "field": "company",
+          "sortable": true,
+          "title": "店铺名称"
+        }
+      ],
+      "name": "按店铺汇总销量推荐优质供应商",
+      "userExplanation": "子意图2：按店铺名称汇总销售件数以推荐优质供应商"
+    }
+  ],
+  "total": 181,
+  "costToken": 11310,
+  "type": "tablesListWorkbenches",
+  "title": "数据分析结果"
+}

@@ -1,0 +1,753 @@
+{
+  "total": 20,
+  "sourceTool": "jiimore",
+  "sourceType": "amazon",
+  "columns": [
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "asin",
+      "sortable": true,
+      "title": "亚马逊商品asin"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "title",
+      "sortable": true,
+      "title": "产品标题"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "asinUrl",
+      "sortable": true,
+      "title": "asin链接"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "parentAsin",
+      "sortable": true,
+      "title": "亚马逊商品父Asin"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "brand",
+      "sortable": true,
+      "title": "品牌"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "price",
+      "sortable": true,
+      "title": "价格"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "imageUrl",
+      "sortable": true,
+      "title": "产品主图"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "marketplaceId",
+      "sortable": true,
+      "title": "站点Id"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "productImageUrls",
+      "sortable": true,
+      "title": "产品图片链接列表"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "categoryNames",
+      "sortable": true,
+      "title": "类目信息"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "clickCountT30",
+      "sortable": true,
+      "title": "月点击量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "clickCountT90",
+      "sortable": true,
+      "title": "季度点击量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "clickCountT7",
+      "sortable": true,
+      "title": "周点击量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "clickConversionRate",
+      "sortable": true,
+      "title": "点击购买转化率"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "clickConversionRateComposite",
+      "sortable": true,
+      "title": "综合转化率"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "fbaFee",
+      "sortable": true,
+      "title": "亚马逊佣金"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "shippingFee",
+      "sortable": true,
+      "title": "Fba运费"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "grossProfitMargin",
+      "sortable": true,
+      "title": "毛利率"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "ratings",
+      "sortable": true,
+      "title": "评论数"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "availableDate",
+      "sortable": true,
+      "title": "上架时间(时间戳)"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "availableDateString",
+      "sortable": true,
+      "title": "上架日期(字符串)"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "sourceType",
+      "sortable": true,
+      "title": "来源类型：amazon"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "sourceTool",
+      "sortable": true,
+      "title": "工具类型：jiimore"
+    }
+  ],
+  "costToken": 1000,
+  "type": "productWorkbenches",
+  "title": "极目产品挖掘列表",
+  "products": [
+    {
+      "parentAsin": "B0F1N72QX7",
+      "fbaFee": 4.612647,
+      "clickConversionRate": 0.0,
+      "availableDate": "2023-12-05",
+      "title": "Tiniest Dog Shock Collar Lightest Dog Training Collar with Remote for Small Dogs 5-15lbs & Medium Large Dogs/Puppies Waterproof Rechargeable 1300ft Range (Orange&Ultra Tiny)",
+      "asinUrl": "https://www.amazon.com/dp/B0F1N72QX7",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Collars, Harnesses & Leashes > Collars > Electronic Training Collars"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.691,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41DHe9zhHnL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 0,
+      "shippingFee": 4.648508,
+      "sourceType": "amazon",
+      "price": 29.963573626,
+      "ratings": 198,
+      "imageUrl": "https://m.media-amazon.com/images/I/41DHe9zhHnL.jpg",
+      "clickConversionRateComposite": 0.0,
+      "clickCountT7": 0,
+      "asin": "B0F1N72QX7",
+      "brand": "UBANINVA",
+      "clickCountT90": 5708,
+      "availableDateString": "2023-12-05"
+    },
+    {
+      "parentAsin": "B0GC6M37S2",
+      "fbaFee": 3.908359,
+      "clickConversionRate": 0.143586686,
+      "availableDate": "2025-08-02",
+      "title": "Carpet Rake for Pet Hair Removal - 60 Adjustable Long Handle Carpet Rake 3 in 1 Reusable Pet Hair Removal Tool Kit Cat Dog Fur Rakes Scraper Carpet Broom for Carpets Rugs Mats",
+      "asinUrl": "https://www.amazon.com/dp/B0FJQ241YZ",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Grooming > Hair Removal Mitts & Rollers"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6241,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/416jqfnIsOL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 3981,
+      "shippingFee": 6.21401,
+      "sourceType": "amazon",
+      "price": 26.92539001,
+      "ratings": 199,
+      "imageUrl": "https://m.media-amazon.com/images/I/416jqfnIsOL.jpg",
+      "clickConversionRateComposite": 0.225282276,
+      "clickCountT7": 1261,
+      "asin": "B0FJQ241YZ",
+      "brand": "NREFPUN",
+      "clickCountT90": 15003,
+      "availableDateString": "2025-08-02"
+    },
+    {
+      "parentAsin": "B0GLGQFG3P",
+      "fbaFee": 2.732167,
+      "clickConversionRate": 0.165116205,
+      "availableDate": "2025-06-04",
+      "title": "Silver Dog Wound Spray Helps with Hot Spots Irritations Bites Burns Rashes Itch Scratching Better Use with a Dog Cone to Stop Licking Safe for Large and Small Breeds 4 oz",
+      "asinUrl": "https://www.amazon.com/dp/B0FHL41KC9",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Health Supplies > Itch Remedies"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.617,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/51lfPTJr8zL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 3512,
+      "shippingFee": 4.479224,
+      "sourceType": "amazon",
+      "price": 18.823859413,
+      "ratings": 180,
+      "imageUrl": "https://m.media-amazon.com/images/I/51lfPTJr8zL.jpg",
+      "clickConversionRateComposite": 0.254549466,
+      "clickCountT7": 1154,
+      "asin": "B0FHL41KC9",
+      "brand": "SILVER GRADE",
+      "clickCountT90": 12063,
+      "availableDateString": "2025-06-04"
+    },
+    {
+      "parentAsin": "B0FN8HYHZ4",
+      "fbaFee": 4.372914,
+      "clickConversionRate": 0.178360633,
+      "availableDate": "2025-08-21",
+      "title": "Vetality Medicated Otic Drops for Dog Ear Infection Treatment 2 fl oz",
+      "asinUrl": "https://www.amazon.com/dp/B0FN8HYHZ4",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Health Supplies > Ear Care"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6928,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/51MnAOWwx1L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 4688,
+      "shippingFee": 4.766979,
+      "sourceType": "amazon",
+      "price": 29.744868001,
+      "ratings": 183,
+      "imageUrl": "https://m.media-amazon.com/images/I/51MnAOWwx1L.jpg",
+      "clickConversionRateComposite": 0.270455578,
+      "clickCountT7": 1748,
+      "asin": "B0FN8HYHZ4",
+      "brand": "VETALITY",
+      "clickCountT90": 20175,
+      "availableDateString": "2025-08-21"
+    },
+    {
+      "parentAsin": "B0GQ9LFZ76",
+      "fbaFee": 1.471198,
+      "clickConversionRate": 0.195219439,
+      "availableDate": "2025-10-30",
+      "title": "Yeast Infection Treatment for Dog Natural Dog Yeast Infection Relief for Itchy Skin & Ear - Allergy & Paw Itching Soothes Irritation & Reduces Inflammation Herbal Dog Supplement Drops",
+      "asinUrl": "https://www.amazon.com/dp/B0FYFKCG32",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Health Supplies > Supplements & Vitamins > Herbal Supplements"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6495,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/51qNS21vKiL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 2247,
+      "shippingFee": 4.336286,
+      "sourceType": "amazon",
+      "price": 16.565023046,
+      "ratings": 151,
+      "imageUrl": "https://m.media-amazon.com/images/I/51qNS21vKiL.jpg",
+      "clickConversionRateComposite": 0.277619667,
+      "clickCountT7": 639,
+      "asin": "B0FYFKCG32",
+      "brand": "PETRIVIUM",
+      "clickCountT90": 24464,
+      "availableDateString": "2025-10-30"
+    },
+    {
+      "parentAsin": "B0DWY41WPR",
+      "fbaFee": 2.730472,
+      "clickConversionRate": 0.19311981,
+      "availableDate": "2025-02-12",
+      "title": "KONG Jerky Chicken Md/Lg 5 oz Pack of 2",
+      "asinUrl": "https://www.amazon.com/dp/B0DWY41WPR",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Treats > Jerky"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.5168,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/417KdDW8Y6L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 2194,
+      "shippingFee": 5.93939,
+      "sourceType": "amazon",
+      "price": 17.940262146,
+      "ratings": 144,
+      "imageUrl": "https://m.media-amazon.com/images/I/417KdDW8Y6L.jpg",
+      "clickConversionRateComposite": 0.277169056,
+      "clickCountT7": 926,
+      "asin": "B0DWY41WPR",
+      "brand": "KONG",
+      "clickCountT90": 11617,
+      "availableDateString": "2025-02-12"
+    },
+    {
+      "parentAsin": "B0F5M6L4TH",
+      "fbaFee": 2.981932,
+      "clickConversionRate": 0.24927075,
+      "availableDate": "2025-04-19",
+      "title": "Salmon Snax Dog Treats Smoked Crispy Salmon Skin 12 oz 100% Atlantic Salmon All Natural Single-Protein Grain & Gluten Free Omega-3 Rich No Fillers Resealable Bag Made in USA",
+      "asinUrl": "https://www.amazon.com/dp/B0F5M6L4TH",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Treats > Cookies, Biscuits & Snacks"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.4603,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/413D7mehfAL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 1707,
+      "shippingFee": 7.576604,
+      "sourceType": "amazon",
+      "price": 19.560388745,
+      "ratings": 164,
+      "imageUrl": "https://m.media-amazon.com/images/I/413D7mehfAL.jpg",
+      "clickConversionRateComposite": 0.343896058,
+      "clickCountT7": 652,
+      "asin": "B0F5M6L4TH",
+      "brand": "SALMON SNAX",
+      "clickCountT90": 9518,
+      "availableDateString": "2025-04-19"
+    },
+    {
+      "parentAsin": "B0DCXLQ7V2",
+      "fbaFee": 2.544494,
+      "clickConversionRate": 0.263623058,
+      "availableDate": "2025-07-24",
+      "title": "OH NORMAN! Dog Dental Wipes - Vet-Approved Pet Dental Finger Wipes for Oral Hygiene & Fresh Breath - Alternative to Finger Toothbrush for Dogs - No Fuss Dog Cleaning Supplies for Daily Use - 50 pcs",
+      "asinUrl": "https://www.amazon.com/dp/B0DCXLQ7V2",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Health Supplies > Dental Care > Toothbrushes"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.5904,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41JOHFxuWcL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 3349,
+      "shippingFee": 4.514598,
+      "sourceType": "amazon",
+      "price": 17.23191108,
+      "ratings": 145,
+      "imageUrl": "https://m.media-amazon.com/images/I/41JOHFxuWcL.jpg",
+      "clickConversionRateComposite": 0.349628997,
+      "clickCountT7": 935,
+      "asin": "B0DCXLQ7V2",
+      "brand": "OH NORMAN!",
+      "clickCountT90": 9802,
+      "availableDateString": "2025-07-24"
+    },
+    {
+      "parentAsin": "B0FDNG4WNH",
+      "fbaFee": 3.509019,
+      "clickConversionRate": 0.083273004,
+      "availableDate": "2025-06-18",
+      "title": "Himalayan Dog Chew Advent Calendar for Pets - Natural Treats Dog Advent Calendar 2025 Flavored Yogurt Sticks and Churros Christmas Holiday Gift Box for All Breeds 12 Full Sized Chews for Dogs",
+      "asinUrl": "https://www.amazon.com/dp/B0FDNG4WNH",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Treats > Cookies, Biscuits & Snacks"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.5726,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/516z8HXHeqL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 109,
+      "shippingFee": 6.269479,
+      "sourceType": "amazon",
+      "price": 22.874570128,
+      "ratings": 190,
+      "imageUrl": "https://m.media-amazon.com/images/I/516z8HXHeqL.jpg",
+      "clickConversionRateComposite": 0.141431993,
+      "clickCountT7": 16,
+      "asin": "B0FDNG4WNH",
+      "brand": "HIMALAYAN DOG CHEW",
+      "clickCountT90": 2755,
+      "availableDateString": "2025-06-18"
+    },
+    {
+      "parentAsin": "B0CGHKHYK6",
+      "fbaFee": 3.616572,
+      "clickConversionRate": 0.168099016,
+      "availableDate": "2023-09-04",
+      "title": "Woyamay 4 Pack Flea Collar for Dogs Flea and Tick Prevention for Dogs 32 Months Dog Flea and Tick Treatment Adjustable Dog Flea Collars Dog Flea Treatment Collar Flea Treatment for Dogs Black",
+      "asinUrl": "https://www.amazon.com/dp/B0CGHKHYK6",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Collars, Harnesses & Leashes > Collars > Basic Collars"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6665,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/51ylfnFcY1L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 176,
+      "shippingFee": 4.683249,
+      "sourceType": "amazon",
+      "price": 24.881802976,
+      "ratings": 199,
+      "imageUrl": "https://m.media-amazon.com/images/I/51ylfnFcY1L.jpg",
+      "clickConversionRateComposite": 0.253176731,
+      "clickCountT7": 69,
+      "asin": "B0CGHKHYK6",
+      "brand": "WOYAMAY",
+      "clickCountT90": 358,
+      "availableDateString": "2023-09-04"
+    },
+    {
+      "parentAsin": "B0DGB3KFDF",
+      "fbaFee": 5.887774,
+      "clickConversionRate": 0.41632811,
+      "availableDate": "2024-09-24",
+      "title": "Fi Series 3 Charging Base - Bluetooth GPS Dog Tracker and Activity Monitor Charger",
+      "asinUrl": "https://www.amazon.com/dp/B0DGB3KFDF",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Apparel & Accessories"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.7299,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/21Jk2gHUVEL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 584,
+      "shippingFee": 4.518503,
+      "sourceType": "amazon",
+      "price": 38.521185859,
+      "ratings": 132,
+      "imageUrl": "https://m.media-amazon.com/images/I/21Jk2gHUVEL.jpg",
+      "clickConversionRateComposite": 0.541637109,
+      "clickCountT7": 187,
+      "asin": "B0DGB3KFDF",
+      "brand": "FI",
+      "clickCountT90": 2650,
+      "availableDateString": "2024-09-24"
+    },
+    {
+      "parentAsin": "B0DY7RT3PP",
+      "fbaFee": 5.453239,
+      "clickConversionRate": 0.253732235,
+      "availableDate": "2025-10-10",
+      "title": "Puppy Pads XL 100 Count Dog Pee Pads Extra Large 34x28 Pee Pads for Dogs X-Large Disposable Dog Training Pads Super Absorbent&Leak-Proof Quick-Dry Potty Piddle Pads for Doggy Cats Pet Supplies",
+      "asinUrl": "https://www.amazon.com/dp/B0FPC5SYS4",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Litter & Housebreaking > Training Pads & Trays > Disposable Training Pads"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.4844,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/511WRVAgkqL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 4546,
+      "shippingFee": 13.28911,
+      "sourceType": "amazon",
+      "price": 36.346811872,
+      "ratings": 158,
+      "imageUrl": "https://m.media-amazon.com/images/I/511WRVAgkqL.jpg",
+      "clickConversionRateComposite": 0.365948265,
+      "clickCountT7": 1836,
+      "asin": "B0FPC5SYS4",
+      "brand": "OOMICAT",
+      "clickCountT90": 15133,
+      "availableDateString": "2025-10-10"
+    },
+    {
+      "parentAsin": "B0CYT8DRQG",
+      "fbaFee": 6.663944,
+      "clickConversionRate": 0.10164856,
+      "availableDate": "2023-10-09",
+      "title": "rabbitgoo Dog Car Barrier for SUVs Adjustable Large Pet Gate Universal-Fit Divider Cargo Net Heavy-Duty Wire Mesh Dog Barrier SUV Van Vehicles Subaru Car Accessories Safety Travel Triple Folding",
+      "asinUrl": "https://www.amazon.com/dp/B0CKQV4R3C",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Carriers & Travel Products > Car Travel Accessories > Barriers"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6424,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/51NBxEiCdfL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 2894,
+      "shippingFee": 8.933611,
+      "sourceType": "amazon",
+      "price": 43.616129395,
+      "ratings": 137,
+      "imageUrl": "https://m.media-amazon.com/images/I/51NBxEiCdfL.jpg",
+      "clickConversionRateComposite": 0.17192507,
+      "clickCountT7": 933,
+      "asin": "B0CKQV4R3C",
+      "brand": "RABBITGOO",
+      "clickCountT90": 11166,
+      "availableDateString": "2023-10-09"
+    },
+    {
+      "parentAsin": "B0CTB3K4H3",
+      "fbaFee": 2.849969,
+      "clickConversionRate": 0.171226153,
+      "availableDate": "2025-02-24",
+      "title": "Zesty Paws Flea and Tick Shampoo for Dogs - Veterinarian Formulated Flea Shampoo for Dogs to Kill Fleas Ticks & Their Eggs - Soothes Itchy & Irritated Dog Skin - Cedarwood Rosemary & Peppermint Oil",
+      "asinUrl": "https://www.amazon.com/dp/B0DY8DGZ1G",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Grooming > Shampoos & Conditioners > Shampoos"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.5374,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/31PtrqC-8SL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 2627,
+      "shippingFee": 5.942139,
+      "sourceType": "amazon",
+      "price": 19.00540334,
+      "ratings": 104,
+      "imageUrl": "https://m.media-amazon.com/images/I/31PtrqC-8SL.jpg",
+      "clickConversionRateComposite": 0.253689109,
+      "clickCountT7": 1392,
+      "asin": "B0DY8DGZ1G",
+      "brand": "ZESTY PAWS",
+      "clickCountT90": 8522,
+      "availableDateString": "2025-02-24"
+    },
+    {
+      "parentAsin": "B0F3HRXL26",
+      "fbaFee": 5.319759,
+      "clickConversionRate": 0.222241549,
+      "availableDate": "2024-12-12",
+      "title": "Puppy Pads Extra Large 36x51 40 Count Pee Pads for Dogs & Cats Disposable Thicken Pet Training Pads for Doggie Rabbits Incontinence Underpads Ultra Absorbent & Quick-Dry Leakproof Potty Pad",
+      "asinUrl": "https://www.amazon.com/dp/B0DQ859PPQ",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Litter & Housebreaking > Training Pads & Trays > Disposable Training Pads"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.5762,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/51M9rx+ea5L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 915,
+      "shippingFee": 10.828757,
+      "sourceType": "amazon",
+      "price": 38.095462522,
+      "ratings": 172,
+      "imageUrl": "https://m.media-amazon.com/images/I/51M9rx+ea5L.jpg",
+      "clickConversionRateComposite": 0.332143459,
+      "clickCountT7": 390,
+      "asin": "B0DQ859PPQ",
+      "brand": "CAHUDIKIC",
+      "clickCountT90": 5914,
+      "availableDateString": "2024-12-12"
+    },
+    {
+      "parentAsin": "B0FS6VPXXD",
+      "fbaFee": 3.020508,
+      "clickConversionRate": 0.071172193,
+      "availableDate": "2025-09-22",
+      "title": "2-in-1 Dog & Cat Nail Clippers and Grinder with Light Upgraded Safety Guard to Avoid Overcutting Sharp Blade Painless Quiet Pet Nail Claw Trimmers Professional Grooming Tool for Large Small Pets",
+      "asinUrl": "https://www.amazon.com/dp/B0FS1TX2XL",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Grooming > Claw Care"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.7281,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41ooqtVsURL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 12500,
+      "shippingFee": 4.805743,
+      "sourceType": "amazon",
+      "price": 28.778439882,
+      "ratings": 158,
+      "imageUrl": "https://m.media-amazon.com/images/I/41ooqtVsURL.jpg",
+      "clickConversionRateComposite": 0.124078664,
+      "clickCountT7": 3111,
+      "asin": "B0FS1TX2XL",
+      "brand": "PICKY ZOOM",
+      "clickCountT90": 47460,
+      "availableDateString": "2025-09-22"
+    },
+    {
+      "parentAsin": "B0FQK536GB",
+      "fbaFee": 2.746691,
+      "clickConversionRate": 0.218635321,
+      "availableDate": "2024-06-27",
+      "title": "Brutus Chicken Broth Liquid for Dogs - All Natural Chicken Bone Broth for Dogs with Chondroitin Glucosamine Turmeric -Human Grade Dog Food Toppers for Picky Eaters & Dry Food -Tasty & Nutritious",
+      "asinUrl": "https://www.amazon.com/dp/B0D87KQ1XL",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Food > Food Toppers"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.4236,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/51af6xveI4L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 4506,
+      "shippingFee": 8.234215,
+      "sourceType": "amazon",
+      "price": 19.04945976,
+      "ratings": 149,
+      "imageUrl": "https://m.media-amazon.com/images/I/51af6xveI4L.jpg",
+      "clickConversionRateComposite": 0.30678649,
+      "clickCountT7": 1860,
+      "asin": "B0D87KQ1XL",
+      "brand": "BRUTUS BONE BROTH",
+      "clickCountT90": 12866,
+      "availableDateString": "2024-06-27"
+    },
+    {
+      "parentAsin": "B0F46421W8",
+      "fbaFee": 0.0,
+      "clickConversionRate": 0.066708565,
+      "availableDate": "2025-04-08",
+      "title": "Say Good Bye to Tapeworms in Dogs and Cats with GiarCidia Prazi for 60 MLS Liquid - Include 3 ml Dropper with Cap",
+      "asinUrl": "https://www.amazon.com/dp/B0F46421W8",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Health Supplies > Wormers"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.0,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41F9I1ixL7L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 4285,
+      "shippingFee": 0.0,
+      "sourceType": "amazon",
+      "price": 37.319804811,
+      "ratings": 162,
+      "imageUrl": "https://m.media-amazon.com/images/I/41F9I1ixL7L.jpg",
+      "clickConversionRateComposite": 0.117234423,
+      "clickCountT7": 1231,
+      "asin": "B0F46421W8",
+      "brand": "GIARCIDIA",
+      "clickCountT90": 16747,
+      "availableDateString": "2025-04-08"
+    },
+    {
+      "parentAsin": "B0FP5M2KXQ",
+      "fbaFee": 2.06948,
+      "clickConversionRate": 0.203737592,
+      "availableDate": "2025-08-29",
+      "title": "Chew + Heal Labs Hydrocortisone Hot Spot Spray for Dogs - Itch Relief 4 oz with Pramoxine - Soothes Irritated Skin Allergies Dermatitis Flea Bites Made in USA",
+      "asinUrl": "https://www.amazon.com/dp/B0FP5R2V4B",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Health Supplies > Itch Remedies"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.5705,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41D3P7htHtL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 2600,
+      "shippingFee": 4.39713,
+      "sourceType": "amazon",
+      "price": 15.054273119,
+      "ratings": 154,
+      "imageUrl": "https://m.media-amazon.com/images/I/41D3P7htHtL.jpg",
+      "clickConversionRateComposite": 0.283683556,
+      "clickCountT7": 801,
+      "asin": "B0FP5R2V4B",
+      "brand": "CHEW + HEAL LABS",
+      "clickCountT90": 14749,
+      "availableDateString": "2025-08-29"
+    },
+    {
+      "parentAsin": "B0D9YXD4B3",
+      "fbaFee": 3.786837,
+      "clickConversionRate": 0.25535828,
+      "availableDate": "2024-07-23",
+      "title": "Nutri Bites Freeze Dried Salmon Dog & Cat Treats 18oz | Healthy Pet Training Treats or Food Topper | All Natural 1 Single Animal Protein High Protein | Premium Bulk Value Pack 510g",
+      "asinUrl": "https://www.amazon.com/dp/B0D9YXD4B3",
+      "categoryNames": [
+        "Pet Supplies > Dogs > Treats > Cookies, Biscuits & Snacks"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.4943,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41WkWuJZmUL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 411,
+      "shippingFee": 8.817903,
+      "sourceType": "amazon",
+      "price": 24.922907404,
+      "ratings": 184,
+      "imageUrl": "https://m.media-amazon.com/images/I/41WkWuJZmUL.jpg",
+      "clickConversionRateComposite": 0.362152136,
+      "clickCountT7": 27,
+      "asin": "B0D9YXD4B3",
+      "brand": "NUTRI BITES",
+      "clickCountT90": 7287,
+      "availableDateString": "2024-07-23"
+    }
+  ]
+}

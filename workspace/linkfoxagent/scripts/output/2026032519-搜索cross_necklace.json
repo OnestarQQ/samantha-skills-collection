@@ -1,0 +1,941 @@
+{
+  "total": 7,
+  "perPage": 50,
+  "sourceType": "keepa",
+  "columns": [
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "asin",
+      "sortable": true,
+      "title": "ASIN"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "parentAsin",
+      "sortable": true,
+      "title": "父ASIN"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "title",
+      "sortable": true,
+      "title": "商品标题"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "imageUrl",
+      "sortable": true,
+      "title": "图片URL（完整URL）"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "productImageUrls",
+      "sortable": true,
+      "title": "商品图片列表"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "urlSlug",
+      "sortable": true,
+      "title": "URL Slug"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "asinUrl",
+      "sortable": true,
+      "title": "亚马逊asin的详情网址"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits",
+      "sortable": true,
+      "title": "月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesRevenue",
+      "sortable": true,
+      "title": "月销售额"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits1MonthAgo",
+      "sortable": true,
+      "title": "1月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits2MonthsAgo",
+      "sortable": true,
+      "title": "2月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits3MonthsAgo",
+      "sortable": true,
+      "title": "3月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits4MonthsAgo",
+      "sortable": true,
+      "title": "4月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits5MonthsAgo",
+      "sortable": true,
+      "title": "5月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits6MonthsAgo",
+      "sortable": true,
+      "title": "6月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits7MonthsAgo",
+      "sortable": true,
+      "title": "7月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits8MonthsAgo",
+      "sortable": true,
+      "title": "8月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits9MonthsAgo",
+      "sortable": true,
+      "title": "9月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits10MonthsAgo",
+      "sortable": true,
+      "title": "10月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits11MonthsAgo",
+      "sortable": true,
+      "title": "11月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits12MonthsAgo",
+      "sortable": true,
+      "title": "12月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "salesRank",
+      "sortable": true,
+      "title": "销售排名"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "salesRank30",
+      "sortable": true,
+      "title": "近30天平均销售排名"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "salesRank90",
+      "sortable": true,
+      "title": "近90天平均销售排名"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "salesRank180",
+      "sortable": true,
+      "title": "近180天平均销售排名"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "rating",
+      "sortable": true,
+      "title": "当前评分（0"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "ratings",
+      "sortable": true,
+      "title": "评分数量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "reviewCount",
+      "sortable": true,
+      "title": "评论数量"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "availableDate",
+      "sortable": true,
+      "title": "上架时间（yyyy-MM-dd HH:mm:ss）"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "lastUpdate",
+      "sortable": true,
+      "title": "最后更新时间（yyyy-MM-dd HH:mm:ss）"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "price",
+      "sortable": true,
+      "title": "当前价格（单位：元，如美元/欧元等）"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "primePrice",
+      "sortable": true,
+      "title": "prime价格"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "currency",
+      "sortable": true,
+      "title": "币种"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "fbaFees",
+      "sortable": true,
+      "title": "FBA配送费（单位：元）"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "profit",
+      "sortable": true,
+      "title": "利润率（百分比，如25"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "fulfillment",
+      "sortable": true,
+      "title": "配送方式(AMZ,FBA,FBM)"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "referralFeePercentage",
+      "sortable": true,
+      "title": "推荐费百分比"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "brand",
+      "sortable": true,
+      "title": "品牌"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "manufacturer",
+      "sortable": true,
+      "title": "制造商"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "buyBoxSellerId",
+      "sortable": true,
+      "title": "购买按钮卖家ID"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "isHazmat",
+      "sortable": true,
+      "title": "是否为危险品"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "isAdultProduct",
+      "sortable": true,
+      "title": "是否为成人产品"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "variationNum",
+      "sortable": true,
+      "title": "变体数量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "sellerNum",
+      "sortable": true,
+      "title": "卖家数"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "rootCategory",
+      "sortable": true,
+      "title": "根类目ID"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "categoryTree",
+      "sortable": true,
+      "title": "类目树"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "categoryTreeId",
+      "sortable": true,
+      "title": "类目树Id"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "packageHeight",
+      "sortable": true,
+      "title": "包装高度（毫米）"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "packageLength",
+      "sortable": true,
+      "title": "包装长度（毫米）"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "packageWidth",
+      "sortable": true,
+      "title": "包装宽度（毫米）"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "packageDimensions",
+      "sortable": true,
+      "title": "包装尺寸"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "packageQuantity",
+      "sortable": true,
+      "title": "包装中商品的数量，不可用时为0或-1。示例: 3"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "packageWeight",
+      "sortable": true,
+      "title": "包装重量（克）"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "weight",
+      "sortable": true,
+      "title": "重量（克）"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "model",
+      "sortable": true,
+      "title": "型号"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "color",
+      "sortable": true,
+      "title": "颜色"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "material",
+      "sortable": true,
+      "title": "产品的材质，指其构造中使用的主要材料"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "dimensionsType",
+      "sortable": true,
+      "title": "尺寸类型"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "dimension",
+      "sortable": true,
+      "title": "尺寸"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "itemHeight",
+      "sortable": true,
+      "title": "商品高度，单位为毫米，不可用时为0或-1。示例: 100"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "itemLength",
+      "sortable": true,
+      "title": "商品长度，单位为毫米，不可用时为0或-1。示例: 100"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "itemWidth",
+      "sortable": true,
+      "title": "商品宽度，单位为毫米，不可用时为0或-1。示例: 100"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "sourceType",
+      "sortable": true,
+      "title": "来源类型：keepa"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "sourceTool",
+      "sortable": true,
+      "title": "来源工具"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "subcategories",
+      "sortable": true,
+      "title": "子类目列表"
+    }
+  ],
+  "costToken": 2340,
+  "totalCount": 7,
+  "currentPage": 1,
+  "type": "productWorkbenches",
+  "products": [
+    {
+      "variationNum": 12,
+      "packageWeight": "18 g",
+      "itemHeight": 5,
+      "rating": 4.7,
+      "packageWidth": 74,
+      "availableDate": "2025-05-19 15:56:00",
+      "salesRank180": 28100,
+      "sourceTool": "keepa",
+      "reviewCount": 215,
+      "price": 12.74,
+      "referralFeePercentage": 20.01,
+      "buyBoxSellerId": "A1AUCN82N7BMR4",
+      "itemWidth": 30,
+      "fbaFees": 3.32,
+      "brand": "VULETO",
+      "isAdultProduct": false,
+      "salesRank30": 24783,
+      "weight": "3 g",
+      "itemLength": 46,
+      "packageHeight": 10,
+      "packageDimensions": "92 x 74 x 10 mm",
+      "monthlySalesRevenue": 10192.0,
+      "sourceType": "keepa",
+      "categoryTreeId": "7141123011:7147443011:3880611:3880841",
+      "lastUpdate": "2026-03-25 19:30:00",
+      "subcategories": [
+        {
+          "code": "3880841",
+          "rank": 4,
+          "label": "Necklaces"
+        },
+        {
+          "code": "7141123011",
+          "rank": 12114,
+          "label": "Clothing, Shoes & Jewelry"
+        }
+      ],
+      "parentAsin": "B0FK4GG83Z",
+      "sellerNum": 1,
+      "color": "Silver",
+      "salesRank90": 27507,
+      "title": "VULETO Baseball Cross Necklace Gifts for Boys Men, Baseball Easter Basket Stuffers Stainless Steel Bible Verse Cross Pendant Chain Drip Christian Religious Jewelry Gifts for Kids Him Teenage Teen 8-12 12-14 Stuff Gear",
+      "dimensionsType": "1.6 inches *1 inch / 24 inches",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/61yd9iddbHL.jpg",
+        "https://m.media-amazon.com/images/I/61Et4WN06KL.jpg",
+        "https://m.media-amazon.com/images/I/71+dNuPhukL.jpg",
+        "https://m.media-amazon.com/images/I/61cRZboO+bL.jpg",
+        "https://m.media-amazon.com/images/I/81+++uBZtKL.jpg",
+        "https://m.media-amazon.com/images/I/71-8TsWXXmL.jpg"
+      ],
+      "ratings": 215,
+      "imageUrl": "https://m.media-amazon.com/images/I/61yd9iddbHL.jpg",
+      "packageLength": 92,
+      "currency": "$",
+      "categoryTree": "Clothing, Shoes & Jewelry:Boys:Jewelry:Necklaces",
+      "salesRank": 12114,
+      "profit": 73.94,
+      "isHazmat": false,
+      "dimension": "46 x 30 x 5 mm",
+      "urlSlug": "VULETO-Stainless-Valentines-Christian-Religious",
+      "asinUrl": "https://www.amazon.com/dp/B0F62JBCZZ",
+      "material": "Stainless Steel",
+      "asin": "B0F62JBCZZ",
+      "fulfillment": "FBA",
+      "rootCategory": 7141123011,
+      "monthlySalesUnits": 800
+    },
+    {
+      "parentAsin": "B0F1YC356J",
+      "sellerNum": 1,
+      "variationNum": 9,
+      "color": "Rustic Cross Necklace",
+      "salesRank90": 28682,
+      "packageWeight": "50 g",
+      "rating": 4.5,
+      "packageWidth": 79,
+      "availableDate": "2025-03-22 15:36:00",
+      "title": "MUSECLOUD 925 Sterling Silver Cross Necklace Men - Oxidized Hammered Cross Pendant with Stainless Steel Box Chain Unique Crucifix Necklaces Jewelry Trendy Thanksgiving Christmas Gifts for Mens Women 18-26 Inch",
+      "dimensionsType": "20 inch (50cm)Chain Average Length for Men",
+      "salesRank180": 23533,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/61NjuET6M1L.jpg",
+        "https://m.media-amazon.com/images/I/810Q3MbykGL.jpg",
+        "https://m.media-amazon.com/images/I/81qD92wDYbL.jpg",
+        "https://m.media-amazon.com/images/I/71q2gCPyDSL.jpg",
+        "https://m.media-amazon.com/images/I/71JPKuYQgiL.jpg",
+        "https://m.media-amazon.com/images/I/71QQJ++qukL.jpg",
+        "https://m.media-amazon.com/images/I/819KOLefxlL.jpg"
+      ],
+      "sourceTool": "keepa",
+      "reviewCount": 289,
+      "ratings": 289,
+      "price": 34.99,
+      "imageUrl": "https://m.media-amazon.com/images/I/61NjuET6M1L.jpg",
+      "referralFeePercentage": 20.01,
+      "buyBoxSellerId": "A19MH2QBAYYRAB",
+      "packageLength": 100,
+      "currency": "$",
+      "categoryTree": "Clothing, Shoes & Jewelry:Men:Jewelry:Necklaces",
+      "packageQuantity": 1,
+      "fbaFees": 3.73,
+      "salesRank": 39082,
+      "profit": 89.34,
+      "brand": "MUSECLOUD",
+      "isHazmat": false,
+      "isAdultProduct": false,
+      "salesRank30": 33270,
+      "urlSlug": "MUSECLOUD-Sterling-Silver-Cross-Necklace",
+      "asinUrl": "https://www.amazon.com/dp/B0DYYPB8RN",
+      "packageHeight": 21,
+      "packageDimensions": "100 x 79 x 21 mm",
+      "monthlySalesRevenue": 13996.0,
+      "material": "Sterling Silver",
+      "sourceType": "keepa",
+      "categoryTreeId": "7141123011:7147441011:3887881:3888121",
+      "lastUpdate": "2026-03-25 15:38:00",
+      "asin": "B0DYYPB8RN",
+      "fulfillment": "FBA",
+      "rootCategory": 7141123011,
+      "subcategories": [
+        {
+          "code": "3888121",
+          "rank": 102,
+          "label": "Necklaces"
+        },
+        {
+          "code": "7141123011",
+          "rank": 39082,
+          "label": "Clothing, Shoes & Jewelry"
+        }
+      ],
+      "monthlySalesUnits": 400
+    },
+    {
+      "parentAsin": "B0F4KB366V",
+      "sellerNum": 1,
+      "variationNum": 3,
+      "color": "black",
+      "salesRank90": 76901,
+      "packageWeight": "18 g",
+      "itemHeight": 3,
+      "rating": 4.7,
+      "packageWidth": 128,
+      "availableDate": "2024-11-22 02:52:00",
+      "title": "ORISPRE Cross Necklace Men Kids Religious Christian Easter Basket Stuffers Teen Boys Gifts Ideas 8 12 14 16 18 13 15 10 11 9 Year Old Birthday Baptism Confirmation Communion Gifts for Teenage Boys",
+      "dimensionsType": "18 inches",
+      "salesRank180": 83559,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/81SORUuixJL.jpg",
+        "https://m.media-amazon.com/images/I/81kkgQ2qkTL.jpg",
+        "https://m.media-amazon.com/images/I/81obb9BLAML.jpg",
+        "https://m.media-amazon.com/images/I/81dA8g8WgSL.jpg",
+        "https://m.media-amazon.com/images/I/816-w8RFUSL.jpg",
+        "https://m.media-amazon.com/images/I/81CBnYbYOwL.jpg"
+      ],
+      "sourceTool": "keepa",
+      "reviewCount": 112,
+      "ratings": 112,
+      "price": 11.99,
+      "imageUrl": "https://m.media-amazon.com/images/I/81SORUuixJL.jpg",
+      "referralFeePercentage": 20.02,
+      "buyBoxSellerId": "AWBQH5F5HTS98",
+      "packageLength": 129,
+      "itemWidth": 20,
+      "currency": "$",
+      "categoryTree": "Clothing, Shoes & Jewelry:Boys:Jewelry:Necklaces",
+      "fbaFees": 3.32,
+      "salesRank": 39177,
+      "profit": 72.31,
+      "brand": "ORISPRE",
+      "isHazmat": false,
+      "isAdultProduct": false,
+      "dimension": "51 x 20 x 3 mm",
+      "salesRank30": 82218,
+      "urlSlug": "ORISPRE-Black-Cross-Necklace-Joshua",
+      "itemLength": 51,
+      "asinUrl": "https://www.amazon.com/dp/B0DGTV5229",
+      "packageHeight": 13,
+      "packageDimensions": "129 x 128 x 13 mm",
+      "monthlySalesRevenue": 3597.0,
+      "material": "Stainless Steel",
+      "sourceType": "keepa",
+      "categoryTreeId": "7141123011:7147443011:3880611:3880841",
+      "lastUpdate": "2026-03-25 18:24:00",
+      "asin": "B0DGTV5229",
+      "fulfillment": "FBA",
+      "rootCategory": 7141123011,
+      "subcategories": [
+        {
+          "code": "3880841",
+          "rank": 15,
+          "label": "Necklaces"
+        },
+        {
+          "code": "7141123011",
+          "rank": 39177,
+          "label": "Clothing, Shoes & Jewelry"
+        }
+      ],
+      "monthlySalesUnits": 300
+    },
+    {
+      "parentAsin": "B0FVF3CR2G",
+      "sellerNum": 1,
+      "variationNum": 15,
+      "color": "Black",
+      "salesRank90": 67921,
+      "packageWeight": "18 g",
+      "rating": 4.4,
+      "packageWidth": 74,
+      "availableDate": "2025-10-31 07:16:00",
+      "title": "Gnamy Soccer Cross Necklace Gifts for Boys Men, Soccer Easter Basket Stuffers Accessories Bible Verse Cross Pendant Chain Birthday Christian Religious Jewelry Gifts for Teenage Teen Son Kids Player Team 8-12 Age Stuff",
+      "dimensionsType": "one size",
+      "salesRank180": 87743,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/61siNzrLVlL.jpg",
+        "https://m.media-amazon.com/images/I/51VKaGcgpiL.jpg",
+        "https://m.media-amazon.com/images/I/81e4OlHUckL.jpg",
+        "https://m.media-amazon.com/images/I/71lrVLIITlL.jpg",
+        "https://m.media-amazon.com/images/I/71rvCXu8zSL.jpg",
+        "https://m.media-amazon.com/images/I/71GU8mftURL.jpg"
+      ],
+      "sourceTool": "keepa",
+      "reviewCount": 57,
+      "ratings": 57,
+      "price": 11.99,
+      "imageUrl": "https://m.media-amazon.com/images/I/61siNzrLVlL.jpg",
+      "referralFeePercentage": 20.02,
+      "buyBoxSellerId": "A1PHL1BU7VKL0H",
+      "packageLength": 92,
+      "currency": "$",
+      "categoryTree": "Clothing, Shoes & Jewelry:Boys:Jewelry:Necklaces",
+      "fbaFees": 3.32,
+      "salesRank": 42697,
+      "profit": 72.31,
+      "brand": "Gnamy",
+      "isHazmat": false,
+      "isAdultProduct": false,
+      "salesRank30": 53429,
+      "urlSlug": "Gnamy-Soccer-Easter-Basket-Stuffers",
+      "weight": "18 g",
+      "asinUrl": "https://www.amazon.com/dp/B0FVF8D1X2",
+      "packageHeight": 11,
+      "packageDimensions": "92 x 74 x 11 mm",
+      "monthlySalesRevenue": 5995.0,
+      "material": "Stainless Steel",
+      "sourceType": "keepa",
+      "categoryTreeId": "7141123011:7147443011:3880611:3880841",
+      "lastUpdate": "2026-03-25 18:00:00",
+      "asin": "B0FVF8D1X2",
+      "fulfillment": "FBA",
+      "rootCategory": 7141123011,
+      "subcategories": [
+        {
+          "code": "3880841",
+          "rank": 17,
+          "label": "Necklaces"
+        },
+        {
+          "code": "7141123011",
+          "rank": 42697,
+          "label": "Clothing, Shoes & Jewelry"
+        }
+      ],
+      "monthlySalesUnits": 500
+    },
+    {
+      "parentAsin": "B0GHPH37CN",
+      "sellerNum": 1,
+      "variationNum": 7,
+      "color": "Silver without Crystals",
+      "salesRank90": 92363,
+      "packageWeight": "32 g",
+      "rating": 4.1,
+      "packageWidth": 81,
+      "availableDate": "2025-11-06 09:20:00",
+      "title": "SHINYY Cross Necklace for Women and Men | Goth Punk Pendant Necklace | Gothic Grunge Religious Jewelry for Him Her (Silver without Crystals)",
+      "dimensionsType": "Standard",
+      "salesRank180": 232598,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/61ytzffKc-L.jpg",
+        "https://m.media-amazon.com/images/I/71qzWx6AkhL.jpg",
+        "https://m.media-amazon.com/images/I/91l2JAejlWL.jpg",
+        "https://m.media-amazon.com/images/I/81XAWWBPr6L.jpg"
+      ],
+      "sourceTool": "keepa",
+      "reviewCount": 20,
+      "ratings": 20,
+      "price": 13.99,
+      "imageUrl": "https://m.media-amazon.com/images/I/61ytzffKc-L.jpg",
+      "referralFeePercentage": 20.01,
+      "buyBoxSellerId": "A15TPZ0MBATQR3",
+      "packageLength": 103,
+      "currency": "$",
+      "categoryTree": "Clothing, Shoes & Jewelry:Women:Jewelry:Necklaces:Pendant Necklaces",
+      "fbaFees": 3.32,
+      "salesRank": 56539,
+      "profit": 76.27,
+      "brand": "SHINYY",
+      "isHazmat": false,
+      "isAdultProduct": false,
+      "salesRank30": 58523,
+      "urlSlug": "SHINYY-Necklace-Pendant-Religious-Jewelry",
+      "weight": "15 g",
+      "asinUrl": "https://www.amazon.com/dp/B0FRY84KW1",
+      "packageHeight": 10,
+      "packageDimensions": "103 x 81 x 10 mm",
+      "monthlySalesRevenue": 5596.0,
+      "material": "Zinc",
+      "sourceType": "keepa",
+      "categoryTreeId": "7141123011:7147440011:7192394011:7454927011:7454934011",
+      "lastUpdate": "2026-03-25 17:28:00",
+      "asin": "B0FRY84KW1",
+      "fulfillment": "FBA",
+      "rootCategory": 7141123011,
+      "subcategories": [
+        {
+          "code": "7454934011",
+          "rank": 219,
+          "label": "Pendant Necklaces"
+        },
+        {
+          "code": "7147441011",
+          "rank": 10775
+        },
+        {
+          "code": "7141123011",
+          "rank": 56539,
+          "label": "Clothing, Shoes & Jewelry"
+        }
+      ],
+      "monthlySalesUnits": 400
+    },
+    {
+      "sellerNum": 1,
+      "variationNum": 0,
+      "color": "Antique Dark Silver Finish",
+      "salesRank90": 103616,
+      "packageWeight": "91 g",
+      "itemHeight": 76,
+      "rating": 4.8,
+      "packageWidth": 78,
+      "availableDate": "2026-01-07 01:44:00",
+      "title": "Hero Company Cross Necklace for Men - ‘Nailed to the Cross Galatians 2:20' Stainless Steel Christian Necklace - Helps Pair Veterans with a Service Dog or Shelter Dog",
+      "dimensionsType": "3\" H × 1.5\" W × 27\" L",
+      "salesRank180": 103616,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/31kzBphmu-L.jpg",
+        "https://m.media-amazon.com/images/I/41l5U8An-uL.jpg",
+        "https://m.media-amazon.com/images/I/416y7jk4t5L.jpg",
+        "https://m.media-amazon.com/images/I/513LLJKU5ZL.jpg",
+        "https://m.media-amazon.com/images/I/4145k5M2VJL.jpg",
+        "https://m.media-amazon.com/images/I/518F5rkJ-kL.jpg",
+        "https://m.media-amazon.com/images/I/51fcCof1vGL.jpg",
+        "https://m.media-amazon.com/images/I/81s72qSMd3L.jpg"
+      ],
+      "sourceTool": "keepa",
+      "reviewCount": 39,
+      "ratings": 39,
+      "price": 31.99,
+      "imageUrl": "https://m.media-amazon.com/images/I/31kzBphmu-L.jpg",
+      "referralFeePercentage": 20.01,
+      "buyBoxSellerId": "A38S8HXUKZP6KI",
+      "packageLength": 105,
+      "itemWidth": 38,
+      "currency": "$",
+      "categoryTree": "Clothing, Shoes & Jewelry:Men:Jewelry:Necklaces",
+      "fbaFees": 3.73,
+      "salesRank": 60607,
+      "profit": 88.34,
+      "brand": "Hero Company",
+      "isHazmat": false,
+      "isAdultProduct": false,
+      "dimension": "686 x 38 x 76 mm",
+      "salesRank30": 75653,
+      "urlSlug": "Hero-Company-Cross-Necklace-Men",
+      "itemLength": 686,
+      "asinUrl": "https://www.amazon.com/dp/B0GF45X6TM",
+      "packageHeight": 26,
+      "packageDimensions": "105 x 78 x 26 mm",
+      "monthlySalesRevenue": 12796.0,
+      "material": "Stainless Steel",
+      "sourceType": "keepa",
+      "categoryTreeId": "7141123011:7147441011:3887881:3888121",
+      "lastUpdate": "2026-03-25 19:30:00",
+      "asin": "B0GF45X6TM",
+      "fulfillment": "FBA",
+      "rootCategory": 7141123011,
+      "subcategories": [
+        {
+          "code": "3888121",
+          "rank": 178,
+          "label": "Necklaces"
+        },
+        {
+          "code": "7141123011",
+          "rank": 60607,
+          "label": "Clothing, Shoes & Jewelry"
+        }
+      ],
+      "monthlySalesUnits": 400
+    },
+    {
+      "variationNum": 10,
+      "packageWeight": "80 g",
+      "itemHeight": 38,
+      "rating": 4.7,
+      "packageWidth": 90,
+      "availableDate": "2025-05-07 18:04:00",
+      "salesRank180": 56950,
+      "sourceTool": "keepa",
+      "reviewCount": 135,
+      "price": 32.99,
+      "referralFeePercentage": 20.01,
+      "buyBoxSellerId": "A26YHZ5V0D6HZ7",
+      "itemWidth": 25,
+      "fbaFees": 3.73,
+      "brand": "GTMJ",
+      "isAdultProduct": false,
+      "salesRank30": 57187,
+      "weight": "28 g",
+      "itemLength": 102,
+      "packageHeight": 32,
+      "packageDimensions": "91 x 90 x 32 mm",
+      "monthlySalesRevenue": 13196.0,
+      "sourceType": "keepa",
+      "categoryTreeId": "7141123011:7147441011:3887881:3888121",
+      "lastUpdate": "2026-03-25 18:34:00",
+      "subcategories": [
+        {
+          "code": "3888121",
+          "rank": 280,
+          "label": "Necklaces"
+        },
+        {
+          "code": "7141123011",
+          "rank": 88942,
+          "label": "Clothing, Shoes & Jewelry"
+        }
+      ],
+      "parentAsin": "B0F64Y84BZ",
+      "sellerNum": 1,
+      "color": "Black",
+      "salesRank90": 56547,
+      "title": "GTMJ Wooden Cross Necklace for Men -Black Ebony Stainless Steel Adjustable Box Chain 24-26in, Spiritual Jewelry Gift for Him, Everyday Wear",
+      "dimensionsType": "Medium",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/61r57WEy+vL.jpg",
+        "https://m.media-amazon.com/images/I/61ydHeXYcNL.jpg",
+        "https://m.media-amazon.com/images/I/61STPB4fY4L.jpg",
+        "https://m.media-amazon.com/images/I/61HMtTEoUwL.jpg",
+        "https://m.media-amazon.com/images/I/71baHUX1KuL.jpg",
+        "https://m.media-amazon.com/images/I/71lrfx-DLfL.jpg"
+      ],
+      "ratings": 135,
+      "imageUrl": "https://m.media-amazon.com/images/I/61r57WEy+vL.jpg",
+      "packageLength": 91,
+      "currency": "$",
+      "categoryTree": "Clothing, Shoes & Jewelry:Men:Jewelry:Necklaces",
+      "salesRank": 88942,
+      "profit": 88.69,
+      "isHazmat": false,
+      "dimension": "102 x 25 x 38 mm",
+      "urlSlug": "GTMJ-Necklace-Stainless-Adjustable-Spiritual",
+      "asinUrl": "https://www.amazon.com/dp/B0F659TKCT",
+      "material": "Stainless Steel",
+      "asin": "B0F659TKCT",
+      "fulfillment": "FBA",
+      "rootCategory": 7141123011,
+      "monthlySalesUnits": 400
+    }
+  ]
+}

@@ -1,0 +1,753 @@
+{
+  "total": 20,
+  "sourceTool": "jiimore",
+  "sourceType": "amazon",
+  "columns": [
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "asin",
+      "sortable": true,
+      "title": "亚马逊商品asin"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "title",
+      "sortable": true,
+      "title": "产品标题"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "asinUrl",
+      "sortable": true,
+      "title": "asin链接"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "parentAsin",
+      "sortable": true,
+      "title": "亚马逊商品父Asin"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "brand",
+      "sortable": true,
+      "title": "品牌"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "price",
+      "sortable": true,
+      "title": "价格"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "imageUrl",
+      "sortable": true,
+      "title": "产品主图"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "marketplaceId",
+      "sortable": true,
+      "title": "站点Id"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "productImageUrls",
+      "sortable": true,
+      "title": "产品图片链接列表"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "categoryNames",
+      "sortable": true,
+      "title": "类目信息"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "clickCountT30",
+      "sortable": true,
+      "title": "月点击量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "clickCountT90",
+      "sortable": true,
+      "title": "季度点击量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "clickCountT7",
+      "sortable": true,
+      "title": "周点击量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "clickConversionRate",
+      "sortable": true,
+      "title": "点击购买转化率"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "clickConversionRateComposite",
+      "sortable": true,
+      "title": "综合转化率"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "fbaFee",
+      "sortable": true,
+      "title": "亚马逊佣金"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "shippingFee",
+      "sortable": true,
+      "title": "Fba运费"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "grossProfitMargin",
+      "sortable": true,
+      "title": "毛利率"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "ratings",
+      "sortable": true,
+      "title": "评论数"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "availableDate",
+      "sortable": true,
+      "title": "上架时间(时间戳)"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "availableDateString",
+      "sortable": true,
+      "title": "上架日期(字符串)"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "sourceType",
+      "sortable": true,
+      "title": "来源类型：amazon"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "sourceTool",
+      "sortable": true,
+      "title": "工具类型：jiimore"
+    }
+  ],
+  "costToken": 1000,
+  "type": "productWorkbenches",
+  "title": "极目产品挖掘列表",
+  "products": [
+    {
+      "parentAsin": "B0DJYN5328",
+      "fbaFee": 1.912954,
+      "clickConversionRate": 0.057304648,
+      "availableDate": "2024-10-12",
+      "title": "PhoneLockPro - Retractable Anti-Theft Phone Holder with Belt Clip Durable Stainless Steel and Zinc Alloy Perfect for Travel Hiking Work and Daily Use Prevent Drops and Protect Against Theft",
+      "asinUrl": "https://www.amazon.com/dp/B0DJYN5328",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.694,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/31Ppe9eVz0L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 1641,
+      "shippingFee": 4.316346,
+      "sourceType": "amazon",
+      "price": 20.354805524,
+      "ratings": 147,
+      "imageUrl": "https://m.media-amazon.com/images/I/31Ppe9eVz0L.jpg",
+      "clickConversionRateComposite": 0.100482348,
+      "clickCountT7": 505,
+      "asin": "B0DJYN5328",
+      "brand": "PHONELOCKPRO",
+      "clickCountT90": 9149,
+      "availableDateString": "2024-10-12"
+    },
+    {
+      "parentAsin": "B0FT4WDZHT",
+      "fbaFee": 4.532549,
+      "clickConversionRate": 0.06068845,
+      "availableDate": "2025-06-27",
+      "title": "ClutchLoop Anti-Theft Phone Tether - Universal Adhesive Anchor Retractable Steel Line and Locking Carabiner (Midnight)",
+      "asinUrl": "https://www.amazon.com/dp/B0FFV932ZL",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.7084,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/31F-9wsnqfL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 12842,
+      "shippingFee": 4.144434,
+      "sourceType": "amazon",
+      "price": 29.752750636,
+      "ratings": 195,
+      "imageUrl": "https://m.media-amazon.com/images/I/31F-9wsnqfL.jpg",
+      "clickConversionRateComposite": 0.106836971,
+      "clickCountT7": 5541,
+      "asin": "B0FFV932ZL",
+      "brand": "CLUTCHLOOP",
+      "clickCountT90": 31748,
+      "availableDateString": "2025-06-27"
+    },
+    {
+      "parentAsin": "B0FDWG936K",
+      "fbaFee": 2.128978,
+      "clickConversionRate": 0.052298589,
+      "availableDate": "2024-12-30",
+      "title": "Clip and Go Strap for Phone With Wallet Crossbody (Detachable RFID Blocking Wallet) - Adjustable Phone Strap w/Soft Silicone Pad Universal Phone Lanyard with 360 Rotatable Tether Tabs for All Phones",
+      "asinUrl": "https://www.amazon.com/dp/B0DRVKYCTX",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6335,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41+nXor6hzL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 132,
+      "shippingFee": 4.166529,
+      "sourceType": "amazon",
+      "price": 17.17445972,
+      "ratings": 163,
+      "imageUrl": "https://m.media-amazon.com/images/I/41+nXor6hzL.jpg",
+      "clickConversionRateComposite": 0.092206328,
+      "clickCountT7": 46,
+      "asin": "B0DRVKYCTX",
+      "brand": "YFWE",
+      "clickCountT90": 615,
+      "availableDateString": "2024-12-30"
+    },
+    {
+      "parentAsin": "B0G2324W8P",
+      "fbaFee": 3.021446,
+      "clickConversionRate": 0.050140069,
+      "availableDate": "2025-11-12",
+      "title": "Sonny Angel Smiski Strap Accessory - Series 2 Glow in The Dark Charm Accessory (1) Assorted Sealed Blind Box Original Mini Figure",
+      "asinUrl": "https://www.amazon.com/dp/B0G2324W8P",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Décor > Phone Charms"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6637,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/31GEPSuvn-L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 5135,
+      "shippingFee": 3.640363,
+      "sourceType": "amazon",
+      "price": 19.808873459,
+      "ratings": 20,
+      "imageUrl": "https://m.media-amazon.com/images/I/31GEPSuvn-L.jpg",
+      "clickConversionRateComposite": 0.08903752,
+      "clickCountT7": 1688,
+      "asin": "B0G2324W8P",
+      "brand": "SONNY ANGEL",
+      "clickCountT90": 17254,
+      "availableDateString": "2025-11-12"
+    },
+    {
+      "parentAsin": "B0F9NM16ZD",
+      "fbaFee": 2.454645,
+      "clickConversionRate": 0.021442836,
+      "availableDate": "2025-05-23",
+      "title": "Crystal Phone Strap Crossbody and Wrist Lanyard Anti Theft Layered Strap Crossbody & Wrist Strap Cell Phone Neck for Women (Colour)",
+      "asinUrl": "https://www.amazon.com/dp/B0F9NNYC64",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6271,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41VhYqrwjJL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 5196,
+      "shippingFee": 3.591745,
+      "sourceType": "amazon",
+      "price": 16.210649471,
+      "ratings": 152,
+      "imageUrl": "https://m.media-amazon.com/images/I/41VhYqrwjJL.jpg",
+      "clickConversionRateComposite": 0.040212654,
+      "clickCountT7": 1998,
+      "asin": "B0F9NNYC64",
+      "brand": "FUAHXYES",
+      "clickCountT90": 17575,
+      "availableDateString": "2025-05-23"
+    },
+    {
+      "parentAsin": "B0GLGYBBMH",
+      "fbaFee": 1.090836,
+      "clickConversionRate": 0.057854233,
+      "availableDate": "2025-07-07",
+      "title": "GMETINK 3-in-1 Cell Phone Lanyard 1 Pack + Wrist Strap 1 Pack - Convertible Crossbody Strap with Locking Knob Friendly Quick Release Adjustable Neck Lanyard for Gym/Work/Travel Essentials",
+      "asinUrl": "https://www.amazon.com/dp/B0FGX3TR5P",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.7016,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/51uPSy9FAZL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 33,
+      "shippingFee": 3.541048,
+      "sourceType": "amazon",
+      "price": 15.522359409,
+      "ratings": 120,
+      "imageUrl": "https://m.media-amazon.com/images/I/51uPSy9FAZL.jpg",
+      "clickConversionRateComposite": 0.100710588,
+      "clickCountT7": 28,
+      "asin": "B0FGX3TR5P",
+      "brand": "GMETINK",
+      "clickCountT90": 491,
+      "availableDateString": "2025-07-07"
+    },
+    {
+      "parentAsin": "B0DX6QL3ZW",
+      "fbaFee": 2.259383,
+      "clickConversionRate": 0.027969816,
+      "availableDate": "2025-02-14",
+      "title": "Fancy Beaded Cell Phone Wrist Strap Hands-Free Cute Wristlet Chain Bracelet Detachable Lanyard for iPhone Samsung and Most Smartphones - Anti-Lost Versatile Charm for Bag | White Flower&Pearls",
+      "asinUrl": "https://www.amazon.com/dp/B0DX67FCKG",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6284,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/31-QcaOqfiL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 1209,
+      "shippingFee": 3.563677,
+      "sourceType": "amazon",
+      "price": 15.668654893,
+      "ratings": 131,
+      "imageUrl": "https://m.media-amazon.com/images/I/31-QcaOqfiL.jpg",
+      "clickConversionRateComposite": 0.051755247,
+      "clickCountT7": 460,
+      "asin": "B0DX67FCKG",
+      "brand": "LONG POND",
+      "clickCountT90": 6189,
+      "availableDateString": "2025-02-14"
+    },
+    {
+      "parentAsin": "B0DLL84QJZ",
+      "fbaFee": 1.309948,
+      "clickConversionRate": 0.031781651,
+      "availableDate": "2024-08-31",
+      "title": "Phone Lanyard Crossbody with Leather Zipper wallet 2 Phone Tabs 360 rotation Premium Metal Buckles Anti theft Adjustable Lanyard for All Phones Skin-Friendly Neck Strap Stylish(Travel/Gym)",
+      "asinUrl": "https://www.amazon.com/dp/B0DFTH1KTG",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.7016,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41VnJT-Hq4L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 972,
+      "shippingFee": 4.28111,
+      "sourceType": "amazon",
+      "price": 18.73469989,
+      "ratings": 151,
+      "imageUrl": "https://m.media-amazon.com/images/I/41VnJT-Hq4L.jpg",
+      "clickConversionRateComposite": 0.058375342,
+      "clickCountT7": 329,
+      "asin": "B0DFTH1KTG",
+      "brand": "COKNUMBER",
+      "clickCountT90": 2576,
+      "availableDateString": "2024-08-31"
+    },
+    {
+      "parentAsin": "B0DL5KH8S1",
+      "fbaFee": 2.35142,
+      "clickConversionRate": 0.024204577,
+      "availableDate": "2024-10-28",
+      "title": "Mouse Ears Crossbody Phone Lanyard - Adjustable Shoulder Neck Strap [Works with All Phones] Hands-Free Cell Phone Strap - Neck Chain Holder for iPhone 16/15/14/13 Pro/S24 Ultra",
+      "asinUrl": "https://www.amazon.com/dp/B0DL5KH8S1",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.5711,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41QArMhFqYL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 1799,
+      "shippingFee": 4.145731,
+      "sourceType": "amazon",
+      "price": 15.146742888,
+      "ratings": 61,
+      "imageUrl": "https://m.media-amazon.com/images/I/41QArMhFqYL.jpg",
+      "clickConversionRateComposite": 0.045134144,
+      "clickCountT7": 460,
+      "asin": "B0DL5KH8S1",
+      "brand": "ZREVSB",
+      "clickCountT90": 5735,
+      "availableDateString": "2024-10-28"
+    },
+    {
+      "parentAsin": "B0FT4WDZHT",
+      "fbaFee": 4.415886,
+      "clickConversionRate": 0.051537646,
+      "availableDate": "2023-08-17",
+      "title": "ClutchLoop Anti-Theft Phone Tether - Universal Adhesive Anchor Retractable Steel Line and Locking Carabiner (White)",
+      "asinUrl": "https://www.amazon.com/dp/B0CFW3BBH5",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6897,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/31+miOYq4nL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 266,
+      "shippingFee": 4.509106,
+      "sourceType": "amazon",
+      "price": 28.757493053,
+      "ratings": 195,
+      "imageUrl": "https://m.media-amazon.com/images/I/31+miOYq4nL.jpg",
+      "clickConversionRateComposite": 0.090974515,
+      "clickCountT7": 95,
+      "asin": "B0CFW3BBH5",
+      "brand": "CLUTCHLOOP",
+      "clickCountT90": 1038,
+      "availableDateString": "2023-08-17"
+    },
+    {
+      "parentAsin": "B0FT4WDZHT",
+      "fbaFee": 4.549239,
+      "clickConversionRate": 0.041792591,
+      "availableDate": "2023-08-17",
+      "title": "ClutchLoop Anti-Theft Phone Tether - Universal Adhesive Anchor Retractable Steel Line and Locking Carabiner - Secure for Travel Festivals Content Creation & Daily Protection.",
+      "asinUrl": "https://www.amazon.com/dp/B0CFW1X5NM",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6976,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/31MVQfh7NCL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 411,
+      "shippingFee": 4.248394,
+      "sourceType": "amazon",
+      "price": 29.089149029,
+      "ratings": 195,
+      "imageUrl": "https://m.media-amazon.com/images/I/31MVQfh7NCL.jpg",
+      "clickConversionRateComposite": 0.075319544,
+      "clickCountT7": 167,
+      "asin": "B0CFW1X5NM",
+      "brand": "CLUTCHLOOP",
+      "clickCountT90": 827,
+      "availableDateString": "2023-08-17"
+    },
+    {
+      "parentAsin": "B0DJQ2C949",
+      "fbaFee": 5.438499,
+      "clickConversionRate": 0.024097705,
+      "availableDate": "2023-05-29",
+      "title": "Save the Girls Clip and Go Phone Chain with Pouch (White - Gold Pouch) Stylish Phone Lanyard Crossbody with Wallet for Women Hands-Free Carrying and Adjustable Crossbody Chain Strap",
+      "asinUrl": "https://www.amazon.com/dp/B0C6LTKXKC",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.72,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/31MmWhgYN4L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 2186,
+      "shippingFee": 4.504946,
+      "sourceType": "amazon",
+      "price": 35.510032144,
+      "ratings": 197,
+      "imageUrl": "https://m.media-amazon.com/images/I/31MmWhgYN4L.jpg",
+      "clickConversionRateComposite": 0.045356473,
+      "clickCountT7": 730,
+      "asin": "B0C6LTKXKC",
+      "brand": "SAVE THE GIRLS",
+      "clickCountT90": 5340,
+      "availableDateString": "2023-05-29"
+    },
+    {
+      "parentAsin": "B0DSM35RLS",
+      "fbaFee": 2.293439,
+      "clickConversionRate": 0.021307406,
+      "availableDate": "2024-07-25",
+      "title": "Sonix x Sanrio Dust Plugs - USB C + Lightning Compatible - Sanrio Silicone Character Charging Port Charms (3 Pack) - Hello Kitty Cinnamoroll Kuromi",
+      "asinUrl": "https://www.amazon.com/dp/B0DB6QCZTS",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Décor > Phone Charms"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6329,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/413GgNHsvcL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 678,
+      "shippingFee": 3.336008,
+      "sourceType": "amazon",
+      "price": 15.332896506,
+      "ratings": 191,
+      "imageUrl": "https://m.media-amazon.com/images/I/413GgNHsvcL.jpg",
+      "clickConversionRateComposite": 0.040086721,
+      "clickCountT7": 356,
+      "asin": "B0DB6QCZTS",
+      "brand": "SONIX",
+      "clickCountT90": 3966,
+      "availableDateString": "2024-07-25"
+    },
+    {
+      "parentAsin": "B0DDK9JVZ8",
+      "fbaFee": 2.408986,
+      "clickConversionRate": 0.03037498,
+      "availableDate": "2024-09-29",
+      "title": "ROCONTRIP 2 In 1 Adjustable Phone Lanyard Crossbody Extended Phone Chain and Wrist Strap With Metal Tether Tab For All Phones Heavy-Duty iPhone Lanyard Chain for women shopping travelling & Travel",
+      "asinUrl": "https://www.amazon.com/dp/B0DDKB4Z5S",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6211,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41A-BhEwg3L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 373,
+      "shippingFee": 3.634574,
+      "sourceType": "amazon",
+      "price": 15.949233541,
+      "ratings": 109,
+      "imageUrl": "https://m.media-amazon.com/images/I/41A-BhEwg3L.jpg",
+      "clickConversionRateComposite": 0.055909066,
+      "clickCountT7": 232,
+      "asin": "B0DDKB4Z5S",
+      "brand": "ROCONTRIP",
+      "clickCountT90": 1468,
+      "availableDateString": "2024-09-29"
+    },
+    {
+      "parentAsin": "B0F2HFR83S",
+      "fbaFee": 1.181777,
+      "clickConversionRate": 0.024629879,
+      "availableDate": "2025-03-26",
+      "title": "Elrvaga Adjustable Anti-Theft Phone Lanyard Neck & Crossbody Strap with 0.2mm Metal Tab & Comfort-Fit 8mm Rope (Fog Blue)",
+      "asinUrl": "https://www.amazon.com/dp/B0F2HHM9G5",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6767,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/510ecXdLcRL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 2564,
+      "shippingFee": 4.042631,
+      "sourceType": "amazon",
+      "price": 16.158299495,
+      "ratings": 128,
+      "imageUrl": "https://m.media-amazon.com/images/I/510ecXdLcRL.jpg",
+      "clickConversionRateComposite": 0.045879086,
+      "clickCountT7": 1451,
+      "asin": "B0F2HHM9G5",
+      "brand": "ELRVAGA",
+      "clickCountT90": 5273,
+      "availableDateString": "2025-03-26"
+    },
+    {
+      "parentAsin": "B0F7RJCJJH",
+      "fbaFee": 1.187474,
+      "clickConversionRate": 0.047735286,
+      "availableDate": "2025-05-07",
+      "title": "Hand Wrist Strap Lanyard Built in USB-C Fast Charging Cable Reflective Nylon Braid Anti Theft Phone Camera Strap Travel Photographers Rope for Phone DSLR DJI Rotatable Metal Buckles (0.9FT)",
+      "asinUrl": "https://www.amazon.com/dp/B0F7RJCJJH",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6608,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/419NbM5FmDL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 364,
+      "shippingFee": 4.003414,
+      "sourceType": "amazon",
+      "price": 15.301909781,
+      "ratings": 83,
+      "imageUrl": "https://m.media-amazon.com/images/I/419NbM5FmDL.jpg",
+      "clickConversionRateComposite": 0.084804907,
+      "clickCountT7": 118,
+      "asin": "B0F7RJCJJH",
+      "brand": "SIKAI CASE",
+      "clickCountT90": 1599,
+      "availableDateString": "2025-05-07"
+    },
+    {
+      "parentAsin": "B0DGGDMMY5",
+      "fbaFee": 2.385233,
+      "clickConversionRate": 0.040896626,
+      "availableDate": "2024-07-02",
+      "title": "Derraffina Metal Phone Chain Crossbody Detachable Phone Lanyard with 1*Wrist Strap & 2* Tether Tabs for iPhone and Smartphones (Gold Extend)",
+      "asinUrl": "https://www.amazon.com/dp/B0D8H745MF",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.7042,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41mnTdU3M2L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 456,
+      "shippingFee": 3.731415,
+      "sourceType": "amazon",
+      "price": 20.671893527,
+      "ratings": 114,
+      "imageUrl": "https://m.media-amazon.com/images/I/41mnTdU3M2L.jpg",
+      "clickConversionRateComposite": 0.073914364,
+      "clickCountT7": 187,
+      "asin": "B0D8H745MF",
+      "brand": "DERRAFFINA",
+      "clickCountT90": 2002,
+      "availableDateString": "2024-07-02"
+    },
+    {
+      "parentAsin": "B0GF86LQLP",
+      "fbaFee": 2.848236,
+      "clickConversionRate": 0.14347079,
+      "availableDate": "2025-11-19",
+      "title": "MoKo Anti-theft Phone Tether Phone Lanyard Retractable Steel Line Cellphone Strap with Locking Carabiner and Metal 360 Tether Tab for Outdoor Skiing Hiking Climbing Fishing Black",
+      "asinUrl": "https://www.amazon.com/dp/B0G2XJ1NYW",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6568,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41YufePZp6L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 1138,
+      "shippingFee": 3.737227,
+      "sourceType": "amazon",
+      "price": 19.183793897,
+      "ratings": 149,
+      "imageUrl": "https://m.media-amazon.com/images/I/41YufePZp6L.jpg",
+      "clickConversionRateComposite": 0.220334058,
+      "clickCountT7": 230,
+      "asin": "B0G2XJ1NYW",
+      "brand": "MOKO",
+      "clickCountT90": 2327,
+      "availableDateString": "2025-11-19"
+    },
+    {
+      "parentAsin": "B0DQCN8JVR",
+      "fbaFee": 1.203805,
+      "clickConversionRate": 0.026294564,
+      "availableDate": "2024-12-13",
+      "title": "BLACK PATHON Phone Charm Strap With Metal Chain Detachable Wrist Strap For iPhone Anti Theft Strap Phone Chain Wristlet",
+      "asinUrl": "https://www.amazon.com/dp/B0DPJRT2PP",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6965,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41Ln5qq8lHL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 3397,
+      "shippingFee": 3.559249,
+      "sourceType": "amazon",
+      "price": 15.691381405,
+      "ratings": 153,
+      "imageUrl": "https://m.media-amazon.com/images/I/41Ln5qq8lHL.jpg",
+      "clickConversionRateComposite": 0.048811624,
+      "clickCountT7": 1358,
+      "asin": "B0DPJRT2PP",
+      "brand": "BLACK PATHON",
+      "clickCountT90": 7336,
+      "availableDateString": "2024-12-13"
+    },
+    {
+      "parentAsin": "B0FZVS84NL",
+      "fbaFee": 2.30932,
+      "clickConversionRate": 0.038588754,
+      "availableDate": "2025-04-01",
+      "title": "Manna Joy Phone Lanyard Crossbody with 2 Hanging Loops: Metal Buckle Adjustable Skin-Friendly Cell Phone Strap for iPhone Around Hands-Free Universal Anti Theft Neck Lanyards For Outdoor Travel Black",
+      "asinUrl": "https://www.amazon.com/dp/B0F38CL43W",
+      "categoryNames": [
+        "Cell Phones & Accessories > Accessories > Lanyards & Wrist Straps"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.7453,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41j98CyDX5L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 217,
+      "shippingFee": 3.748169,
+      "sourceType": "amazon",
+      "price": 23.776877285,
+      "ratings": 171,
+      "imageUrl": "https://m.media-amazon.com/images/I/41j98CyDX5L.jpg",
+      "clickConversionRateComposite": 0.070302286,
+      "clickCountT7": 1,
+      "asin": "B0F38CL43W",
+      "brand": "MANNA JOY",
+      "clickCountT90": 2284,
+      "availableDateString": "2025-04-01"
+    }
+  ]
+}

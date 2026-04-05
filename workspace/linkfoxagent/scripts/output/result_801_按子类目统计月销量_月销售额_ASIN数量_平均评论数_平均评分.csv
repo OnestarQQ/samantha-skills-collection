@@ -1,0 +1,2 @@
+﻿错误信息
+"执行分析查询失败: ErrorType:SyntaxError.ErrorPosition,line:9,column:19.ErrorMessage:line 9:19: Cannot cast varchar to array(json)"

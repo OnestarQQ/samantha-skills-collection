@@ -1,0 +1,26 @@
+{
+  "tables": [
+    {
+      "data": [
+        {
+          "error": "执行分析查询失败: ErrorType:SyntaxError.ErrorPosition,line:9,column:19.ErrorMessage:line 9:19: Cannot cast varchar to array(json)"
+        }
+      ],
+      "columns": [
+        {
+          "filterable": false,
+          "cellType": "text",
+          "field": "error",
+          "sortable": false,
+          "title": "错误信息"
+        }
+      ],
+      "name": "按子类目统计月销量、月销售额、ASIN数量、平均评论数、平均评分",
+      "userExplanation": "按子类目统计月销量、月销售额、ASIN数量、平均评论数、平均评分"
+    }
+  ],
+  "total": 0,
+  "costToken": 0,
+  "type": "tablesListWorkbenches",
+  "title": "数据分析结果"
+}

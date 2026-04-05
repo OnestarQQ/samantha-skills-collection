@@ -1,0 +1,164 @@
+{
+  "tables": [
+    {
+      "data": [
+        {
+          "total_monthly_revenue": "115950.0",
+          "asin_count": "2",
+          "brand": "HSDJLXZ",
+          "total_monthly_units": "5000"
+        },
+        {
+          "total_monthly_revenue": "45980.0",
+          "asin_count": "1",
+          "brand": "ENTUMO",
+          "total_monthly_units": "2000"
+        },
+        {
+          "total_monthly_revenue": "31980.0",
+          "asin_count": "1",
+          "brand": "Siwarm",
+          "total_monthly_units": "2000"
+        },
+        {
+          "total_monthly_revenue": "48840.0",
+          "asin_count": "2",
+          "brand": "AOXEKBOLO",
+          "total_monthly_units": "1600"
+        },
+        {
+          "total_monthly_revenue": "27986.0",
+          "asin_count": "1",
+          "brand": "PAPEJOON",
+          "total_monthly_units": "1400"
+        },
+        {
+          "total_monthly_revenue": "22386.0",
+          "asin_count": "1",
+          "brand": "BESARME",
+          "total_monthly_units": "1400"
+        },
+        {
+          "total_monthly_revenue": "20987.0",
+          "asin_count": "3",
+          "brand": "KOUDGY",
+          "total_monthly_units": "1300"
+        },
+        {
+          "total_monthly_revenue": "23988.0",
+          "asin_count": "1",
+          "brand": "SteadStyle",
+          "total_monthly_units": "1200"
+        },
+        {
+          "total_monthly_revenue": "22288.0",
+          "asin_count": "4",
+          "brand": "XKDOUS",
+          "total_monthly_units": "1200"
+        },
+        {
+          "total_monthly_revenue": "20889.0",
+          "asin_count": "2",
+          "brand": "KangTen CHEN",
+          "total_monthly_units": "1100"
+        },
+        {
+          "total_monthly_revenue": "19990.0",
+          "asin_count": "1",
+          "brand": "Garybank",
+          "total_monthly_units": "1000"
+        },
+        {
+          "total_monthly_revenue": "19990.0",
+          "asin_count": "1",
+          "brand": "Damaigiift",
+          "total_monthly_units": "1000"
+        },
+        {
+          "total_monthly_revenue": "23480.0",
+          "asin_count": "1",
+          "brand": "basuwu",
+          "total_monthly_units": "1000"
+        },
+        {
+          "total_monthly_revenue": "19990.0",
+          "asin_count": "1",
+          "brand": "Yoosteel",
+          "total_monthly_units": "1000"
+        },
+        {
+          "total_monthly_revenue": "16930.0",
+          "asin_count": "1",
+          "brand": "Imerance",
+          "total_monthly_units": "1000"
+        },
+        {
+          "total_monthly_revenue": "17991.0",
+          "asin_count": "1",
+          "brand": "2IMT",
+          "total_monthly_units": "900"
+        },
+        {
+          "total_monthly_revenue": "17991.0",
+          "asin_count": "1",
+          "brand": "Launrada",
+          "total_monthly_units": "900"
+        },
+        {
+          "total_monthly_revenue": "29691.0",
+          "asin_count": "1",
+          "brand": "MAYICIVO",
+          "total_monthly_units": "900"
+        },
+        {
+          "total_monthly_revenue": "21516.0",
+          "asin_count": "2",
+          "brand": "Brevynx",
+          "total_monthly_units": "800"
+        },
+        {
+          "total_monthly_revenue": "15976.0",
+          "asin_count": "1",
+          "brand": "JSENGIFT",
+          "total_monthly_units": "800"
+        }
+      ],
+      "columns": [
+        {
+          "filterable": true,
+          "cellType": "number",
+          "field": "total_monthly_revenue",
+          "sortable": true,
+          "title": "月销售额"
+        },
+        {
+          "filterable": true,
+          "cellType": "number",
+          "field": "asin_count",
+          "sortable": true,
+          "title": "ASIN数量"
+        },
+        {
+          "filterable": true,
+          "cellType": "text",
+          "field": "brand",
+          "sortable": true,
+          "title": "品牌名称"
+        },
+        {
+          "filterable": true,
+          "cellType": "number",
+          "field": "total_monthly_units",
+          "sortable": true,
+          "title": "月销量"
+        }
+      ],
+      "name": "品牌月销量与销售额Top20",
+      "userExplanation": "按品牌统计月销量、月销售额、ASIN数量，并取Top20"
+    }
+  ],
+  "total": 20,
+  "costToken": 14670,
+  "type": "tablesListWorkbenches",
+  "title": "数据分析结果"
+}

@@ -1,0 +1,960 @@
+{
+  "total": 7,
+  "perPage": 50,
+  "sourceType": "keepa",
+  "columns": [
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "asin",
+      "sortable": true,
+      "title": "ASIN"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "parentAsin",
+      "sortable": true,
+      "title": "父ASIN"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "title",
+      "sortable": true,
+      "title": "商品标题"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "imageUrl",
+      "sortable": true,
+      "title": "图片URL（完整URL）"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "productImageUrls",
+      "sortable": true,
+      "title": "商品图片列表"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "urlSlug",
+      "sortable": true,
+      "title": "URL Slug"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "asinUrl",
+      "sortable": true,
+      "title": "亚马逊asin的详情网址"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits",
+      "sortable": true,
+      "title": "月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesRevenue",
+      "sortable": true,
+      "title": "月销售额"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits1MonthAgo",
+      "sortable": true,
+      "title": "1月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits2MonthsAgo",
+      "sortable": true,
+      "title": "2月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits3MonthsAgo",
+      "sortable": true,
+      "title": "3月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits4MonthsAgo",
+      "sortable": true,
+      "title": "4月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits5MonthsAgo",
+      "sortable": true,
+      "title": "5月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits6MonthsAgo",
+      "sortable": true,
+      "title": "6月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits7MonthsAgo",
+      "sortable": true,
+      "title": "7月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits8MonthsAgo",
+      "sortable": true,
+      "title": "8月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits9MonthsAgo",
+      "sortable": true,
+      "title": "9月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits10MonthsAgo",
+      "sortable": true,
+      "title": "10月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits11MonthsAgo",
+      "sortable": true,
+      "title": "11月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits12MonthsAgo",
+      "sortable": true,
+      "title": "12月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "salesRank",
+      "sortable": true,
+      "title": "销售排名"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "salesRank30",
+      "sortable": true,
+      "title": "近30天平均销售排名"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "salesRank90",
+      "sortable": true,
+      "title": "近90天平均销售排名"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "salesRank180",
+      "sortable": true,
+      "title": "近180天平均销售排名"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "rating",
+      "sortable": true,
+      "title": "当前评分（0"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "ratings",
+      "sortable": true,
+      "title": "评分数量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "reviewCount",
+      "sortable": true,
+      "title": "评论数量"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "availableDate",
+      "sortable": true,
+      "title": "上架时间（yyyy-MM-dd HH:mm:ss）"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "lastUpdate",
+      "sortable": true,
+      "title": "最后更新时间（yyyy-MM-dd HH:mm:ss）"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "price",
+      "sortable": true,
+      "title": "当前价格（单位：元，如美元/欧元等）"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "primePrice",
+      "sortable": true,
+      "title": "prime价格"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "currency",
+      "sortable": true,
+      "title": "币种"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "fbaFees",
+      "sortable": true,
+      "title": "FBA配送费（单位：元）"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "profit",
+      "sortable": true,
+      "title": "利润率（百分比，如25"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "fulfillment",
+      "sortable": true,
+      "title": "配送方式(AMZ,FBA,FBM)"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "referralFeePercentage",
+      "sortable": true,
+      "title": "推荐费百分比"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "brand",
+      "sortable": true,
+      "title": "品牌"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "manufacturer",
+      "sortable": true,
+      "title": "制造商"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "buyBoxSellerId",
+      "sortable": true,
+      "title": "购买按钮卖家ID"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "isHazmat",
+      "sortable": true,
+      "title": "是否为危险品"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "isAdultProduct",
+      "sortable": true,
+      "title": "是否为成人产品"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "variationNum",
+      "sortable": true,
+      "title": "变体数量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "sellerNum",
+      "sortable": true,
+      "title": "卖家数"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "rootCategory",
+      "sortable": true,
+      "title": "根类目ID"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "categoryTree",
+      "sortable": true,
+      "title": "类目树"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "categoryTreeId",
+      "sortable": true,
+      "title": "类目树Id"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "packageHeight",
+      "sortable": true,
+      "title": "包装高度（毫米）"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "packageLength",
+      "sortable": true,
+      "title": "包装长度（毫米）"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "packageWidth",
+      "sortable": true,
+      "title": "包装宽度（毫米）"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "packageDimensions",
+      "sortable": true,
+      "title": "包装尺寸"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "packageQuantity",
+      "sortable": true,
+      "title": "包装中商品的数量，不可用时为0或-1。示例: 3"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "packageWeight",
+      "sortable": true,
+      "title": "包装重量（克）"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "weight",
+      "sortable": true,
+      "title": "重量（克）"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "model",
+      "sortable": true,
+      "title": "型号"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "color",
+      "sortable": true,
+      "title": "颜色"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "material",
+      "sortable": true,
+      "title": "产品的材质，指其构造中使用的主要材料"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "dimensionsType",
+      "sortable": true,
+      "title": "尺寸类型"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "dimension",
+      "sortable": true,
+      "title": "尺寸"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "itemHeight",
+      "sortable": true,
+      "title": "商品高度，单位为毫米，不可用时为0或-1。示例: 100"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "itemLength",
+      "sortable": true,
+      "title": "商品长度，单位为毫米，不可用时为0或-1。示例: 100"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "itemWidth",
+      "sortable": true,
+      "title": "商品宽度，单位为毫米，不可用时为0或-1。示例: 100"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "sourceType",
+      "sortable": true,
+      "title": "来源类型：keepa"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "sourceTool",
+      "sortable": true,
+      "title": "来源工具"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "subcategories",
+      "sortable": true,
+      "title": "子类目列表"
+    }
+  ],
+  "costToken": 2340,
+  "totalCount": 7,
+  "currentPage": 1,
+  "type": "productWorkbenches",
+  "products": [
+    {
+      "variationNum": 7,
+      "packageWeight": "1475 g",
+      "itemHeight": 175,
+      "rating": 4.8,
+      "packageWidth": 240,
+      "availableDate": "2025-10-10 16:00:00",
+      "salesRank180": 39754,
+      "sourceTool": "keepa",
+      "reviewCount": 180,
+      "price": 32.99,
+      "referralFeePercentage": 15.0,
+      "buyBoxSellerId": "A3I0A8X36IF19",
+      "itemWidth": 71,
+      "fbaFees": 7.13,
+      "brand": "MAYICIVO",
+      "isAdultProduct": false,
+      "salesRank30": 4500,
+      "weight": "1501 g",
+      "itemLength": 71,
+      "packageHeight": 104,
+      "packageDimensions": "312 x 240 x 104 mm",
+      "monthlySalesRevenue": 9897.0,
+      "sourceType": "keepa",
+      "categoryTreeId": "1055398:284507:13162311:9298963011:9298966011:9302403011",
+      "lastUpdate": "2026-03-25 18:36:00",
+      "subcategories": [
+        {
+          "code": "9302403011",
+          "rank": 2,
+          "label": "Glassware"
+        },
+        {
+          "code": "284507",
+          "rank": 3515,
+          "label": "Kitchen & Dining"
+        }
+      ],
+      "parentAsin": "B0FSSJMV7Y",
+      "sellerNum": 1,
+      "color": "White",
+      "salesRank90": 14056,
+      "title": "Christian Gifts for Christians Women Faith, Religious Inspirational Easter Gifts for Catholic Women, Spiritual Easter Basket Birthday Gift Set for Her Mom Sister Friend Grandma Wife w/ Canvas Tote Bag",
+      "dimensionsType": "16 ounces",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/81kocDCh7QL.jpg",
+        "https://m.media-amazon.com/images/I/81Vf2gwSxPL.jpg",
+        "https://m.media-amazon.com/images/I/71O+L0h8EjL.jpg",
+        "https://m.media-amazon.com/images/I/71Lmwf0mHzL.jpg",
+        "https://m.media-amazon.com/images/I/71Te8R2e9vL.jpg",
+        "https://m.media-amazon.com/images/I/71i8h-GyzFL.jpg",
+        "https://m.media-amazon.com/images/I/71LdAlfZySL.jpg",
+        "https://m.media-amazon.com/images/I/81-Caey4taL.jpg",
+        "https://m.media-amazon.com/images/I/81LJl9l3UdL.jpg"
+      ],
+      "ratings": 180,
+      "imageUrl": "https://m.media-amazon.com/images/I/81kocDCh7QL.jpg",
+      "packageLength": 312,
+      "currency": "$",
+      "categoryTree": "Home & Kitchen:Kitchen & Dining:Dining & Entertaining:Novelty:Drinkware:Glassware",
+      "salesRank": 3515,
+      "profit": 78.39,
+      "isHazmat": false,
+      "dimension": "71 x 71 x 175 mm",
+      "urlSlug": "Christian-Christians-Religious-Inspirational-Valentines",
+      "asinUrl": "https://www.amazon.com/dp/B0FN7XMFWG",
+      "material": "Glass",
+      "asin": "B0FN7XMFWG",
+      "fulfillment": "FBA",
+      "rootCategory": 1055398,
+      "monthlySalesUnits": 300
+    },
+    {
+      "variationNum": 1,
+      "packageWeight": "9 g",
+      "itemHeight": 76,
+      "rating": 4.4,
+      "packageWidth": 127,
+      "availableDate": "2025-08-04 17:10:00",
+      "salesRank180": 54444,
+      "sourceTool": "keepa",
+      "reviewCount": 66,
+      "price": 12.99,
+      "referralFeePercentage": 20.02,
+      "buyBoxSellerId": "A2LORMZYL35F9N",
+      "itemWidth": 13,
+      "model": "H0085-Fivefold Protection",
+      "fbaFees": 3.32,
+      "brand": "HGDEER",
+      "isAdultProduct": false,
+      "salesRank30": 30681,
+      "weight": "23 g",
+      "itemLength": 76,
+      "packageHeight": 12,
+      "packageDimensions": "130 x 127 x 12 mm",
+      "monthlySalesRevenue": 10392.0,
+      "sourceType": "keepa",
+      "categoryTreeId": "3760901:3760941:13052911:21345363011",
+      "lastUpdate": "2026-03-25 18:58:00",
+      "subcategories": [
+        {
+          "code": "21345363011",
+          "rank": 29,
+          "label": "Healing Crystals"
+        },
+        {
+          "code": "3760901",
+          "rank": 27721,
+          "label": "Health & Household"
+        }
+      ],
+      "parentAsin": "B0FH45WK4P",
+      "sellerNum": 1,
+      "color": "Purple",
+      "salesRank90": 39317,
+      "title": "HGDEER Evil Eye Bracelets, Crystal Bracelets Protection Black Tourmaline Tigers Good Luck Gifts Healing Spiritual Jewelry for Women Charm Grounding Positive Energy Stocking Stuffer",
+      "dimensionsType": "One Size",
+      "manufacturer": "HGDEER",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/81gDapcaTAL.jpg",
+        "https://m.media-amazon.com/images/I/61KP1obwXPL.jpg",
+        "https://m.media-amazon.com/images/I/71HKneC4nXL.jpg",
+        "https://m.media-amazon.com/images/I/81HoSxB5JQL.jpg",
+        "https://m.media-amazon.com/images/I/91ez8asoQAL.jpg",
+        "https://m.media-amazon.com/images/I/7166jZ00AXL.jpg",
+        "https://m.media-amazon.com/images/I/7127OUoO9HL.jpg",
+        "https://m.media-amazon.com/images/I/71uzwvAQouL.jpg"
+      ],
+      "ratings": 66,
+      "imageUrl": "https://m.media-amazon.com/images/I/81gDapcaTAL.jpg",
+      "packageLength": 130,
+      "currency": "$",
+      "categoryTree": "Health & Household:Health Care:Alternative Medicine:Healing Crystals",
+      "salesRank": 27721,
+      "profit": 74.44,
+      "isHazmat": false,
+      "dimension": "76 x 13 x 76 mm",
+      "urlSlug": "Evil-Eye-Dainty-Bracelet-Protection",
+      "asinUrl": "https://www.amazon.com/dp/B0FH4ZGZ61",
+      "asin": "B0FH4ZGZ61",
+      "fulfillment": "FBA",
+      "rootCategory": 3760901,
+      "monthlySalesUnits": 800
+    },
+    {
+      "parentAsin": "B0DZ6M2VN1",
+      "sellerNum": 2,
+      "variationNum": 4,
+      "color": "Beige",
+      "salesRank90": 33138,
+      "packageWeight": "739 g",
+      "rating": 4.7,
+      "packageWidth": 212,
+      "availableDate": "2025-03-28 20:16:00",
+      "title": "SteadStyle Christian Gifts for Women Birthday - Inspirational Floral Throw, Religious Birthday Gift for Women, Christian Blanket for Mom Sister Friend Girl, Baptism Confirmation Spiritual Gift for Her",
+      "dimensionsType": "60\"x50\"",
+      "salesRank180": 41072,
+      "manufacturer": "LDFYUS",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/7142Y5dNOML.jpg",
+        "https://m.media-amazon.com/images/I/819u2nmmjnL.jpg",
+        "https://m.media-amazon.com/images/I/71lpLpzeSgL.jpg",
+        "https://m.media-amazon.com/images/I/81mZN+g1yQL.jpg",
+        "https://m.media-amazon.com/images/I/81Sjn8IhlGL.jpg",
+        "https://m.media-amazon.com/images/I/811264mcPzL.jpg",
+        "https://m.media-amazon.com/images/I/81-7uvDTntL.jpg",
+        "https://m.media-amazon.com/images/I/81LRFQUu0YL.jpg"
+      ],
+      "sourceTool": "keepa",
+      "reviewCount": 150,
+      "ratings": 150,
+      "price": 19.99,
+      "imageUrl": "https://m.media-amazon.com/images/I/7142Y5dNOML.jpg",
+      "referralFeePercentage": 15.01,
+      "buyBoxSellerId": "AFEFDLP54HNC1",
+      "packageLength": 251,
+      "currency": "$",
+      "model": "Christian Blanket",
+      "categoryTree": "Home & Kitchen:Bedding:Blankets & Throws:Throws",
+      "packageQuantity": 1,
+      "fbaFees": 5.57,
+      "salesRank": 38391,
+      "profit": 72.14,
+      "brand": "SteadStyle",
+      "isHazmat": false,
+      "isAdultProduct": false,
+      "salesRank30": 36918,
+      "urlSlug": "SteadStyle-Christian-Gifts-Women-Birthday",
+      "asinUrl": "https://www.amazon.com/dp/B0DWMT299H",
+      "packageHeight": 54,
+      "packageDimensions": "251 x 212 x 54 mm",
+      "monthlySalesRevenue": 11994.0,
+      "material": "Flannel",
+      "sourceType": "keepa",
+      "categoryTreeId": "1055398:1063252:1063280:14058581",
+      "lastUpdate": "2026-03-25 16:08:00",
+      "asin": "B0DWMT299H",
+      "fulfillment": "FBA",
+      "rootCategory": 1055398,
+      "subcategories": [
+        {
+          "code": "14058581",
+          "rank": 188,
+          "label": "Throws"
+        },
+        {
+          "code": "1055398",
+          "rank": 38391,
+          "label": "Home & Kitchen"
+        }
+      ],
+      "monthlySalesUnits": 600
+    },
+    {
+      "parentAsin": "B0GSVVNH1N",
+      "sellerNum": 1,
+      "variationNum": 3,
+      "color": "White",
+      "salesRank90": 47777,
+      "packageWeight": "662 g",
+      "rating": 4.7,
+      "packageWidth": 206,
+      "availableDate": "2025-04-10 12:08:00",
+      "title": "Christian Gifts for Women, Christian Blanket with Flowers, Birthday Gifts for Women, Spiritual Baptism Religious Gifts for Sister, Mom, Daughter, Her, Bestie, Wife, Soft Throw Blankets 50''x 60''",
+      "dimensionsType": "60\"x50\"",
+      "salesRank180": 54446,
+      "manufacturer": "Damaigiift",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/71M29MKrsHL.jpg",
+        "https://m.media-amazon.com/images/I/81uW60o4NyL.jpg",
+        "https://m.media-amazon.com/images/I/81ZHr-ybkCL.jpg",
+        "https://m.media-amazon.com/images/I/81WJePYzTNL.jpg",
+        "https://m.media-amazon.com/images/I/81lniyFq08L.jpg",
+        "https://m.media-amazon.com/images/I/715o8b-NSLL.jpg",
+        "https://m.media-amazon.com/images/I/71EgCDjlcdL.jpg",
+        "https://m.media-amazon.com/images/I/81cix5MRRjL.jpg"
+      ],
+      "sourceTool": "keepa",
+      "reviewCount": 192,
+      "ratings": 192,
+      "price": 19.99,
+      "imageUrl": "https://m.media-amazon.com/images/I/71M29MKrsHL.jpg",
+      "referralFeePercentage": 15.01,
+      "buyBoxSellerId": "AO4J6PJDY5JUY",
+      "packageLength": 233,
+      "currency": "$",
+      "model": "FOX-Christian Blanket",
+      "categoryTree": "Home & Kitchen:Bedding:Blankets & Throws:Throws",
+      "packageQuantity": 1,
+      "fbaFees": 5.42,
+      "salesRank": 42615,
+      "profit": 72.89,
+      "brand": "Damaigiift",
+      "isHazmat": false,
+      "isAdultProduct": false,
+      "salesRank30": 39530,
+      "urlSlug": "Christian-Blanket-Inspiration-Encouragement-Nourishing",
+      "weight": "658 g",
+      "asinUrl": "https://www.amazon.com/dp/B0F2484KW5",
+      "packageHeight": 47,
+      "packageDimensions": "233 x 206 x 47 mm",
+      "monthlySalesRevenue": 9995.0,
+      "material": "Fur",
+      "sourceType": "keepa",
+      "categoryTreeId": "1055398:1063252:1063280:14058581",
+      "lastUpdate": "2026-03-25 18:28:00",
+      "asin": "B0F2484KW5",
+      "fulfillment": "FBA",
+      "rootCategory": 1055398,
+      "subcategories": [
+        {
+          "code": "14058581",
+          "rank": 209,
+          "label": "Throws"
+        },
+        {
+          "code": "1055398",
+          "rank": 42615,
+          "label": "Home & Kitchen"
+        }
+      ],
+      "monthlySalesUnits": 500
+    },
+    {
+      "variationNum": 14,
+      "packageWeight": "191 g",
+      "itemHeight": 3,
+      "rating": 4.8,
+      "packageWidth": 136,
+      "availableDate": "2024-08-07 15:44:00",
+      "salesRank180": 87613,
+      "sourceTool": "keepa",
+      "reviewCount": 296,
+      "price": 11.58,
+      "referralFeePercentage": 15.03,
+      "buyBoxSellerId": "A71UNOQJ8ROJ7",
+      "itemWidth": 64,
+      "fbaFees": 3.54,
+      "brand": "YAANUNULU",
+      "isAdultProduct": false,
+      "salesRank30": 34186,
+      "weight": "91 g",
+      "itemLength": 64,
+      "packageHeight": 17,
+      "packageDimensions": "136 x 136 x 17 mm",
+      "monthlySalesRevenue": 5790.0,
+      "sourceType": "keepa",
+      "categoryTreeId": "1055398:1063278:3735061:3295676011:19201448011",
+      "lastUpdate": "2026-03-25 13:06:00",
+      "subcategories": [
+        {
+          "code": "19201448011",
+          "rank": 249,
+          "label": "Decorative Signs & Plaques"
+        },
+        {
+          "code": "1055398",
+          "rank": 45115,
+          "label": "Home & Kitchen"
+        }
+      ],
+      "parentAsin": "B0GGGY8NSH",
+      "sellerNum": 1,
+      "color": "Blue1",
+      "salesRank90": 64361,
+      "title": "Christian Gifts for Women Spiritual Gifts Butterfly Inspirational Gifts for Friends Mom Coworker Sister Birthday Inspiration Religious Gifts Christian Decorative Signs Plaques - blue butterfly",
+      "dimensionsType": "2.5 inches x 2.5 inches",
+      "manufacturer": "yaanunulu",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/61JUWjvV4pL.jpg",
+        "https://m.media-amazon.com/images/I/610lPBL2CFL.jpg",
+        "https://m.media-amazon.com/images/I/61BR+oT2nQL.jpg",
+        "https://m.media-amazon.com/images/I/61iuYJLRBNL.jpg",
+        "https://m.media-amazon.com/images/I/71fC3L6U7bL.jpg",
+        "https://m.media-amazon.com/images/I/71Gb38PxWwL.jpg",
+        "https://m.media-amazon.com/images/I/61uXnrYP+qL.jpg"
+      ],
+      "ratings": 296,
+      "imageUrl": "https://m.media-amazon.com/images/I/61JUWjvV4pL.jpg",
+      "packageLength": 136,
+      "currency": "$",
+      "categoryTree": "Home & Kitchen:Home Décor Products:Home Décor Accents:Decorative Accessories:Decorative Signs & Plaques",
+      "salesRank": 45115,
+      "profit": 69.43,
+      "isHazmat": false,
+      "dimension": "64 x 64 x 3 mm",
+      "urlSlug": "Christian-Spiritual-Inspirational-Inspiration-Decorative",
+      "asinUrl": "https://www.amazon.com/dp/B0D9RL4M6G",
+      "material": "Acrylic",
+      "asin": "B0D9RL4M6G",
+      "fulfillment": "FBA",
+      "rootCategory": 1055398,
+      "monthlySalesUnits": 500
+    },
+    {
+      "variationNum": 0,
+      "packageWeight": "91 g",
+      "itemHeight": 135,
+      "rating": 4.6,
+      "packageWidth": 75,
+      "availableDate": "2025-09-11 23:00:00",
+      "salesRank180": 111705,
+      "sourceTool": "keepa",
+      "reviewCount": 78,
+      "price": 15.95,
+      "referralFeePercentage": 14.98,
+      "buyBoxSellerId": "A1FUQ0AY8K1SXM",
+      "itemWidth": 60,
+      "model": "MT01HN",
+      "packageQuantity": 1,
+      "fbaFees": 3.95,
+      "brand": "OASSIE",
+      "isAdultProduct": false,
+      "salesRank30": 83143,
+      "itemLength": 65,
+      "packageHeight": 70,
+      "packageDimensions": "194 x 75 x 70 mm",
+      "monthlySalesRevenue": 4785.0,
+      "sourceType": "keepa",
+      "categoryTreeId": "1055398:1063278:3735061:3259034011",
+      "lastUpdate": "2026-03-25 18:30:00",
+      "subcategories": [
+        {
+          "code": "3259034011",
+          "rank": 119,
+          "label": "Collectible Dolls"
+        },
+        {
+          "code": "1055398",
+          "rank": 86752,
+          "label": "Home & Kitchen"
+        }
+      ],
+      "sellerNum": 1,
+      "color": "Ivory – Psalm Lily",
+      "salesRank90": 100870,
+      "title": "OASSIE Christian Gifts for Women - Positive Crochet Flower with 60 Bible Verses Prayer Cards - Religious Easter Spiritual Birthday Encouragement Gifts for Women Adults Mom Friend Kids Sister Teens",
+      "dimensionsType": "Small",
+      "manufacturer": "OASSIE",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/81b6-MOpI0L.jpg",
+        "https://m.media-amazon.com/images/I/81FhMdJm12L.jpg",
+        "https://m.media-amazon.com/images/I/81KFzXaRVjL.jpg",
+        "https://m.media-amazon.com/images/I/91CT-NsyuhL.jpg",
+        "https://m.media-amazon.com/images/I/61WQKGin7kL.jpg",
+        "https://m.media-amazon.com/images/I/817YdJ4CN5L.jpg",
+        "https://m.media-amazon.com/images/I/81QdtL+Cj6L.jpg",
+        "https://m.media-amazon.com/images/I/814yP54wejL.jpg",
+        "https://m.media-amazon.com/images/I/913nGDmN9EL.jpg"
+      ],
+      "ratings": 78,
+      "imageUrl": "https://m.media-amazon.com/images/I/81b6-MOpI0L.jpg",
+      "packageLength": 194,
+      "currency": "$",
+      "categoryTree": "Home & Kitchen:Home Décor Products:Home Décor Accents:Collectible Dolls",
+      "salesRank": 86752,
+      "profit": 75.24,
+      "isHazmat": false,
+      "dimension": "65 x 60 x 135 mm",
+      "urlSlug": "OASSIE-Christian-Gifts-Women-Galentines",
+      "asinUrl": "https://www.amazon.com/dp/B0FGY18DPJ",
+      "material": "Cotton",
+      "asin": "B0FGY18DPJ",
+      "fulfillment": "FBA",
+      "rootCategory": 1055398,
+      "monthlySalesUnits": 300
+    },
+    {
+      "sellerNum": 3,
+      "variationNum": 0,
+      "color": "Colorful",
+      "salesRank90": 184978,
+      "packageWeight": "259 g",
+      "rating": 4.4,
+      "packageWidth": 82,
+      "availableDate": "2025-02-19 15:20:00",
+      "title": "92 Quran Verse Jar - Islamic Decor & Gift Set, Small Quran Verses for Eid, Muslim Gifts for Men & Women, Islam Home Decoration, Spiritual Ramadan Gift",
+      "dimensionsType": "Small",
+      "salesRank180": 526397,
+      "manufacturer": "KATINAT",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/81XS8OEMiUL.jpg",
+        "https://m.media-amazon.com/images/I/81cSziQgZJL.jpg",
+        "https://m.media-amazon.com/images/I/81eNU5a31hL.jpg",
+        "https://m.media-amazon.com/images/I/71CwMWs5UUL.jpg",
+        "https://m.media-amazon.com/images/I/81urX1IX8PL.jpg"
+      ],
+      "sourceTool": "keepa",
+      "reviewCount": 29,
+      "ratings": 29,
+      "price": 16.99,
+      "imageUrl": "https://m.media-amazon.com/images/I/81XS8OEMiUL.jpg",
+      "referralFeePercentage": 15.01,
+      "buyBoxSellerId": "A2SA4COVRNRWK7",
+      "packageLength": 100,
+      "currency": "$",
+      "model": "Quran123",
+      "categoryTree": "Home & Kitchen:Home Décor Products:Home Décor Accents:Decorative Accessories:Decorative Jars",
+      "fbaFees": 4.2,
+      "salesRank": 168403,
+      "profit": 75.28,
+      "brand": "KATINAT",
+      "isHazmat": false,
+      "isAdultProduct": false,
+      "salesRank30": 89264,
+      "urlSlug": "Quran-Verse-Jar-Decoration-Spiritual",
+      "weight": "259 g",
+      "asinUrl": "https://www.amazon.com/dp/B0DX6XH62L",
+      "packageHeight": 82,
+      "packageDimensions": "100 x 82 x 82 mm",
+      "monthlySalesRevenue": 5097.0,
+      "material": "Glass",
+      "sourceType": "keepa",
+      "categoryTreeId": "1055398:1063278:3735061:3295676011:3254608011",
+      "lastUpdate": "2026-03-25 13:56:00",
+      "asin": "B0DX6XH62L",
+      "fulfillment": "FBA",
+      "rootCategory": 1055398,
+      "subcategories": [
+        {
+          "code": "3254608011",
+          "rank": 143,
+          "label": "Decorative Jars"
+        },
+        {
+          "code": "1055398",
+          "rank": 168403,
+          "label": "Home & Kitchen"
+        }
+      ],
+      "monthlySalesUnits": 300
+    }
+  ]
+}

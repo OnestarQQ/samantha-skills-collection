@@ -1,0 +1,223 @@
+{
+  "total_unique_skills": 105,
+  "collected_at": "2026-04-05T17:31:10+08:00",
+  "categories": {
+    "workspace": 40,
+    "feishu": 5,
+    "wecom": 14,
+    "lightclawbot": 3,
+    "core": 48,
+    "duplicates": 6
+  },
+  "skill_list": [
+    {"name": "frontend-design", "category": "workspace"}
+    ,
+    {"name": "songsee", "category": "core"}
+    ,
+    {"name": "skillhub-preference", "category": "workspace"}
+    ,
+    {"name": "samantha-eyes", "category": "workspace"}
+    ,
+    {"name": "weather", "category": "workspace"}
+    ,
+    {"name": "finishing-a-development-branch", "category": "workspace"}
+    ,
+    {"name": "himalaya", "category": "core"}
+    ,
+    {"name": "feishu-perm", "category": "feishu"}
+    ,
+    {"name": "receiving-code-review", "category": "workspace"}
+    ,
+    {"name": "systematic-debugging", "category": "workspace"}
+    ,
+    {"name": "trello", "category": "core"}
+    ,
+    {"name": "blucli", "category": "core"}
+    ,
+    {"name": "github", "category": "workspace"}
+    ,
+    {"name": "openai-whisper-api", "category": "core"}
+    ,
+    {"name": "linkfoxai", "category": "workspace"}
+    ,
+    {"name": "writing-skills", "category": "workspace"}
+    ,
+    {"name": "voice-call", "category": "core"}
+    ,
+    {"name": "camsnap", "category": "core"}
+    ,
+    {"name": "xurl", "category": "core"}
+    ,
+    {"name": "gifgrep", "category": "core"}
+    ,
+    {"name": "lightclaw-media", "category": "lightclawbot"}
+    ,
+    {"name": "wecom-preflight", "category": "wecom"}
+    ,
+    {"name": "memory-management", "category": "workspace"}
+    ,
+    {"name": "obsidian", "category": "workspace"}
+    ,
+    {"name": "mcporter", "category": "core"}
+    ,
+    {"name": "find-skills", "category": "workspace"}
+    ,
+    {"name": "agent-browser", "category": "workspace"}
+    ,
+    {"name": "gemini", "category": "core"}
+    ,
+    {"name": "context-fs", "category": "workspace"}
+    ,
+    {"name": "wecom-contact-lookup", "category": "wecom"}
+    ,
+    {"name": "brainstorming", "category": "workspace"}
+    ,
+    {"name": "sherpa-onnx-tts", "category": "core"}
+    ,
+    {"name": "eightctl", "category": "core"}
+    ,
+    {"name": "bear-notes", "category": "core"}
+    ,
+    {"name": "apple-notes", "category": "core"}
+    ,
+    {"name": "using-git-worktrees", "category": "workspace"}
+    ,
+    {"name": "amazon-listing-export", "category": "workspace"}
+    ,
+    {"name": "wecom-doc-manager", "category": "wecom"}
+    ,
+    {"name": "openhue", "category": "core"}
+    ,
+    {"name": "model-usage", "category": "core"}
+    ,
+    {"name": "sag", "category": "core"}
+    ,
+    {"name": "wecom-smartsheet-data", "category": "wecom"}
+    ,
+    {"name": "ordercli", "category": "core"}
+    ,
+    {"name": "skill-creator", "category": "core"}
+    ,
+    {"name": "verification-before-completion", "category": "workspace"}
+    ,
+    {"name": "sonoscli", "category": "core"}
+    ,
+    {"name": "oauth-disguise", "category": "workspace"}
+    ,
+    {"name": "subagent-driven-development", "category": "workspace"}
+    ,
+    {"name": "wecom-meeting-query", "category": "wecom"}
+    ,
+    {"name": "amazon-selling-points", "category": "workspace"}
+    ,
+    {"name": "wecom-schedule", "category": "wecom"}
+    ,
+    {"name": "blogwatcher", "category": "core"}
+    ,
+    {"name": "gog", "category": "core"}
+    ,
+    {"name": "wecom-meeting-create", "category": "wecom"}
+    ,
+    {"name": "executing-plans", "category": "workspace"}
+    ,
+    {"name": "amazon-image-skill", "category": "workspace"}
+    ,
+    {"name": "openai-image-gen", "category": "core"}
+    ,
+    {"name": "discord", "category": "core"}
+    ,
+    {"name": "clawhub", "category": "core"}
+    ,
+    {"name": "spotify-player", "category": "core"}
+    ,
+    {"name": "openai-whisper", "category": "core"}
+    ,
+    {"name": "healthcheck", "category": "core"}
+    ,
+    {"name": "canvas", "category": "core"}
+    ,
+    {"name": "writing-plans", "category": "workspace"}
+    ,
+    {"name": "feishu-wiki", "category": "feishu"}
+    ,
+    {"name": "apple-reminders", "category": "core"}
+    ,
+    {"name": "dispatching-parallel-agents", "category": "workspace"}
+    ,
+    {"name": "lightclaw-cron", "category": "lightclawbot"}
+    ,
+    {"name": "stock", "category": "workspace"}
+    ,
+    {"name": "peekaboo", "category": "core"}
+    ,
+    {"name": "tavily-search", "category": "workspace"}
+    ,
+    {"name": "linkfoxagent", "category": "workspace"}
+    ,
+    {"name": "things-mac", "category": "core"}
+    ,
+    {"name": "requesting-code-review", "category": "workspace"}
+    ,
+    {"name": "feishu-doc", "category": "feishu"}
+    ,
+    {"name": "slack", "category": "core"}
+    ,
+    {"name": "using-superpowers", "category": "workspace"}
+    ,
+    {"name": "wecom-edit-todo", "category": "wecom"}
+    ,
+    {"name": "oracle", "category": "core"}
+    ,
+    {"name": "test-driven-development", "category": "workspace"}
+    ,
+    {"name": "wacli", "category": "core"}
+    ,
+    {"name": "wecom-meeting-manage", "category": "wecom"}
+    ,
+    {"name": "imsg", "category": "core"}
+    ,
+    {"name": "wecom-get-todo-detail", "category": "wecom"}
+    ,
+    {"name": "morning-brief", "category": "workspace"}
+    ,
+    {"name": "session-logs", "category": "core"}
+    ,
+    {"name": "summarize", "category": "workspace"}
+    ,
+    {"name": "video-frames", "category": "core"}
+    ,
+    {"name": "self-evolution", "category": "workspace"}
+    ,
+    {"name": "skills-public", "category": "workspace"}
+    ,
+    {"name": "bluebubbles", "category": "core"}
+    ,
+    {"name": "token-saver", "category": "workspace"}
+    ,
+    {"name": "tmux", "category": "core"}
+    ,
+    {"name": "goplaces", "category": "core"}
+    ,
+    {"name": "feishu-drive", "category": "feishu"}
+    ,
+    {"name": "gh-issues", "category": "core"}
+    ,
+    {"name": "nano-banana-pro", "category": "core"}
+    ,
+    {"name": "1password", "category": "core"}
+    ,
+    {"name": "wecom-get-todo-list", "category": "wecom"}
+    ,
+    {"name": "nano-pdf", "category": "core"}
+    ,
+    {"name": "remotion-video-toolkit", "category": "workspace"}
+    ,
+    {"name": "notion", "category": "workspace"}
+    ,
+    {"name": "coding-agent", "category": "core"}
+    ,
+    {"name": "wecom-smartsheet-schema", "category": "wecom"}
+    ,
+    {"name": "wecom-doc", "category": "wecom"}
+  ]
+}

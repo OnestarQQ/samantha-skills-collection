@@ -1,0 +1,24 @@
+﻿数据类型: weeklyData: 周数据; monthlyData: 月数据,商品id,商品编号,店铺id,图片地址,商品上架时间，格式为 yyyy-MM-dd HH:mm:ss,价格区间,商品标题,批发价,发货时间,店铺名称,销售件数（按统计周期返回对应的值）,销售笔数（按统计周期返回对应的值）,预估销售额（按统计周期返回对应的值）,代发价,单位,起批量,类目层级名称,店铺链接地址,商品链接地址,1688,币种,来源工具,filterable,cellType,field,sortable
+,,,,,,,数据类型: weeklyData: 周数据; monthlyData: 月数据,,,,,,,,,,,,,,,,True,text,dataType,True
+,,,,,,,商品id,,,,,,,,,,,,,,,,True,text,offerId,True
+,,,,,,,商品编号,,,,,,,,,,,,,,,,True,text,asin,True
+,,,,,,,店铺id,,,,,,,,,,,,,,,,True,text,shopId,True
+,,,,,,,图片地址,,,,,,,,,,,,,,,,True,text,imageUrl,True
+,,,,,,,商品上架时间，格式为 yyyy-MM-dd HH:mm:ss,,,,,,,,,,,,,,,,True,text,availableDate,True
+,,,,,,,价格区间,,,,,,,,,,,,,,,,True,text,quantityPrices,True
+,,,,,,,商品标题,,,,,,,,,,,,,,,,True,text,title,True
+,,,,,,,批发价,,,,,,,,,,,,,,,,True,number,price,True
+,,,,,,,发货时间,,,,,,,,,,,,,,,,True,text,deliveryTime,True
+,,,,,,,店铺名称,,,,,,,,,,,,,,,,True,text,company,True
+,,,,,,,销售件数（按统计周期返回对应的值）,,,,,,,,,,,,,,,,True,number,salesQuantity,True
+,,,,,,,销售笔数（按统计周期返回对应的值）,,,,,,,,,,,,,,,,True,number,salesOrderCount,True
+,,,,,,,预估销售额（按统计周期返回对应的值）,,,,,,,,,,,,,,,,True,number,estimatedSalesAmount,True
+,,,,,,,代发价,,,,,,,,,,,,,,,,True,number,consignPrice,True
+,,,,,,,单位,,,,,,,,,,,,,,,,True,text,unit,True
+,,,,,,,起批量,,,,,,,,,,,,,,,,True,number,quantityBegin,True
+,,,,,,,类目层级名称,,,,,,,,,,,,,,,,True,text,levelName,True
+,,,,,,,店铺链接地址,,,,,,,,,,,,,,,,True,text,shopUrl,True
+,,,,,,,商品链接地址,,,,,,,,,,,,,,,,True,text,asinUrl,True
+,,,,,,,1688,,,,,,,,,,,,,,,,True,text,sourceType,True
+,,,,,,,币种,,,,,,,,,,,,,,,,True,text,currency,True
+,,,,,,,来源工具,,,,,,,,,,,,,,,,True,text,sourceTool,True

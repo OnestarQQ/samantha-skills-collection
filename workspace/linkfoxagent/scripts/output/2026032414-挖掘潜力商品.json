@@ -1,0 +1,753 @@
+{
+  "total": 20,
+  "sourceTool": "jiimore",
+  "sourceType": "amazon",
+  "columns": [
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "asin",
+      "sortable": true,
+      "title": "亚马逊商品asin"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "title",
+      "sortable": true,
+      "title": "产品标题"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "asinUrl",
+      "sortable": true,
+      "title": "asin链接"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "parentAsin",
+      "sortable": true,
+      "title": "亚马逊商品父Asin"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "brand",
+      "sortable": true,
+      "title": "品牌"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "price",
+      "sortable": true,
+      "title": "价格"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "imageUrl",
+      "sortable": true,
+      "title": "产品主图"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "marketplaceId",
+      "sortable": true,
+      "title": "站点Id"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "productImageUrls",
+      "sortable": true,
+      "title": "产品图片链接列表"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "categoryNames",
+      "sortable": true,
+      "title": "类目信息"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "clickCountT30",
+      "sortable": true,
+      "title": "月点击量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "clickCountT90",
+      "sortable": true,
+      "title": "季度点击量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "clickCountT7",
+      "sortable": true,
+      "title": "周点击量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "clickConversionRate",
+      "sortable": true,
+      "title": "点击购买转化率"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "clickConversionRateComposite",
+      "sortable": true,
+      "title": "综合转化率"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "fbaFee",
+      "sortable": true,
+      "title": "亚马逊佣金"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "shippingFee",
+      "sortable": true,
+      "title": "Fba运费"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "grossProfitMargin",
+      "sortable": true,
+      "title": "毛利率"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "ratings",
+      "sortable": true,
+      "title": "评论数"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "availableDate",
+      "sortable": true,
+      "title": "上架时间(时间戳)"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "availableDateString",
+      "sortable": true,
+      "title": "上架日期(字符串)"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "sourceType",
+      "sortable": true,
+      "title": "来源类型：amazon"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "sourceTool",
+      "sortable": true,
+      "title": "工具类型：jiimore"
+    }
+  ],
+  "costToken": 1000,
+  "type": "productWorkbenches",
+  "title": "极目产品挖掘列表",
+  "products": [
+    {
+      "parentAsin": "B0FVNPC5DP",
+      "fbaFee": 4.863108,
+      "clickConversionRate": 0.401827226,
+      "availableDate": "2026-01-06",
+      "title": "Febreze Air Mist Air Freshener Spray Odor Fighting Room Spray Deodorizer for Home Bathroom Kitchen Office Apartment Dorm Room Classroom Linen & Sky Scent 8.1oz (Pack of 6)",
+      "asinUrl": "https://www.amazon.com/dp/B0FVNPC5DP",
+      "categoryNames": [
+        "Home & Kitchen > Home Décor Products > Home Fragrance > Fragrant Room Sprays"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.4283,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/517E7WzHisL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 15054,
+      "shippingFee": 7.0,
+      "sourceType": "amazon",
+      "price": 20.749855622,
+      "ratings": 125,
+      "imageUrl": "https://m.media-amazon.com/images/I/517E7WzHisL.jpg",
+      "clickConversionRateComposite": 0.509812469,
+      "clickCountT7": 6366,
+      "asin": "B0FVNPC5DP",
+      "brand": "FEBREZE",
+      "clickCountT90": 30714,
+      "availableDateString": "2026-01-06"
+    },
+    {
+      "parentAsin": "B0FHP8FWYY",
+      "fbaFee": 4.041913,
+      "clickConversionRate": 0.072527335,
+      "availableDate": "2025-07-16",
+      "title": "Electric Mason Jar Vacuum Sealer 2026 Upgraded Handheld Auto-Vacuum Seal Kit No Assembly Required Fits Wide & Regular Mouth Jars Vacuum Containers & Bags for Meal Prep & Homesteading",
+      "asinUrl": "https://www.amazon.com/dp/B0FHP8FWYY",
+      "categoryNames": [
+        "Home & Kitchen > Kitchen & Dining > Cookware > Canning > Jar Sealers"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6535,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/51HeU+B91RL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 191,
+      "shippingFee": 5.488681,
+      "sourceType": "amazon",
+      "price": 27.501993132,
+      "ratings": 132,
+      "imageUrl": "https://m.media-amazon.com/images/I/51HeU+B91RL.jpg",
+      "clickConversionRateComposite": 0.126608555,
+      "clickCountT7": 22,
+      "asin": "B0FHP8FWYY",
+      "brand": "AULETOR",
+      "clickCountT90": 31954,
+      "availableDateString": "2025-07-16"
+    },
+    {
+      "parentAsin": "B0DN1XDWLC",
+      "fbaFee": 3.618464,
+      "clickConversionRate": 0.140797413,
+      "availableDate": "2024-09-22",
+      "title": "Yodecy 12 Pack 16 oz Wide Mouth Clear Mason Jars with Silver Metal Lids Canning Jars for Overnight Oats Food Storage Dry Food Snacks Candies and More",
+      "asinUrl": "https://www.amazon.com/dp/B0DHQMZYXY",
+      "categoryNames": [
+        "Home & Kitchen > Kitchen & Dining > Cookware > Canning > Jars"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.4712,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41gHHUI870L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 4508,
+      "shippingFee": 9.858008,
+      "sourceType": "amazon",
+      "price": 25.484932961,
+      "ratings": 196,
+      "imageUrl": "https://m.media-amazon.com/images/I/41gHHUI870L.jpg",
+      "clickConversionRateComposite": 0.22071672,
+      "clickCountT7": 1350,
+      "asin": "B0DHQMZYXY",
+      "brand": "YODECY",
+      "clickCountT90": 17826,
+      "availableDateString": "2024-09-22"
+    },
+    {
+      "parentAsin": "B0GKFHWX2T",
+      "fbaFee": 4.219008,
+      "clickConversionRate": 0.06532423,
+      "availableDate": "2024-10-24",
+      "title": "Get Well Care Package for Women - Feel Better Soon Basket Sympathy and Thinking of You Gifts After Surgery Recovery",
+      "asinUrl": "https://www.amazon.com/dp/B0DKSRH21Y",
+      "categoryNames": [
+        "Home & Kitchen > Kitchen & Dining > Dining & Entertaining > Novelty > Drinkware > Coffee Mugs"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6322,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/514PjRrkPiL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 2355,
+      "shippingFee": 6.814696,
+      "sourceType": "amazon",
+      "price": 29.99642947,
+      "ratings": 181,
+      "imageUrl": "https://m.media-amazon.com/images/I/514PjRrkPiL.jpg",
+      "clickConversionRateComposite": 0.114326664,
+      "clickCountT7": 765,
+      "asin": "B0DKSRH21Y",
+      "brand": "ANFORSUN",
+      "clickCountT90": 14828,
+      "availableDateString": "2024-10-24"
+    },
+    {
+      "parentAsin": "B0FXBDBX84",
+      "fbaFee": 2.99492,
+      "clickConversionRate": 0.189299018,
+      "availableDate": "2025-10-22",
+      "title": "Hogg F-Caw-F Mug 15 oz Ceramic Hidden Message Coffee Cup F-Caw-F F Caw F Mug Funny Coffee Cups Fcawf Sassy Chicken Adult White Elephant Christmas Gifts Funny Birthday Gifts for Women",
+      "asinUrl": "https://www.amazon.com/dp/B0FXBDBX84",
+      "categoryNames": [
+        "Home & Kitchen > Kitchen & Dining > Dining & Entertaining > Novelty > Drinkware > Coffee Mugs"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.5542,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41gbAqEeljL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 1825,
+      "shippingFee": 5.776392,
+      "sourceType": "amazon",
+      "price": 19.671715017,
+      "ratings": 189,
+      "imageUrl": "https://m.media-amazon.com/images/I/41gbAqEeljL.jpg",
+      "clickConversionRateComposite": 0.272486757,
+      "clickCountT7": 509,
+      "asin": "B0FXBDBX84",
+      "brand": "HOGG",
+      "clickCountT90": 16361,
+      "availableDateString": "2025-10-22"
+    },
+    {
+      "parentAsin": "B0G2Y5MND5",
+      "fbaFee": 3.792474,
+      "clickConversionRate": 0.07558173,
+      "availableDate": "2024-06-16",
+      "title": "Christmas Gifts for Women Unique Birthday Valentines Galentines Mothers Day Gift for Women Mom Her Wife Teacher Best Friend Girlfriend Sister Coworker (Lavender)",
+      "asinUrl": "https://www.amazon.com/dp/B0D77FFH7R",
+      "categoryNames": [
+        "Home & Kitchen > Kitchen & Dining > Dining & Entertaining > Glassware & Drinkware > Tumblers & Water Glasses"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.5824,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/51DFv91q2+L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 681,
+      "shippingFee": 6.964088,
+      "sourceType": "amazon",
+      "price": 25.755420204,
+      "ratings": 142,
+      "imageUrl": "https://m.media-amazon.com/images/I/51DFv91q2+L.jpg",
+      "clickConversionRateComposite": 0.132779285,
+      "clickCountT7": 182,
+      "asin": "B0D77FFH7R",
+      "brand": "KALAPA",
+      "clickCountT90": 18711,
+      "availableDateString": "2024-06-16"
+    },
+    {
+      "parentAsin": "B0F3BGSJSP",
+      "fbaFee": 2.18,
+      "clickConversionRate": 0.116924672,
+      "availableDate": "2025-04-09",
+      "title": "GoSports Mulligan Shots Golf Ball Shot Glasses with Lids - 12 Pack - Funny Golf Gifts for Men",
+      "asinUrl": "https://www.amazon.com/dp/B0F3BGSJSP",
+      "categoryNames": [
+        "Home & Kitchen > Kitchen & Dining > Dining & Entertaining > Glassware & Drinkware > Liqueur & Spirits Glasses > Shot Glasses"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6297,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/51rqZA8PTVL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 2816,
+      "shippingFee": 4.55,
+      "sourceType": "amazon",
+      "price": 18.174046141,
+      "ratings": 194,
+      "imageUrl": "https://m.media-amazon.com/images/I/51rqZA8PTVL.jpg",
+      "clickConversionRateComposite": 0.18749017,
+      "clickCountT7": 1052,
+      "asin": "B0F3BGSJSP",
+      "brand": "GOSPORTS",
+      "clickCountT90": 11914,
+      "availableDateString": "2025-04-09"
+    },
+    {
+      "parentAsin": "B0GDG2748L",
+      "fbaFee": 4.432954,
+      "clickConversionRate": 0.123747418,
+      "availableDate": "2025-10-16",
+      "title": "keechee Bread Pilot Adjustable Bread Knife Upgraded Bread Slicer for Homemade & Sourdough Loaves Serrated Stainless Blade with Precision Thickness Guide Gift for Artisan Bakers",
+      "asinUrl": "https://www.amazon.com/dp/B0FWJ8HNCB",
+      "categoryNames": [
+        "Home & Kitchen > Kitchen & Dining > Kitchen Utensils & Gadgets > Kitchen Knives & Accessories > Bread Knives"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6617,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41Ew2VSySiL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 9435,
+      "shippingFee": 5.415607,
+      "sourceType": "amazon",
+      "price": 29.108673791,
+      "ratings": 190,
+      "imageUrl": "https://m.media-amazon.com/images/I/41Ew2VSySiL.jpg",
+      "clickConversionRateComposite": 0.200072821,
+      "clickCountT7": 1838,
+      "asin": "B0FWJ8HNCB",
+      "brand": "KEECHEE",
+      "clickCountT90": 42226,
+      "availableDateString": "2025-10-16"
+    },
+    {
+      "parentAsin": "B0GSPRTQSH",
+      "fbaFee": 2.732217,
+      "clickConversionRate": 0.152381182,
+      "availableDate": "2024-04-12",
+      "title": "BFJLIFE Gifts for Grandma Grandpa Funny Novelty Unique Christmas Mothers Day Birthday Gifts for Grandpa Grandma Grandparents Lavender Scented Soy Candle",
+      "asinUrl": "https://www.amazon.com/dp/B0CWTV23N5",
+      "categoryNames": [
+        "Home & Kitchen > Home Décor Products > Candles & Holders > Candles > Jar Candles"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.5553,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41vku+GBCUL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 431,
+      "shippingFee": 5.403186,
+      "sourceType": "amazon",
+      "price": 18.290628742,
+      "ratings": 183,
+      "imageUrl": "https://m.media-amazon.com/images/I/41vku+GBCUL.jpg",
+      "clickConversionRateComposite": 0.228908235,
+      "clickCountT7": 157,
+      "asin": "B0CWTV23N5",
+      "brand": "BFJLIFE",
+      "clickCountT90": 18281,
+      "availableDateString": "2024-04-12"
+    },
+    {
+      "parentAsin": "B0FYR95CLV",
+      "fbaFee": 1.960669,
+      "clickConversionRate": 0.218358928,
+      "availableDate": "2025-07-22",
+      "title": "Banneton Bread Proofing Basket - Proofing Basket Set of 2 (9 inch Round) - Natural Rattan Banneton with 4 Linen Liners - Bread Basket for Sourdough Bread Baking Supplies",
+      "asinUrl": "https://www.amazon.com/dp/B0FJD49S6W",
+      "categoryNames": [
+        "Home & Kitchen > Kitchen & Dining > Bakeware > Baking Tools & Accessories > Baking & Pastry Utensils > Bread Proofing Baskets"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.5101,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41uxeuf5JFL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 4682,
+      "shippingFee": 7.892122,
+      "sourceType": "amazon",
+      "price": 20.109437677,
+      "ratings": 141,
+      "imageUrl": "https://m.media-amazon.com/images/I/41uxeuf5JFL.jpg",
+      "clickConversionRateComposite": 0.314134616,
+      "clickCountT7": 1049,
+      "asin": "B0FJD49S6W",
+      "brand": "MARZEMUUN",
+      "clickCountT90": 20561,
+      "availableDateString": "2025-07-22"
+    },
+    {
+      "parentAsin": "B0FSSJ9WFX",
+      "fbaFee": 4.944523,
+      "clickConversionRate": 0.113621903,
+      "availableDate": "2025-06-28",
+      "title": "Gikxki Vacuum Sealer for Food with Visible Tank Handheld Vacuum Sealer Machine with 30 Reusable Bags for 5X Longer Freshness Wireless & Portable White",
+      "asinUrl": "https://www.amazon.com/dp/B0FFYSKF81",
+      "categoryNames": [
+        "Home & Kitchen > Kitchen & Dining > Small Appliances > Specialty Appliances > Vacuum Sealers"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6962,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41fqjB-O6ZL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 424,
+      "shippingFee": 7.29781,
+      "sourceType": "amazon",
+      "price": 40.295646918,
+      "ratings": 181,
+      "imageUrl": "https://m.media-amazon.com/images/I/41fqjB-O6ZL.jpg",
+      "clickConversionRateComposite": 0.190925367,
+      "clickCountT7": 127,
+      "asin": "B0FFYSKF81",
+      "brand": "GIKXKI",
+      "clickCountT90": 13069,
+      "availableDateString": "2025-06-28"
+    },
+    {
+      "parentAsin": "B0FQV6G5JB",
+      "fbaFee": 4.026334,
+      "clickConversionRate": 0.140982685,
+      "availableDate": "2025-11-02",
+      "title": "Sourdough Starter Kit Sourdough Bread Baking Supplies Round & Oval Banneton Bread Proofing Basket Bread Sling Starter Jar Dough Whisk Scrapers Stencils & Bag Complete Sourdough Kit Gifts",
+      "asinUrl": "https://www.amazon.com/dp/B0FQV6G5JB",
+      "categoryNames": [
+        "Home & Kitchen > Kitchen & Dining > Bakeware > Baking Tools & Accessories > Baking & Pastry Utensils > Bread Proofing Baskets"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.5282,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/518+As7vVYL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 14273,
+      "shippingFee": 8.522171,
+      "sourceType": "amazon",
+      "price": 26.594744442,
+      "ratings": 163,
+      "imageUrl": "https://m.media-amazon.com/images/I/518+As7vVYL.jpg",
+      "clickConversionRateComposite": 0.226092626,
+      "clickCountT7": 2493,
+      "asin": "B0FQV6G5JB",
+      "brand": "UMITE CHEF",
+      "clickCountT90": 35029,
+      "availableDateString": "2025-11-02"
+    },
+    {
+      "parentAsin": "B0FC6HFB9V",
+      "fbaFee": 5.267223,
+      "clickConversionRate": 0.116933831,
+      "availableDate": "2025-06-06",
+      "title": "Christmas Decorations - 32pcs Floating Candles with Wand Magic Hanging Candles Flameless Warm Light Flickering Battery Operated Candles Floating LED Candle for Halloween Christmas Theme Party",
+      "asinUrl": "https://www.amazon.com/dp/B0FC6HFB9V",
+      "categoryNames": [
+        "Home & Kitchen > Home Décor Products > Candles & Holders > Candles > Floating Candles"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.6511,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/51z0h5OH-0L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 466,
+      "shippingFee": 7.081756,
+      "sourceType": "amazon",
+      "price": 35.384189884,
+      "ratings": 134,
+      "imageUrl": "https://m.media-amazon.com/images/I/51z0h5OH-0L.jpg",
+      "clickConversionRateComposite": 0.194475078,
+      "clickCountT7": 111,
+      "asin": "B0FC6HFB9V",
+      "brand": "TENMIRO",
+      "clickCountT90": 5230,
+      "availableDateString": "2025-06-06"
+    },
+    {
+      "parentAsin": "B0FB9H9WQK",
+      "fbaFee": 2.411607,
+      "clickConversionRate": 0.09479135,
+      "availableDate": "2025-04-14",
+      "title": "Funny Sister Birthday Gifts - Handmade Crochet Potato Doll with 30 Sassy Signs | Cute Big Sisters Presents for Women Unique Sister Bday Gift from Brother Little Sisters Step Sis in-Laws",
+      "asinUrl": "https://www.amazon.com/dp/B0DVG232KG",
+      "categoryNames": [
+        "Home & Kitchen > Home Décor Products > Home Décor Accents > Decorative Accessories > Decorative Signs & Plaques"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.5841,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/51NJlSeV6ZL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 3085,
+      "shippingFee": 4.286953,
+      "sourceType": "amazon",
+      "price": 16.102752457,
+      "ratings": 181,
+      "imageUrl": "https://m.media-amazon.com/images/I/51NJlSeV6ZL.jpg",
+      "clickConversionRateComposite": 0.154835051,
+      "clickCountT7": 895,
+      "asin": "B0DVG232KG",
+      "brand": "GOT YOU A LITTLE SOMETHING",
+      "clickCountT90": 27278,
+      "availableDateString": "2025-04-14"
+    },
+    {
+      "parentAsin": "B0GJDNB3RN",
+      "fbaFee": 8.843069,
+      "clickConversionRate": 0.188084655,
+      "availableDate": "2025-05-27",
+      "title": "Yankee Candle Lavender Vanilla Scented Candle 22oz Large Jar with up to 150 Hour Burn Time Giftable",
+      "asinUrl": "https://www.amazon.com/dp/B0F3DQPVGW",
+      "categoryNames": [
+        "Home & Kitchen > Home Décor Products > Candles & Holders > Candles > Jar Candles"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.079,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41QdVUeGeVL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 1041,
+      "shippingFee": 6.62,
+      "sourceType": "amazon",
+      "price": 16.788413718,
+      "ratings": 187,
+      "imageUrl": "https://m.media-amazon.com/images/I/41QdVUeGeVL.jpg",
+      "clickConversionRateComposite": 0.283124034,
+      "clickCountT7": 547,
+      "asin": "B0F3DQPVGW",
+      "brand": "YANKEE CANDLE",
+      "clickCountT90": 16636,
+      "availableDateString": "2025-05-27"
+    },
+    {
+      "parentAsin": "B0DYP6D1CR",
+      "fbaFee": 2.05873,
+      "clickConversionRate": 0.137740373,
+      "availableDate": "2025-02-27",
+      "title": "S8686S 50 PCS Disposable Martini Glasses for Parties 5oz Plastic Martini Glasses Disposable Martini Plastic Cups for Wedding Party Bowl Wine Ice Cream Fruit",
+      "asinUrl": "https://www.amazon.com/dp/B0DYP6D1CR",
+      "categoryNames": [
+        "Home & Kitchen > Kitchen & Dining > Dining & Entertaining > Glassware & Drinkware > Cocktail Drinkware > Martini Glasses"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.485,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/41uDIFq7-zL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 1345,
+      "shippingFee": 8.553931,
+      "sourceType": "amazon",
+      "price": 20.606244391,
+      "ratings": 139,
+      "imageUrl": "https://m.media-amazon.com/images/I/41uDIFq7-zL.jpg",
+      "clickConversionRateComposite": 0.214604098,
+      "clickCountT7": 511,
+      "asin": "B0DYP6D1CR",
+      "brand": "S8686S",
+      "clickCountT90": 9239,
+      "availableDateString": "2025-02-27"
+    },
+    {
+      "parentAsin": "B0FTZMC637",
+      "fbaFee": 6.28872,
+      "clickConversionRate": 0.061921669,
+      "availableDate": "2025-10-13",
+      "title": "KPop Demon Hunters 30oz Tumbler with Straw and Handle for Girls Teens Insulated Stainless Steel Travel Mug Gifts for Girls",
+      "asinUrl": "https://www.amazon.com/dp/B0FTZMC637",
+      "categoryNames": [
+        "Home & Kitchen > Kitchen & Dining > Storage & Organization > Thermoses > Insulated Beverage Containers > Tumblers"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.704,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/51acezaiV6L.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 15233,
+      "shippingFee": 5.981034,
+      "sourceType": "amazon",
+      "price": 41.441987842,
+      "ratings": 182,
+      "imageUrl": "https://m.media-amazon.com/images/I/51acezaiV6L.jpg",
+      "clickConversionRateComposite": 0.110088432,
+      "clickCountT7": 5740,
+      "asin": "B0FTZMC637",
+      "brand": "KPOP DEMON HUNTERS",
+      "clickCountT90": 50747,
+      "availableDateString": "2025-10-13"
+    },
+    {
+      "parentAsin": "B0DCN3362C",
+      "fbaFee": 4.3622,
+      "clickConversionRate": 0.194395488,
+      "availableDate": "2024-08-09",
+      "title": "4 Pcs Bar Mats for Countertop 18 x 12 Inch Rubber Silicone Bar Drying Coffee Non Slip Mat for Bartending Home Cocktail Bars Restaurants (Black)",
+      "asinUrl": "https://www.amazon.com/dp/B0DCMM38T3",
+      "categoryNames": [
+        "Home & Kitchen > Kitchen & Dining > Kitchen Utensils & Gadgets > Kitchen Accessories > Dish Drying Mats"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.5458,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/413x-XeFtrL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 2437,
+      "shippingFee": 8.773045,
+      "sourceType": "amazon",
+      "price": 28.917248496,
+      "ratings": 166,
+      "imageUrl": "https://m.media-amazon.com/images/I/413x-XeFtrL.jpg",
+      "clickConversionRateComposite": 0.289742965,
+      "clickCountT7": 836,
+      "asin": "B0DCMM38T3",
+      "brand": "MWELLEWM",
+      "clickCountT90": 8037,
+      "availableDateString": "2024-08-09"
+    },
+    {
+      "parentAsin": "B0FQ5ZBNVC",
+      "fbaFee": 5.001323,
+      "clickConversionRate": 0.143211359,
+      "availableDate": "2025-09-08",
+      "title": "Ball - 64oz Wide Mouth Jars with Lids & Bands 5 Pack Jars | Half Gallon Large Glass Mason Jar for Food Storage with airtight Lid 0.5 Gallon Glass Jar with Lid and Bands Set of 5",
+      "asinUrl": "https://www.amazon.com/dp/B0FQ5ZBNVC",
+      "categoryNames": [
+        "Home & Kitchen > Kitchen & Dining > Cookware > Canning > Jars"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.4397,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/414KKYaGsTL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 2393,
+      "shippingFee": 13.41,
+      "sourceType": "amazon",
+      "price": 32.855810472,
+      "ratings": 183,
+      "imageUrl": "https://m.media-amazon.com/images/I/414KKYaGsTL.jpg",
+      "clickConversionRateComposite": 0.227386427,
+      "clickCountT7": 1295,
+      "asin": "B0FQ5ZBNVC",
+      "brand": "BALL",
+      "clickCountT90": 14446,
+      "availableDateString": "2025-09-08"
+    },
+    {
+      "parentAsin": "B0G4CXWJ2B",
+      "fbaFee": 2.330026,
+      "clickConversionRate": 0.214689266,
+      "availableDate": "2025-06-06",
+      "title": "Aluminum Foil Pans 9x13 Disposable 30 Pack Half Size Aluminum Foil Heavy Duty deep Steam Table Pan Tin foil Turkey Sheets Tray Chafing Grill Accessories for Cooking Baking Storing Food Prepping",
+      "asinUrl": "https://www.amazon.com/dp/B0FC632256",
+      "categoryNames": [
+        "Home & Kitchen > Kitchen & Dining > Cookware > Disposable Cookware > Sheet Pans"
+      ],
+      "marketplaceId": "ATVPDKIKX0DER",
+      "grossProfitMargin": 0.4965,
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/518hbDjy+AL.jpg"
+      ],
+      "sourceTool": "jiimore",
+      "clickCountT30": 3053,
+      "shippingFee": 9.51831,
+      "sourceType": "amazon",
+      "price": 23.530381654,
+      "ratings": 138,
+      "imageUrl": "https://m.media-amazon.com/images/I/518hbDjy+AL.jpg",
+      "clickConversionRateComposite": 0.311164133,
+      "clickCountT7": 710,
+      "asin": "B0FC632256",
+      "brand": "HOMEWARM",
+      "clickCountT90": 12907,
+      "availableDateString": "2025-06-06"
+    }
+  ]
+}

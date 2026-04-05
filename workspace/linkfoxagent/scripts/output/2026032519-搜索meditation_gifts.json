@@ -1,0 +1,1103 @@
+{
+  "total": 9,
+  "perPage": 50,
+  "sourceType": "keepa",
+  "columns": [
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "asin",
+      "sortable": true,
+      "title": "ASIN"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "parentAsin",
+      "sortable": true,
+      "title": "父ASIN"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "title",
+      "sortable": true,
+      "title": "商品标题"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "imageUrl",
+      "sortable": true,
+      "title": "图片URL（完整URL）"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "productImageUrls",
+      "sortable": true,
+      "title": "商品图片列表"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "urlSlug",
+      "sortable": true,
+      "title": "URL Slug"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "asinUrl",
+      "sortable": true,
+      "title": "亚马逊asin的详情网址"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits",
+      "sortable": true,
+      "title": "月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesRevenue",
+      "sortable": true,
+      "title": "月销售额"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits1MonthAgo",
+      "sortable": true,
+      "title": "1月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits2MonthsAgo",
+      "sortable": true,
+      "title": "2月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits3MonthsAgo",
+      "sortable": true,
+      "title": "3月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits4MonthsAgo",
+      "sortable": true,
+      "title": "4月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits5MonthsAgo",
+      "sortable": true,
+      "title": "5月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits6MonthsAgo",
+      "sortable": true,
+      "title": "6月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits7MonthsAgo",
+      "sortable": true,
+      "title": "7月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits8MonthsAgo",
+      "sortable": true,
+      "title": "8月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits9MonthsAgo",
+      "sortable": true,
+      "title": "9月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits10MonthsAgo",
+      "sortable": true,
+      "title": "10月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits11MonthsAgo",
+      "sortable": true,
+      "title": "11月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "monthlySalesUnits12MonthsAgo",
+      "sortable": true,
+      "title": "12月前月销量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "salesRank",
+      "sortable": true,
+      "title": "销售排名"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "salesRank30",
+      "sortable": true,
+      "title": "近30天平均销售排名"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "salesRank90",
+      "sortable": true,
+      "title": "近90天平均销售排名"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "salesRank180",
+      "sortable": true,
+      "title": "近180天平均销售排名"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "rating",
+      "sortable": true,
+      "title": "当前评分（0"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "ratings",
+      "sortable": true,
+      "title": "评分数量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "reviewCount",
+      "sortable": true,
+      "title": "评论数量"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "availableDate",
+      "sortable": true,
+      "title": "上架时间（yyyy-MM-dd HH:mm:ss）"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "lastUpdate",
+      "sortable": true,
+      "title": "最后更新时间（yyyy-MM-dd HH:mm:ss）"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "price",
+      "sortable": true,
+      "title": "当前价格（单位：元，如美元/欧元等）"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "primePrice",
+      "sortable": true,
+      "title": "prime价格"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "currency",
+      "sortable": true,
+      "title": "币种"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "fbaFees",
+      "sortable": true,
+      "title": "FBA配送费（单位：元）"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "profit",
+      "sortable": true,
+      "title": "利润率（百分比，如25"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "fulfillment",
+      "sortable": true,
+      "title": "配送方式(AMZ,FBA,FBM)"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "referralFeePercentage",
+      "sortable": true,
+      "title": "推荐费百分比"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "brand",
+      "sortable": true,
+      "title": "品牌"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "manufacturer",
+      "sortable": true,
+      "title": "制造商"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "buyBoxSellerId",
+      "sortable": true,
+      "title": "购买按钮卖家ID"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "isHazmat",
+      "sortable": true,
+      "title": "是否为危险品"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "isAdultProduct",
+      "sortable": true,
+      "title": "是否为成人产品"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "variationNum",
+      "sortable": true,
+      "title": "变体数量"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "sellerNum",
+      "sortable": true,
+      "title": "卖家数"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "rootCategory",
+      "sortable": true,
+      "title": "根类目ID"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "categoryTree",
+      "sortable": true,
+      "title": "类目树"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "categoryTreeId",
+      "sortable": true,
+      "title": "类目树Id"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "packageHeight",
+      "sortable": true,
+      "title": "包装高度（毫米）"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "packageLength",
+      "sortable": true,
+      "title": "包装长度（毫米）"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "packageWidth",
+      "sortable": true,
+      "title": "包装宽度（毫米）"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "packageDimensions",
+      "sortable": true,
+      "title": "包装尺寸"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "packageQuantity",
+      "sortable": true,
+      "title": "包装中商品的数量，不可用时为0或-1。示例: 3"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "packageWeight",
+      "sortable": true,
+      "title": "包装重量（克）"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "weight",
+      "sortable": true,
+      "title": "重量（克）"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "model",
+      "sortable": true,
+      "title": "型号"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "color",
+      "sortable": true,
+      "title": "颜色"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "material",
+      "sortable": true,
+      "title": "产品的材质，指其构造中使用的主要材料"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "dimensionsType",
+      "sortable": true,
+      "title": "尺寸类型"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "dimension",
+      "sortable": true,
+      "title": "尺寸"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "itemHeight",
+      "sortable": true,
+      "title": "商品高度，单位为毫米，不可用时为0或-1。示例: 100"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "itemLength",
+      "sortable": true,
+      "title": "商品长度，单位为毫米，不可用时为0或-1。示例: 100"
+    },
+    {
+      "filterable": true,
+      "cellType": "number",
+      "field": "itemWidth",
+      "sortable": true,
+      "title": "商品宽度，单位为毫米，不可用时为0或-1。示例: 100"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "sourceType",
+      "sortable": true,
+      "title": "来源类型：keepa"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "sourceTool",
+      "sortable": true,
+      "title": "来源工具"
+    },
+    {
+      "filterable": true,
+      "cellType": "text",
+      "field": "subcategories",
+      "sortable": true,
+      "title": "子类目列表"
+    }
+  ],
+  "costToken": 2820,
+  "totalCount": 9,
+  "currentPage": 1,
+  "type": "productWorkbenches",
+  "products": [
+    {
+      "variationNum": 38,
+      "packageWeight": "449 g",
+      "itemHeight": 105,
+      "rating": 4.1,
+      "packageWidth": 100,
+      "availableDate": "2025-06-29 23:44:00",
+      "salesRank180": 11690,
+      "sourceTool": "keepa",
+      "reviewCount": 20,
+      "price": 17.99,
+      "referralFeePercentage": 15.01,
+      "buyBoxSellerId": "A3HHYWMSAS0EOZ",
+      "itemWidth": 72,
+      "model": "MSTC02S34",
+      "fbaFees": 4.6,
+      "brand": "M&SENSE",
+      "isAdultProduct": false,
+      "salesRank30": 13598,
+      "weight": "449 g",
+      "itemLength": 72,
+      "packageHeight": 99,
+      "packageDimensions": "132 x 100 x 99 mm",
+      "monthlySalesRevenue": 3598.0,
+      "sourceType": "keepa",
+      "categoryTreeId": "3760901:3760941:13052911:3767491:16250371",
+      "lastUpdate": "2026-03-25 18:32:00",
+      "subcategories": [
+        {
+          "code": "16250371",
+          "rank": 14,
+          "label": "Candles"
+        },
+        {
+          "code": "3760901",
+          "rank": 14223,
+          "label": "Health & Household"
+        }
+      ],
+      "parentAsin": "B0GSQMC5G4",
+      "sellerNum": 1,
+      "color": "Jasmine",
+      "salesRank90": 12072,
+      "title": "M&SENSE Jasmine Scented Candles Natural Non Toxic, Aromatherapy Candle for Stress Relief Meditation Relaxing, Housewarming Gifts for Women Men, 11.3oz 70 Hour Long Burning",
+      "dimensionsType": "11.3 oz",
+      "manufacturer": "M&SENSE",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/61b4mQ7lF4L.jpg",
+        "https://m.media-amazon.com/images/I/71r8t+ZSQzL.jpg",
+        "https://m.media-amazon.com/images/I/71IIedajp0L.jpg",
+        "https://m.media-amazon.com/images/I/61+skoeGbbL.jpg",
+        "https://m.media-amazon.com/images/I/71vZ8lcAspL.jpg",
+        "https://m.media-amazon.com/images/I/61aVwz8so7L.jpg",
+        "https://m.media-amazon.com/images/I/614Gb9B8M9L.jpg"
+      ],
+      "ratings": 20,
+      "imageUrl": "https://m.media-amazon.com/images/I/61b4mQ7lF4L.jpg",
+      "packageLength": 132,
+      "currency": "$",
+      "categoryTree": "Health & Household:Health Care:Alternative Medicine:Aromatherapy:Candles",
+      "salesRank": 14223,
+      "profit": 74.43,
+      "isHazmat": false,
+      "dimension": "72 x 72 x 105 mm",
+      "urlSlug": "SENSE-Aromatherapy-Meditation-Relaxing-Housewarming",
+      "asinUrl": "https://www.amazon.com/dp/B0F488W6FQ",
+      "material": "Soy Blend Wax",
+      "asin": "B0F488W6FQ",
+      "fulfillment": "FBA",
+      "rootCategory": 3760901,
+      "monthlySalesUnits": 200
+    },
+    {
+      "parentAsin": "B0GJ1262NC",
+      "sellerNum": 3,
+      "variationNum": 12,
+      "color": "Believe in Magic",
+      "salesRank90": 16452,
+      "packageWeight": "250 g",
+      "rating": 4.6,
+      "packageWidth": 62,
+      "availableDate": "2023-11-16 18:58:00",
+      "title": "Folkulture Incense Sticks (120 Sticks) | Set of 6 Premium Incense for Meditation, Aromatherapy, Gifts | No Charcoal, Organic, Non Toxic, 45 Mins, Long Burning White Sage, Mint, Oud Insence-Sticks",
+      "salesRank180": 21885,
+      "manufacturer": "Folkulture",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/81VhoYBt97L.jpg",
+        "https://m.media-amazon.com/images/I/713sGN2OOjL.jpg",
+        "https://m.media-amazon.com/images/I/81cW4VqjMBL.jpg",
+        "https://m.media-amazon.com/images/I/81Q02VXlU7L.jpg",
+        "https://m.media-amazon.com/images/I/81zlZP2m+ML.jpg",
+        "https://m.media-amazon.com/images/I/81n+d0AjwsL.jpg",
+        "https://m.media-amazon.com/images/I/81GbdKfa88L.jpg",
+        "https://m.media-amazon.com/images/I/81BQADGXGOL.jpg",
+        "https://m.media-amazon.com/images/I/8138xbLgrGL.jpg"
+      ],
+      "sourceTool": "keepa",
+      "reviewCount": 115,
+      "ratings": 115,
+      "price": 16.99,
+      "imageUrl": "https://m.media-amazon.com/images/I/81VhoYBt97L.jpg",
+      "referralFeePercentage": 15.01,
+      "buyBoxSellerId": "A1CJFGTJY6028Q",
+      "packageLength": 245,
+      "currency": "$",
+      "model": "011",
+      "categoryTree": "Home & Kitchen:Home Décor Products:Home Fragrance:Incense & Incense Holders:Incense",
+      "fbaFees": 4.2,
+      "salesRank": 24375,
+      "profit": 75.28,
+      "brand": "Folkulture",
+      "isHazmat": false,
+      "isAdultProduct": false,
+      "salesRank30": 17153,
+      "urlSlug": "Folkulture-Incense-Sticks-Sandalwood-Inciensos",
+      "asinUrl": "https://www.amazon.com/dp/B0CC8T6S2P",
+      "packageHeight": 47,
+      "packageDimensions": "245 x 62 x 47 mm",
+      "monthlySalesRevenue": 5097.0,
+      "material": "Sandalwood, Sage",
+      "sourceType": "keepa",
+      "categoryTreeId": "1055398:1063278:3734741:13980701:3734771",
+      "lastUpdate": "2026-03-25 11:26:00",
+      "asin": "B0CC8T6S2P",
+      "fulfillment": "FBA",
+      "rootCategory": 1055398,
+      "subcategories": [
+        {
+          "code": "3734771",
+          "rank": 57,
+          "label": "Incense"
+        },
+        {
+          "code": "1055398",
+          "rank": 24375,
+          "label": "Home & Kitchen"
+        }
+      ],
+      "monthlySalesUnits": 300
+    },
+    {
+      "parentAsin": "B0GT4LDQD4",
+      "sellerNum": 1,
+      "variationNum": 14,
+      "color": "Rose Quartz",
+      "salesRank90": 24299,
+      "packageWeight": "168 g",
+      "rating": 4.5,
+      "packageWidth": 95,
+      "availableDate": "2023-12-08 16:44:00",
+      "title": "MAIBAOTA 60 mm Rose Quartz Crystals Heart Stone Valentines Anniversary Day Gifts for Her Women Crystal Gifts for Women Natural Reiki Gemstone Polished Heart Shaped Rocks Meditation",
+      "dimensionsType": "60 mm",
+      "salesRank180": 26141,
+      "manufacturer": "MAIBAOTA",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/51Frnwr0CpL.jpg",
+        "https://m.media-amazon.com/images/I/81vFMpe8K8L.jpg",
+        "https://m.media-amazon.com/images/I/51H0IwGl1aL.jpg",
+        "https://m.media-amazon.com/images/I/714kLT+ZMjL.jpg",
+        "https://m.media-amazon.com/images/I/61jiCNqvlxL.jpg",
+        "https://m.media-amazon.com/images/I/61WcZ9mWX3L.jpg",
+        "https://m.media-amazon.com/images/I/61MC2KF6BML.jpg"
+      ],
+      "sourceTool": "keepa",
+      "reviewCount": 208,
+      "ratings": 208,
+      "price": 13.99,
+      "imageUrl": "https://m.media-amazon.com/images/I/51Frnwr0CpL.jpg",
+      "referralFeePercentage": 20.01,
+      "buyBoxSellerId": "A3SPFWOEZRQSMV",
+      "packageLength": 138,
+      "currency": "$",
+      "categoryTree": "Health & Household:Health Care:Alternative Medicine:Healing Crystals",
+      "fbaFees": 3.95,
+      "salesRank": 36971,
+      "profit": 71.77,
+      "brand": "MAIBAOTA",
+      "isHazmat": false,
+      "isAdultProduct": false,
+      "salesRank30": 28326,
+      "urlSlug": "MAIBAOTA-Crystals-Gemstone-Polished-Meditation",
+      "asinUrl": "https://www.amazon.com/dp/B0CLR7GDHD",
+      "packageHeight": 47,
+      "packageDimensions": "138 x 95 x 47 mm",
+      "monthlySalesRevenue": 2798.0,
+      "material": "Stone",
+      "sourceType": "keepa",
+      "categoryTreeId": "3760901:3760941:13052911:21345363011",
+      "lastUpdate": "2026-03-25 18:32:00",
+      "asin": "B0CLR7GDHD",
+      "fulfillment": "FBA",
+      "rootCategory": 3760901,
+      "subcategories": [
+        {
+          "code": "21345363011",
+          "rank": 44,
+          "label": "Healing Crystals"
+        },
+        {
+          "code": "3760901",
+          "rank": 36971,
+          "label": "Health & Household"
+        }
+      ],
+      "monthlySalesUnits": 200
+    },
+    {
+      "variationNum": 3,
+      "packageWeight": "431 g",
+      "itemHeight": 99,
+      "rating": 4.4,
+      "packageWidth": 79,
+      "availableDate": "2024-07-16 23:54:00",
+      "salesRank180": 31256,
+      "sourceTool": "keepa",
+      "reviewCount": 191,
+      "price": 14.98,
+      "referralFeePercentage": 15.02,
+      "buyBoxSellerId": "A1VV9EYOV6D2NG",
+      "itemWidth": 76,
+      "model": "Lavender Eucalyptus Candles - 8oz(Amber)",
+      "packageQuantity": 1,
+      "fbaFees": 4.6,
+      "brand": "Liofeve",
+      "isAdultProduct": false,
+      "salesRank30": 40463,
+      "weight": "408 g",
+      "itemLength": 76,
+      "packageHeight": 78,
+      "packageDimensions": "99 x 79 x 78 mm",
+      "monthlySalesRevenue": 5992.0,
+      "sourceType": "keepa",
+      "categoryTreeId": "3760901:3760941:13052911:3767491:16250371",
+      "lastUpdate": "2026-03-25 18:28:00",
+      "subcategories": [
+        {
+          "code": "16250371",
+          "rank": 91,
+          "label": "Candles"
+        },
+        {
+          "code": "3760901",
+          "rank": 48869,
+          "label": "Health & Household"
+        }
+      ],
+      "parentAsin": "B0DHRLZKBL",
+      "sellerNum": 1,
+      "color": "Lavender Eucalyptus Scented Candles - 1Pack",
+      "salesRank90": 33927,
+      "title": "Liofeve Lavender Eucalyptus Candles for Home Scented - 8oz Aromatherapy Candles for Relaxation Anxiety Stress Relief Non Toxic, Calming Candles Gifts for Women Soothing Relaxing Bath Yoga Meditation",
+      "dimensionsType": "Lavender Eucalyptus Scented Candles - 1Pack",
+      "manufacturer": "Liofeve",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/8180NoF6LPL.jpg",
+        "https://m.media-amazon.com/images/I/71PNMYSgriL.jpg",
+        "https://m.media-amazon.com/images/I/71vtRR-t-IL.jpg",
+        "https://m.media-amazon.com/images/I/718n89EZOnL.jpg",
+        "https://m.media-amazon.com/images/I/61KMtcnJfXL.jpg",
+        "https://m.media-amazon.com/images/I/61h9lezlSBL.jpg",
+        "https://m.media-amazon.com/images/I/71LZ6hoLXTL.jpg",
+        "https://m.media-amazon.com/images/I/71IPzwTqtVL.jpg",
+        "https://m.media-amazon.com/images/I/71CP2WTCU+L.jpg"
+      ],
+      "ratings": 191,
+      "imageUrl": "https://m.media-amazon.com/images/I/8180NoF6LPL.jpg",
+      "packageLength": 99,
+      "currency": "$",
+      "categoryTree": "Health & Household:Health Care:Alternative Medicine:Aromatherapy:Candles",
+      "salesRank": 48869,
+      "profit": 69.29,
+      "isHazmat": false,
+      "dimension": "76 x 76 x 99 mm",
+      "urlSlug": "Lavender-Eucalyptus-Candles-Home-Scented",
+      "asinUrl": "https://www.amazon.com/dp/B0D9K78VZV",
+      "material": "Soy Wax",
+      "asin": "B0D9K78VZV",
+      "fulfillment": "FBA",
+      "rootCategory": 3760901,
+      "monthlySalesUnits": 400
+    },
+    {
+      "parentAsin": "B0FLDWZVMZ",
+      "sellerNum": 1,
+      "variationNum": 4,
+      "color": "Blue",
+      "salesRank90": 85233,
+      "packageWeight": "540 g",
+      "rating": 4.8,
+      "packageWidth": 321,
+      "availableDate": "2025-08-12 07:28:00",
+      "title": "Prayer Mat Rug for Muslim Men, Women or Kids, Portable Praying Mat and Prayer Beads Sets for Islamic Gifts – Muslim Prayer Rug For Ramadan, Umrah, Hajj - Turkish Rug for Meditation and Worship (BLUE)",
+      "dimensionsType": "2'4\" x 3'8\" (Rectangular)",
+      "salesRank180": 170731,
+      "manufacturer": "KRAAT STES",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/8120xcTAkrL.jpg",
+        "https://m.media-amazon.com/images/I/81TTXNA7ShL.jpg",
+        "https://m.media-amazon.com/images/I/819siN6NoNL.jpg",
+        "https://m.media-amazon.com/images/I/818FxDCn5ZL.jpg",
+        "https://m.media-amazon.com/images/I/81ERlaDWLLL.jpg",
+        "https://m.media-amazon.com/images/I/81cbg+BHbhL.jpg",
+        "https://m.media-amazon.com/images/I/81L4Ln845xL.jpg",
+        "https://m.media-amazon.com/images/I/61emMXa7htL.jpg",
+        "https://m.media-amazon.com/images/I/812+0GApPfL.jpg"
+      ],
+      "sourceTool": "keepa",
+      "reviewCount": 67,
+      "ratings": 67,
+      "price": 19.99,
+      "imageUrl": "https://m.media-amazon.com/images/I/8120xcTAkrL.jpg",
+      "referralFeePercentage": 15.01,
+      "buyBoxSellerId": "A23GIE6AEAHRYY",
+      "packageLength": 367,
+      "currency": "$",
+      "model": "08 05 2025",
+      "categoryTree": "Home & Kitchen:Home Décor Products:Rugs, Pads & Protectors:Area Rugs",
+      "fbaFees": 5.97,
+      "salesRank": 53388,
+      "profit": 70.14,
+      "brand": "KRAAT STES",
+      "isHazmat": false,
+      "isAdultProduct": false,
+      "salesRank30": 40586,
+      "urlSlug": "Prayer-Muslim-Portable-Praying-Islamic",
+      "weight": "508 g",
+      "asinUrl": "https://www.amazon.com/dp/B0FLDT5FV5",
+      "packageHeight": 46,
+      "packageDimensions": "367 x 321 x 46 mm",
+      "monthlySalesRevenue": 5997.0,
+      "material": "VELVET",
+      "sourceType": "keepa",
+      "categoryTreeId": "1055398:1063278:21487702011:684541011",
+      "lastUpdate": "2026-03-25 12:48:00",
+      "asin": "B0FLDT5FV5",
+      "fulfillment": "FBA",
+      "rootCategory": 1055398,
+      "subcategories": [
+        {
+          "code": "684541011",
+          "rank": 606,
+          "label": "Area Rugs"
+        },
+        {
+          "code": "1055398",
+          "rank": 53388,
+          "label": "Home & Kitchen"
+        }
+      ],
+      "monthlySalesUnits": 300
+    },
+    {
+      "variationNum": 2,
+      "packageWeight": "32 g",
+      "itemHeight": 4,
+      "rating": 4.6,
+      "packageWidth": 86,
+      "availableDate": "2025-04-15 17:00:00",
+      "salesRank180": 37246,
+      "sourceTool": "keepa",
+      "reviewCount": 294,
+      "price": 12.97,
+      "referralFeePercentage": 19.97,
+      "buyBoxSellerId": "A2D900YER3119G",
+      "itemWidth": 4,
+      "fbaFees": 3.32,
+      "brand": "JoycuFF",
+      "isAdultProduct": false,
+      "salesRank30": 46964,
+      "weight": "50 g",
+      "itemLength": 236,
+      "packageHeight": 19,
+      "packageDimensions": "87 x 86 x 19 mm",
+      "monthlySalesRevenue": 7782.0,
+      "sourceType": "keepa",
+      "categoryTreeId": "7141123011:7147440011:7192394011:7454898011:7454904011",
+      "lastUpdate": "2026-03-25 19:08:00",
+      "subcategories": [
+        {
+          "code": "7454904011",
+          "rank": 94,
+          "label": "Stretch"
+        },
+        {
+          "code": "7141123011",
+          "rank": 58756,
+          "label": "Clothing, Shoes & Jewelry"
+        }
+      ],
+      "parentAsin": "B0GR8C2T68",
+      "sellerNum": 1,
+      "color": "colorful",
+      "salesRank90": 41897,
+      "title": "JoycuFF Chakra Bracelets for Women Crystals and Healing Stones Crystal Bracelet for Women Healing Crystals Meditation Relaxing Gifts for Womens Bracelets Anxiety Relief Items 7 Chakras",
+      "dimensionsType": "6.3-9.3",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/61gyJx5vfTL.jpg",
+        "https://m.media-amazon.com/images/I/71x+C3ZeovL.jpg",
+        "https://m.media-amazon.com/images/I/71L9RqmPklL.jpg",
+        "https://m.media-amazon.com/images/I/81k8a9bcNCL.jpg",
+        "https://m.media-amazon.com/images/I/81xV4CnrXnL.jpg",
+        "https://m.media-amazon.com/images/I/712UKEVMBWL.jpg"
+      ],
+      "ratings": 294,
+      "imageUrl": "https://m.media-amazon.com/images/I/61gyJx5vfTL.jpg",
+      "packageLength": 87,
+      "currency": "$",
+      "categoryTree": "Clothing, Shoes & Jewelry:Women:Jewelry:Bracelets:Stretch",
+      "salesRank": 58756,
+      "profit": 74.4,
+      "isHazmat": false,
+      "dimension": "236 x 4 x 4 mm",
+      "urlSlug": "JoycuFF-Inspirational-Thinking-Healing-Bracelets",
+      "asinUrl": "https://www.amazon.com/dp/B0F266DFMP",
+      "material": "Stone (Crystals)",
+      "asin": "B0F266DFMP",
+      "fulfillment": "FBA",
+      "rootCategory": 7141123011,
+      "monthlySalesUnits": 600
+    },
+    {
+      "variationNum": 14,
+      "packageWeight": "290 g",
+      "itemHeight": 76,
+      "rating": 4.5,
+      "packageWidth": 89,
+      "availableDate": "2025-09-20 06:48:00",
+      "salesRank180": 18230,
+      "sourceTool": "keepa",
+      "reviewCount": 79,
+      "price": 12.99,
+      "referralFeePercentage": 15.01,
+      "buyBoxSellerId": "ASTLYE581GW99",
+      "itemWidth": 127,
+      "model": "PURESAGE.7OZ.V2",
+      "fbaFees": 4.2,
+      "brand": "MANIFEST CANDLES",
+      "isAdultProduct": false,
+      "salesRank30": 49779,
+      "itemLength": 127,
+      "packageHeight": 62,
+      "packageDimensions": "99 x 89 x 62 mm",
+      "monthlySalesRevenue": 2598.0,
+      "sourceType": "keepa",
+      "categoryTreeId": "3760901:3760941:13052911:3767491:16250371",
+      "lastUpdate": "2026-03-25 19:32:00",
+      "subcategories": [
+        {
+          "code": "16250371",
+          "rank": 145,
+          "label": "Candles"
+        },
+        {
+          "code": "3760901",
+          "rank": 62275,
+          "label": "Health & Household"
+        }
+      ],
+      "parentAsin": "B0G6MV3NXN",
+      "sellerNum": 1,
+      "color": "Sage: Pure Smudge Sage",
+      "salesRank90": 32424,
+      "title": "Manifest Candles, White Sage Candles for Cleansing House Negative Energy, 45 Hour Burn, Pure Sage Smudge Candle, Positive Energy Meditation Candle, Aromatherapy Candle, Spiritual Gifts, Healing Sage",
+      "dimensionsType": "7oz",
+      "manufacturer": "CASA ANTIGUA KM2.5, CANTON LAS DISPENSAS, CARRETERA HACIA SAN JOSE VILLANUEVA LA LIBERTADEL SALVADOR",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/71D4yTKLTkL.jpg",
+        "https://m.media-amazon.com/images/I/81lP9TylDlL.jpg",
+        "https://m.media-amazon.com/images/I/81Ip-UkNtbL.jpg",
+        "https://m.media-amazon.com/images/I/81TXqYOCA9L.jpg",
+        "https://m.media-amazon.com/images/I/81O3SvYnvXL.jpg",
+        "https://m.media-amazon.com/images/I/81PwxHVf+QL.jpg"
+      ],
+      "ratings": 79,
+      "imageUrl": "https://m.media-amazon.com/images/I/71D4yTKLTkL.jpg",
+      "packageLength": 99,
+      "currency": "$",
+      "categoryTree": "Health & Household:Health Care:Alternative Medicine:Aromatherapy:Candles",
+      "salesRank": 62275,
+      "profit": 67.67,
+      "isHazmat": false,
+      "dimension": "127 x 127 x 76 mm",
+      "urlSlug": "Manifest-Cleansing-Meditation-Aromatherapy-Spiritual",
+      "asinUrl": "https://www.amazon.com/dp/B0FHYFLQQN",
+      "material": "Coconut Soy Wax Blend",
+      "asin": "B0FHYFLQQN",
+      "fulfillment": "FBA",
+      "rootCategory": 3760901,
+      "monthlySalesUnits": 200
+    },
+    {
+      "variationNum": 0,
+      "packageWeight": "649 g",
+      "itemHeight": 190,
+      "rating": 4.0,
+      "packageWidth": 165,
+      "availableDate": "2024-10-14 18:04:00",
+      "salesRank180": 139103,
+      "sourceTool": "keepa",
+      "reviewCount": 245,
+      "price": 24.99,
+      "referralFeePercentage": 15.01,
+      "buyBoxSellerId": "A11UN4WMDKCKRF",
+      "itemWidth": 130,
+      "model": "AM-2020-03",
+      "packageQuantity": 1,
+      "fbaFees": 5.71,
+      "brand": "AMOOTEK",
+      "isAdultProduct": false,
+      "salesRank30": 67634,
+      "weight": "649 g",
+      "itemLength": 157,
+      "packageHeight": 137,
+      "packageDimensions": "202 x 165 x 137 mm",
+      "monthlySalesRevenue": 9996.0,
+      "sourceType": "keepa",
+      "categoryTreeId": "1055398:1063278:510236:3735981",
+      "lastUpdate": "2026-03-25 14:54:00",
+      "subcategories": [
+        {
+          "code": "3735981",
+          "rank": 4,
+          "label": "Tabletop Fountains"
+        },
+        {
+          "code": "1055398",
+          "rank": 65306,
+          "label": "Home & Kitchen"
+        }
+      ],
+      "sellerNum": 2,
+      "color": "Brown",
+      "salesRank90": 81981,
+      "title": "Tabletop Fountain 4 Level Small Waterfall Fountain Indoor Relaxing Water Feature Meditation Fountain for Home Office Bedroom Decoration Including LED Lighting Natural Rocks as Festival Gifts",
+      "manufacturer": "Amootek",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/71HDHol-PLL.jpg",
+        "https://m.media-amazon.com/images/I/71D4XVzGriL.jpg",
+        "https://m.media-amazon.com/images/I/71xJZE7rh0L.jpg",
+        "https://m.media-amazon.com/images/I/71aWO8xZ0FL.jpg",
+        "https://m.media-amazon.com/images/I/816tVjPmX2L.jpg",
+        "https://m.media-amazon.com/images/I/71UjHlQ0rVL.jpg",
+        "https://m.media-amazon.com/images/I/71Q3SU2xeJL.jpg",
+        "https://m.media-amazon.com/images/I/71orvfXJhEL.jpg"
+      ],
+      "ratings": 245,
+      "imageUrl": "https://m.media-amazon.com/images/I/71HDHol-PLL.jpg",
+      "packageLength": 202,
+      "currency": "$",
+      "categoryTree": "Home & Kitchen:Home Décor Products:Indoor Fountains & Accessories:Tabletop Fountains",
+      "salesRank": 65306,
+      "profit": 77.15,
+      "isHazmat": false,
+      "dimension": "157 x 130 x 190 mm",
+      "urlSlug": "Tabletop-Waterfall-Meditation-Decoration-Including",
+      "asinUrl": "https://www.amazon.com/dp/B0DGTH28YY",
+      "material": "Plastic",
+      "asin": "B0DGTH28YY",
+      "fulfillment": "FBA",
+      "rootCategory": 1055398,
+      "monthlySalesUnits": 400
+    },
+    {
+      "variationNum": 4,
+      "packageWeight": "249 g",
+      "itemHeight": 20,
+      "rating": 4.6,
+      "packageWidth": 115,
+      "availableDate": "2025-11-27 09:40:00",
+      "salesRank180": 61741,
+      "sourceTool": "keepa",
+      "reviewCount": 104,
+      "price": 35.09,
+      "referralFeePercentage": 14.99,
+      "buyBoxSellerId": "AE4T0SMLZA13O",
+      "itemWidth": 109,
+      "model": "PTL01",
+      "fbaFees": 4.31,
+      "brand": "Perytong",
+      "isAdultProduct": false,
+      "salesRank30": 53459,
+      "itemLength": 249,
+      "packageHeight": 44,
+      "packageDimensions": "258 x 115 x 44 mm",
+      "monthlySalesRevenue": 10527.0,
+      "sourceType": "keepa",
+      "categoryTreeId": "3760901:3760941:3764271:3764231",
+      "lastUpdate": "2026-03-25 16:40:00",
+      "subcategories": [
+        {
+          "code": "3764231",
+          "rank": 298,
+          "label": "Sleeping Masks"
+        },
+        {
+          "code": "3760901",
+          "rank": 70951,
+          "label": "Health & Household"
+        }
+      ],
+      "parentAsin": "B0G5Y68YYM",
+      "sellerNum": 1,
+      "color": "Chromablack",
+      "salesRank90": 55086,
+      "title": "2-Pack Sleep Headphones Bluetooth 3D Sleep Mask & Wireless Headband Headphone with Ultra-Thin Speakers, Sleeping Headphones for Side Sleepers, Running, Workout, Insomniac, Travel, Gifts, Meditation",
+      "dimensionsType": "1 Count (Pack of 1)",
+      "manufacturer": "Perytong",
+      "productImageUrls": [
+        "https://m.media-amazon.com/images/I/81Xydcwn0hL.jpg",
+        "https://m.media-amazon.com/images/I/71JABzTRePL.jpg",
+        "https://m.media-amazon.com/images/I/71K0orx+cNL.jpg",
+        "https://m.media-amazon.com/images/I/71ecXhYzGKL.jpg",
+        "https://m.media-amazon.com/images/I/718faRVyQ2L.jpg",
+        "https://m.media-amazon.com/images/I/71qsMJwbzqL.jpg",
+        "https://m.media-amazon.com/images/I/71YkjY2szFL.jpg",
+        "https://m.media-amazon.com/images/I/71lU+uaG-+L.jpg",
+        "https://m.media-amazon.com/images/I/71aU2-zBGNL.jpg"
+      ],
+      "ratings": 104,
+      "imageUrl": "https://m.media-amazon.com/images/I/81Xydcwn0hL.jpg",
+      "packageLength": 258,
+      "currency": "$",
+      "categoryTree": "Health & Household:Health Care:Sleep & Snoring:Sleeping Masks",
+      "salesRank": 70951,
+      "profit": 87.72,
+      "isHazmat": true,
+      "dimension": "249 x 109 x 20 mm",
+      "urlSlug": "Headphones-Bluetooth-Headphone-Ultra-Thin-Meditation",
+      "asinUrl": "https://www.amazon.com/dp/B0G44CBDH5",
+      "material": "Spandex",
+      "asin": "B0G44CBDH5",
+      "fulfillment": "FBA",
+      "rootCategory": 3760901,
+      "monthlySalesUnits": 300
+    }
+  ]
+}

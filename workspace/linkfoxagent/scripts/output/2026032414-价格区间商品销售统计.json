@@ -1,0 +1,98 @@
+{
+  "tables": [
+    {
+      "data": [
+        {
+          "total_monthly_revenue": "542608.0",
+          "monthly_units_share_pct": "58.56031128404669",
+          "product_count": "81",
+          "price_range": "$10.0-20.0",
+          "total_monthly_units": "30100",
+          "monthly_revenue_share_pct": "48.11634299902456"
+        },
+        {
+          "total_monthly_revenue": "419109.0",
+          "monthly_units_share_pct": "32.490272373540857",
+          "product_count": "41",
+          "price_range": "$20.0-30.0",
+          "total_monthly_units": "16700",
+          "monthly_revenue_share_pct": "37.16493748337324"
+        },
+        {
+          "total_monthly_revenue": "123470.0",
+          "monthly_units_share_pct": "7.198443579766537",
+          "product_count": "9",
+          "price_range": "$30.0-40.0",
+          "total_monthly_units": "3700",
+          "monthly_revenue_share_pct": "10.948833909727764"
+        },
+        {
+          "total_monthly_revenue": "31875.0",
+          "monthly_units_share_pct": "1.3618677042801557",
+          "product_count": "3",
+          "price_range": "$40.0-50.0",
+          "total_monthly_units": "700",
+          "monthly_revenue_share_pct": "2.8265496142591117"
+        },
+        {
+          "total_monthly_revenue": "10638.0",
+          "monthly_units_share_pct": "0.38910505836575878",
+          "product_count": "1",
+          "price_range": "$50.0-60.0",
+          "total_monthly_units": "200",
+          "monthly_revenue_share_pct": "0.9433359936153233"
+        }
+      ],
+      "columns": [
+        {
+          "filterable": true,
+          "cellType": "number",
+          "field": "total_monthly_revenue",
+          "sortable": true,
+          "title": "月销售额"
+        },
+        {
+          "filterable": true,
+          "cellType": "number",
+          "field": "monthly_units_share_pct",
+          "sortable": true,
+          "title": "月销量占比"
+        },
+        {
+          "filterable": true,
+          "cellType": "number",
+          "field": "product_count",
+          "sortable": true,
+          "title": "商品数量"
+        },
+        {
+          "filterable": true,
+          "cellType": "text",
+          "field": "price_range",
+          "sortable": true,
+          "title": "价格区间"
+        },
+        {
+          "filterable": true,
+          "cellType": "number",
+          "field": "total_monthly_units",
+          "sortable": true,
+          "title": "月销量"
+        },
+        {
+          "filterable": true,
+          "cellType": "number",
+          "field": "monthly_revenue_share_pct",
+          "sortable": true,
+          "title": "月销售额占比"
+        }
+      ],
+      "name": "价格区间商品销售统计",
+      "userExplanation": "按价格区间（每10美元一档）统计商品数量、月销量、月销售额及其占比"
+    }
+  ],
+  "total": 5,
+  "costToken": 15102,
+  "type": "tablesListWorkbenches",
+  "title": "数据分析结果"
+}
